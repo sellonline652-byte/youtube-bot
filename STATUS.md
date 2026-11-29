@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 29 Nov 2026, 09:03 AM IST by the bot._
+_Updated 29 Nov 2026, 04:22 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,17 +53,17 @@ _Updated 29 Nov 2026, 09:03 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ⏳ |
 
 ## Queue (next to make)
-short_poemimmortal_2, short_songkalki_3, short_puranas_22, short_puranas_21, short_epics_26, short_epics_25, short_epics_24, dashanan207, dashanan208, lankadhi05, lankadhi06, lankadhi07
+short_puranas_22, short_epics_26, short_epics_25, lankadhi05, lankadhi06, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
-- dashanan206_short2: https://youtu.be/Mo1m4Vx8RjA
-- dashanan206_short1: https://youtu.be/-gbimV1mZQo
-- dashanan206: https://youtu.be/JNrq1baqW1g
-- dashanan205_short2: https://youtu.be/hkBNOHw-MOQ
-- dashanan205_short1: https://youtu.be/ebWumcbXy3g
-- dashanan205: https://youtu.be/DLs9Vbo4-dw
-- short_epics_23_short1: https://youtu.be/2zrXwztLNb4
-- short_puranas_20_short1: https://youtu.be/Wxa5gWfH1JA
+- dashanan208_short2: https://youtu.be/srN6MYnBSPk
+- dashanan208_short1: https://youtu.be/Bu2-HS32eEs
+- dashanan208: https://youtu.be/9DTQnvGa6XA
+- dashanan207_short2: https://youtu.be/5EomeTNsQuA
+- dashanan207_short1: https://youtu.be/3zn8B924TRo
+- dashanan207: https://youtu.be/V2Ih6oBCJ94
+- short_epics_24_short1: https://youtu.be/kcOgUEpbmC8
+- short_puranas_21_short1: https://youtu.be/WC9dbzLXaGs
 
 ## Titles the bot improved
 - टाइम डिलेशन? प्राचीन भारतीय विज्ञान 🌌 #shorts #IndianMythology → **क्या विष्णु के 24 अवतार में टाइम डिलेशन का रहस्य है? 🌌 #shorts**
@@ -89,29 +89,34 @@ short_poemimmortal_2, short_songkalki_3, short_puranas_22, short_puranas_21, sho
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11915 (public repo: no limit)
-- YouTube quota today (Pacific): 1336 / 9,800
+- GitHub minutes this month: 12074 (public repo: no limit)
+- YouTube quota today (Pacific): 656 / 9,800
 
 ## This run
 ```
-29 Nov 06:59 AM IST] health ok | YouTube quota used today 1188 | GitHub minutes this month 11790
-29 Nov 08:00 AM IST] pictures for short_poemimmortal_2
-29 Nov 08:00 AM IST] metadata short_poemimmortal_2
-29 Nov 08:00 AM IST] short_poemimmortal_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-29 Nov 08:00 AM IST] pictures for short_songkalki_3
-29 Nov 08:00 AM IST] pictures for short_puranas_21
-29 Nov 08:11 AM IST] render short_puranas_21_short1
-29 Nov 08:12 AM IST] pictures for short_epics_24
-29 Nov 08:18 AM IST] render short_epics_24_short1
-29 Nov 08:20 AM IST] pictures for dashanan207
-29 Nov 08:20 AM IST] metadata dashanan207
-29 Nov 08:20 AM IST] pictures for lankadhi05
-29 Nov 08:20 AM IST] metadata lankadhi05
-29 Nov 08:20 AM IST] pictures for ramayana305
-29 Nov 08:20 AM IST] metadata ramayana305
-29 Nov 08:20 AM IST] queue worked through
-29 Nov 08:52 AM IST] pictures for short_promoshowcas_1
-29 Nov 08:59 AM IST] render short_promoshowcas_1_short1
-29 Nov 09:01 AM IST] metadata short_promoshowcas_1
-29 Nov 09:01 AM IST] promotion Short made: promotion for the whole channel: the best of Sujay Ganguly C - uploads when an upload is free
+29 Nov 02:00 PM IST] short_epics_24 complete
+29 Nov 02:00 PM IST] pictures for dashanan207
+29 Nov 02:00 PM IST] metadata dashanan207
+29 Nov 02:02 PM IST] metadata dashanan207
+29 Nov 02:04 PM IST] metadata dashanan207
+29 Nov 02:08 PM IST] dashanan207 complete
+29 Nov 02:08 PM IST] pictures for dashanan208
+29 Nov 02:09 PM IST] render dashanan208
+29 Nov 02:53 PM IST] metadata dashanan208
+29 Nov 02:58 PM IST] render dashanan208_short1
+29 Nov 03:02 PM IST] metadata dashanan208
+29 Nov 03:06 PM IST] render dashanan208_short2
+29 Nov 03:11 PM IST] metadata dashanan208
+29 Nov 03:15 PM IST] dashanan208 complete
+29 Nov 03:15 PM IST] pictures for lankadhi05
+29 Nov 03:15 PM IST] metadata lankadhi05
+29 Nov 03:15 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
+29 Nov 03:15 PM IST] pictures for ramayana305
+29 Nov 03:15 PM IST] metadata ramayana305
+29 Nov 03:15 PM IST] pictures for dashanan09
+29 Nov 03:16 PM IST] render dashanan09
+29 Nov 04:07 PM IST] metadata dashanan09
+29 Nov 04:07 PM IST] render dashanan09_short1
+29 Nov 04:14 PM IST] render dashanan09_short2
+29 Nov 04:22 PM IST] queue worked through
 ```
