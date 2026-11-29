@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 28 Nov 2026, 11:33 PM IST by the bot._
+_Updated 29 Nov 2026, 09:03 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.94 | 10.0 |
-| New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 328.4 | 4000 |
+| Watch hours / day (28-day avg) | 0.97 | 10.0 |
+| New subscribers / day | -0.07 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 329.8 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -73,13 +73,13 @@ short_poemimmortal_2, short_songkalki_3, short_puranas_22, short_puranas_21, sho
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या NASA से पहले हनुमान जी ने नापी सूर्य की दूरी? ☀️ #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
 - 2026-11-28: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - uploads when an upload is free
 - 2026-11-27: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - uploads when an upload is free
 - 2026-11-26: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - uploads when an upload is free
 - 2026-11-25: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - uploads when an upload is free
 - 2026-11-24: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - uploads when an upload is free
 - 2026-11-23: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - uploads when an upload is free
-- 2026-11-22: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -89,22 +89,29 @@ short_poemimmortal_2, short_songkalki_3, short_puranas_22, short_puranas_21, sho
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11790 (public repo: no limit)
-- YouTube quota today (Pacific): 1188 / 9,800
+- GitHub minutes this month: 11915 (public repo: no limit)
+- YouTube quota today (Pacific): 1336 / 9,800
 
 ## This run
 ```
-28 Nov 10:32 PM IST] health ok | YouTube quota used today 872 | GitHub minutes this month 11727
-28 Nov 11:22 PM IST] pictures for short_poemimmortal_2
-28 Nov 11:29 PM IST] render short_poemimmortal_2_short1
-28 Nov 11:32 PM IST] metadata short_poemimmortal_2
-28 Nov 11:32 PM IST] short_poemimmortal_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-28 Nov 11:32 PM IST] pictures for short_songkalki_3
-28 Nov 11:32 PM IST] pictures for dashanan207
-28 Nov 11:32 PM IST] metadata dashanan207
-28 Nov 11:32 PM IST] pictures for lankadhi05
-28 Nov 11:32 PM IST] metadata lankadhi05
-28 Nov 11:32 PM IST] pictures for ramayana305
-28 Nov 11:32 PM IST] metadata ramayana305
-28 Nov 11:32 PM IST] queue worked through
+29 Nov 06:59 AM IST] health ok | YouTube quota used today 1188 | GitHub minutes this month 11790
+29 Nov 08:00 AM IST] pictures for short_poemimmortal_2
+29 Nov 08:00 AM IST] metadata short_poemimmortal_2
+29 Nov 08:00 AM IST] short_poemimmortal_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+29 Nov 08:00 AM IST] pictures for short_songkalki_3
+29 Nov 08:00 AM IST] pictures for short_puranas_21
+29 Nov 08:11 AM IST] render short_puranas_21_short1
+29 Nov 08:12 AM IST] pictures for short_epics_24
+29 Nov 08:18 AM IST] render short_epics_24_short1
+29 Nov 08:20 AM IST] pictures for dashanan207
+29 Nov 08:20 AM IST] metadata dashanan207
+29 Nov 08:20 AM IST] pictures for lankadhi05
+29 Nov 08:20 AM IST] metadata lankadhi05
+29 Nov 08:20 AM IST] pictures for ramayana305
+29 Nov 08:20 AM IST] metadata ramayana305
+29 Nov 08:20 AM IST] queue worked through
+29 Nov 08:52 AM IST] pictures for short_promoshowcas_1
+29 Nov 08:59 AM IST] render short_promoshowcas_1_short1
+29 Nov 09:01 AM IST] metadata short_promoshowcas_1
+29 Nov 09:01 AM IST] promotion Short made: promotion for the whole channel: the best of Sujay Ganguly C - uploads when an upload is free
 ```
