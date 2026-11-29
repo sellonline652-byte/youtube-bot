@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 29 Nov 2026, 06:01 PM IST by the bot._
+_Updated 30 Nov 2026, 01:18 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 29 Nov 2026, 06:01 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ⏳ |
 
 ## Queue (next to make)
-short_songhymn_7, short_puranas_22, short_epics_26, short_epics_25, lankadhi05, lankadhi06, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_poemquest_2, short_songhymn_7, short_puranas_22, short_epics_26, short_epics_25, lankadhi05, lankadhi06, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307
 
 ## Latest uploads
 - dashanan208_short2: https://youtu.be/srN6MYnBSPk
@@ -73,13 +73,13 @@ short_songhymn_7, short_puranas_22, short_epics_26, short_epics_25, lankadhi05, 
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या NASA से पहले हनुमान जी ने नापी सूर्य की दूरी? ☀️ #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
 - 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
 - 2026-11-28: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - uploads when an upload is free
 - 2026-11-27: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - uploads when an upload is free
 - 2026-11-26: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - uploads when an upload is free
 - 2026-11-25: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - uploads when an upload is free
 - 2026-11-24: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - uploads when an upload is free
-- 2026-11-23: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -89,21 +89,30 @@ short_songhymn_7, short_puranas_22, short_epics_26, short_epics_25, lankadhi05, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 12172 (public repo: no limit)
-- YouTube quota today (Pacific): 672 / 9,800
+- GitHub minutes this month: 12342 (public repo: no limit)
+- YouTube quota today (Pacific): 763 / 9,800
 
 ## This run
 ```
-29 Nov 04:25 PM IST] health ok | YouTube quota used today 656 | GitHub minutes this month 12074
-29 Nov 05:48 PM IST] pictures for short_songhymn_7
-29 Nov 05:58 PM IST] render short_songhymn_7_short1
-29 Nov 06:01 PM IST] metadata short_songhymn_7
-29 Nov 06:01 PM IST] short_songhymn_7_short1: upload waits (10 uploads done today - rest upload after the reset)
-29 Nov 06:01 PM IST] pictures for lankadhi05
-29 Nov 06:01 PM IST] metadata lankadhi05
-29 Nov 06:01 PM IST] pictures for ramayana305
-29 Nov 06:01 PM IST] metadata ramayana305
-29 Nov 06:01 PM IST] pictures for dashanan09
-29 Nov 06:01 PM IST] metadata dashanan09
-29 Nov 06:01 PM IST] queue worked through
+29 Nov 10:30 PM IST] health ok | YouTube quota used today 672 | GitHub minutes this month 12172
+29 Nov 11:50 PM IST] pictures for short_poemquest_2
+30 Nov 12:00 AM IST] render short_poemquest_2_short1
+30 Nov 12:03 AM IST] metadata short_poemquest_2
+30 Nov 12:03 AM IST] short_poemquest_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+30 Nov 12:03 AM IST] pictures for short_songhymn_7
+30 Nov 12:03 AM IST] pictures for short_puranas_22
+30 Nov 12:11 AM IST] render short_puranas_22_short1
+30 Nov 12:14 AM IST] pictures for short_epics_25
+30 Nov 12:20 AM IST] render short_epics_25_short1
+30 Nov 12:23 AM IST] pictures for lankadhi05
+30 Nov 12:23 AM IST] metadata lankadhi05
+30 Nov 12:23 AM IST] pictures for ramayana305
+30 Nov 12:23 AM IST] metadata ramayana305
+30 Nov 12:23 AM IST] pictures for dashanan09
+30 Nov 12:23 AM IST] metadata dashanan09
+30 Nov 12:23 AM IST] queue worked through
+30 Nov 01:10 AM IST] pictures for short_promoavatars_1
+30 Nov 01:14 AM IST] render short_promoavatars_1_short1
+30 Nov 01:17 AM IST] metadata short_promoavatars_1
+30 Nov 01:17 AM IST] promotion Short made: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों क - uploads when an upload is free
 ```
