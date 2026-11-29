@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 29 Nov 2026, 04:22 PM IST by the bot._
+_Updated 29 Nov 2026, 06:01 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 29 Nov 2026, 04:22 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ⏳ |
 
 ## Queue (next to make)
-short_puranas_22, short_epics_26, short_epics_25, lankadhi05, lankadhi06, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_songhymn_7, short_puranas_22, short_epics_26, short_epics_25, lankadhi05, lankadhi06, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - dashanan208_short2: https://youtu.be/srN6MYnBSPk
@@ -89,34 +89,21 @@ short_puranas_22, short_epics_26, short_epics_25, lankadhi05, lankadhi06, lankad
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 12074 (public repo: no limit)
-- YouTube quota today (Pacific): 656 / 9,800
+- GitHub minutes this month: 12172 (public repo: no limit)
+- YouTube quota today (Pacific): 672 / 9,800
 
 ## This run
 ```
-29 Nov 02:00 PM IST] short_epics_24 complete
-29 Nov 02:00 PM IST] pictures for dashanan207
-29 Nov 02:00 PM IST] metadata dashanan207
-29 Nov 02:02 PM IST] metadata dashanan207
-29 Nov 02:04 PM IST] metadata dashanan207
-29 Nov 02:08 PM IST] dashanan207 complete
-29 Nov 02:08 PM IST] pictures for dashanan208
-29 Nov 02:09 PM IST] render dashanan208
-29 Nov 02:53 PM IST] metadata dashanan208
-29 Nov 02:58 PM IST] render dashanan208_short1
-29 Nov 03:02 PM IST] metadata dashanan208
-29 Nov 03:06 PM IST] render dashanan208_short2
-29 Nov 03:11 PM IST] metadata dashanan208
-29 Nov 03:15 PM IST] dashanan208 complete
-29 Nov 03:15 PM IST] pictures for lankadhi05
-29 Nov 03:15 PM IST] metadata lankadhi05
-29 Nov 03:15 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
-29 Nov 03:15 PM IST] pictures for ramayana305
-29 Nov 03:15 PM IST] metadata ramayana305
-29 Nov 03:15 PM IST] pictures for dashanan09
-29 Nov 03:16 PM IST] render dashanan09
-29 Nov 04:07 PM IST] metadata dashanan09
-29 Nov 04:07 PM IST] render dashanan09_short1
-29 Nov 04:14 PM IST] render dashanan09_short2
-29 Nov 04:22 PM IST] queue worked through
+29 Nov 04:25 PM IST] health ok | YouTube quota used today 656 | GitHub minutes this month 12074
+29 Nov 05:48 PM IST] pictures for short_songhymn_7
+29 Nov 05:58 PM IST] render short_songhymn_7_short1
+29 Nov 06:01 PM IST] metadata short_songhymn_7
+29 Nov 06:01 PM IST] short_songhymn_7_short1: upload waits (10 uploads done today - rest upload after the reset)
+29 Nov 06:01 PM IST] pictures for lankadhi05
+29 Nov 06:01 PM IST] metadata lankadhi05
+29 Nov 06:01 PM IST] pictures for ramayana305
+29 Nov 06:01 PM IST] metadata ramayana305
+29 Nov 06:01 PM IST] pictures for dashanan09
+29 Nov 06:01 PM IST] metadata dashanan09
+29 Nov 06:01 PM IST] queue worked through
 ```
