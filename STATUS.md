@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 30 Nov 2026, 06:40 PM IST by the bot._
+_Updated 30 Nov 2026, 09:05 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 30 Nov 2026, 06:40 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ⏳ |
 
 ## Queue (next to make)
-short_epics_26, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_songbhajan_18, short_epics_26, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - lankadhi06_short2: https://youtu.be/iqeT4p0JdwM
@@ -89,34 +89,21 @@ short_epics_26, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, d
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 12650 (public repo: no limit)
-- YouTube quota today (Pacific): 806 / 9,800
+- GitHub minutes this month: 12794 (public repo: no limit)
+- YouTube quota today (Pacific): 1122 / 9,800
 
 ## This run
 ```
-30 Nov 02:23 PM IST] pictures for short_epics_25
-30 Nov 02:23 PM IST] metadata short_epics_25
-30 Nov 02:23 PM IST] standalone Short short_epics_25 uploaded: https://youtu.be/t_G829w2s6I
-30 Nov 02:23 PM IST] short_epics_25 complete
-30 Nov 02:23 PM IST] pictures for lankadhi05
-30 Nov 02:23 PM IST] metadata lankadhi05
-30 Nov 02:24 PM IST] metadata lankadhi05
-30 Nov 02:29 PM IST] metadata lankadhi05
-30 Nov 02:34 PM IST] lankadhi05 complete
-30 Nov 02:34 PM IST] pictures for lankadhi06
-30 Nov 02:38 PM IST] render lankadhi06
-30 Nov 03:21 PM IST] metadata lankadhi06
-30 Nov 03:39 PM IST] render lankadhi06_short1
-30 Nov 03:47 PM IST] metadata lankadhi06
-30 Nov 03:48 PM IST] render lankadhi06_short2
-30 Nov 03:53 PM IST] metadata lankadhi06
-30 Nov 03:55 PM IST] lankadhi06 complete
-30 Nov 03:55 PM IST] pictures for lankadhi07
-30 Nov 03:56 PM IST] render lankadhi07
-30 Nov 04:50 PM IST] metadata lankadhi07
-30 Nov 04:50 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
-30 Nov 04:50 PM IST] render lankadhi07_short1
-30 Nov 04:54 PM IST] render lankadhi07_short2
-30 Nov 04:56 PM IST] pictures for ramayana305
-30 Nov 04:56 PM IST] stopping for now: not enough time left in this run for the renders - continuing next run
+30 Nov 06:43 PM IST] health ok | YouTube quota used today 806 | GitHub minutes this month 12650
+30 Nov 08:49 PM IST] pictures for short_songbhajan_18
+30 Nov 09:02 PM IST] render short_songbhajan_18_short1
+30 Nov 09:05 PM IST] metadata short_songbhajan_18
+30 Nov 09:05 PM IST] short_songbhajan_18_short1: upload waits (10 uploads done today - rest upload after the reset)
+30 Nov 09:05 PM IST] pictures for lankadhi07
+30 Nov 09:05 PM IST] metadata lankadhi07
+30 Nov 09:05 PM IST] pictures for ramayana305
+30 Nov 09:05 PM IST] metadata ramayana305
+30 Nov 09:05 PM IST] pictures for dashanan09
+30 Nov 09:05 PM IST] metadata dashanan09
+30 Nov 09:05 PM IST] queue worked through
 ```
