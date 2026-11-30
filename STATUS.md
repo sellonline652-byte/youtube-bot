@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 30 Nov 2026, 01:18 AM IST by the bot._
+_Updated 30 Nov 2026, 07:42 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.97 | 10.0 |
+| Watch hours / day (28-day avg) | 0.98 | 10.0 |
 | New subscribers / day | -0.07 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 329.8 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 330.2 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -66,11 +66,11 @@ short_poemquest_2, short_songhymn_7, short_puranas_22, short_epics_26, short_epi
 - short_puranas_21_short1: https://youtu.be/WC9dbzLXaGs
 
 ## Titles the bot improved
-- टाइम डिलेशन? प्राचीन भारतीय विज्ञान 🌌 #shorts #IndianMythology → **क्या विष्णु के 24 अवतार में टाइम डिलेशन का रहस्य है? 🌌 #shorts**
 - 1 मिनट में महाभारत खत्म करने वाला योद्धा 🏹 #shorts #mythology #mahabharata → **कौन था 1 मिनट में महाभारत खत्म करने वाला योद्धा? 🏹 #shorts**
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या हनुमान जी का गणित सच था? Vishnu Ke 24 Avatar ☀️ #shorts**
 - महाभारत का प्राचीन परमाणु बम! 💥 #shorts #mythology #facts → **क्या महाभारत का ब्रह्मास्त्र परमाणु बम था? 💥 #shorts**
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या NASA से पहले हनुमान जी ने नापी सूर्य की दूरी? ☀️ #shorts**
+- भाग 4 | अयोध्या का शोक और पुत्रकामेष्टि यज्ञ का संकल्प | रामायण गाथा → **क्यों पड़ा अयोध्या में शोक? पुत्रकामेष्टि यज्ञ और विष्णु अवतार 🚩 | रामायण गाथा भाग 4**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
@@ -89,30 +89,23 @@ short_poemquest_2, short_songhymn_7, short_puranas_22, short_epics_26, short_epi
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 12342 (public repo: no limit)
-- YouTube quota today (Pacific): 763 / 9,800
+- GitHub minutes this month: 12379 (public repo: no limit)
+- YouTube quota today (Pacific): 879 / 9,800
 
 ## This run
 ```
-29 Nov 10:30 PM IST] health ok | YouTube quota used today 672 | GitHub minutes this month 12172
-29 Nov 11:50 PM IST] pictures for short_poemquest_2
-30 Nov 12:00 AM IST] render short_poemquest_2_short1
-30 Nov 12:03 AM IST] metadata short_poemquest_2
-30 Nov 12:03 AM IST] short_poemquest_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-30 Nov 12:03 AM IST] pictures for short_songhymn_7
-30 Nov 12:03 AM IST] pictures for short_puranas_22
-30 Nov 12:11 AM IST] render short_puranas_22_short1
-30 Nov 12:14 AM IST] pictures for short_epics_25
-30 Nov 12:20 AM IST] render short_epics_25_short1
-30 Nov 12:23 AM IST] pictures for lankadhi05
-30 Nov 12:23 AM IST] metadata lankadhi05
-30 Nov 12:23 AM IST] pictures for ramayana305
-30 Nov 12:23 AM IST] metadata ramayana305
-30 Nov 12:23 AM IST] pictures for dashanan09
-30 Nov 12:23 AM IST] metadata dashanan09
-30 Nov 12:23 AM IST] queue worked through
-30 Nov 01:10 AM IST] pictures for short_promoavatars_1
-30 Nov 01:14 AM IST] render short_promoavatars_1_short1
-30 Nov 01:17 AM IST] metadata short_promoavatars_1
-30 Nov 01:17 AM IST] promotion Short made: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों क - uploads when an upload is free
+30 Nov 07:06 AM IST] health ok | YouTube quota used today 763 | GitHub minutes this month 12342
+30 Nov 07:34 AM IST] pictures for short_poemquest_2
+30 Nov 07:34 AM IST] metadata short_poemquest_2
+30 Nov 07:34 AM IST] short_poemquest_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+30 Nov 07:34 AM IST] pictures for short_songhymn_7
+30 Nov 07:34 AM IST] pictures for short_puranas_22
+30 Nov 07:34 AM IST] pictures for short_epics_25
+30 Nov 07:34 AM IST] pictures for lankadhi05
+30 Nov 07:34 AM IST] metadata lankadhi05
+30 Nov 07:34 AM IST] pictures for ramayana305
+30 Nov 07:34 AM IST] metadata ramayana305
+30 Nov 07:34 AM IST] pictures for dashanan09
+30 Nov 07:34 AM IST] metadata dashanan09
+30 Nov 07:34 AM IST] queue worked through
 ```
