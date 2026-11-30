@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 30 Nov 2026, 07:42 AM IST by the bot._
+_Updated 30 Nov 2026, 06:40 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,17 +53,17 @@ _Updated 30 Nov 2026, 07:42 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ⏳ |
 
 ## Queue (next to make)
-short_poemquest_2, short_songhymn_7, short_puranas_22, short_epics_26, short_epics_25, lankadhi05, lankadhi06, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307
+short_epics_26, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
-- dashanan208_short2: https://youtu.be/srN6MYnBSPk
-- dashanan208_short1: https://youtu.be/Bu2-HS32eEs
-- dashanan208: https://youtu.be/9DTQnvGa6XA
-- dashanan207_short2: https://youtu.be/5EomeTNsQuA
-- dashanan207_short1: https://youtu.be/3zn8B924TRo
-- dashanan207: https://youtu.be/V2Ih6oBCJ94
-- short_epics_24_short1: https://youtu.be/kcOgUEpbmC8
-- short_puranas_21_short1: https://youtu.be/WC9dbzLXaGs
+- lankadhi06_short2: https://youtu.be/iqeT4p0JdwM
+- lankadhi06_short1: https://youtu.be/ogGdNqMDehk
+- lankadhi06: https://youtu.be/N-UQOaRwfA4
+- lankadhi05_short2: https://youtu.be/Pt9ViNrFq6E
+- lankadhi05_short1: https://youtu.be/dB8_tWVCess
+- lankadhi05: https://youtu.be/SIx-ocSkoew
+- short_epics_25_short1: https://youtu.be/t_G829w2s6I
+- short_puranas_22_short1: https://youtu.be/Mnh4L7jyXag
 
 ## Titles the bot improved
 - 1 मिनट में महाभारत खत्म करने वाला योद्धा 🏹 #shorts #mythology #mahabharata → **कौन था 1 मिनट में महाभारत खत्म करने वाला योद्धा? 🏹 #shorts**
@@ -89,23 +89,34 @@ short_poemquest_2, short_songhymn_7, short_puranas_22, short_epics_26, short_epi
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 12379 (public repo: no limit)
-- YouTube quota today (Pacific): 879 / 9,800
+- GitHub minutes this month: 12650 (public repo: no limit)
+- YouTube quota today (Pacific): 806 / 9,800
 
 ## This run
 ```
-30 Nov 07:06 AM IST] health ok | YouTube quota used today 763 | GitHub minutes this month 12342
-30 Nov 07:34 AM IST] pictures for short_poemquest_2
-30 Nov 07:34 AM IST] metadata short_poemquest_2
-30 Nov 07:34 AM IST] short_poemquest_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-30 Nov 07:34 AM IST] pictures for short_songhymn_7
-30 Nov 07:34 AM IST] pictures for short_puranas_22
-30 Nov 07:34 AM IST] pictures for short_epics_25
-30 Nov 07:34 AM IST] pictures for lankadhi05
-30 Nov 07:34 AM IST] metadata lankadhi05
-30 Nov 07:34 AM IST] pictures for ramayana305
-30 Nov 07:34 AM IST] metadata ramayana305
-30 Nov 07:34 AM IST] pictures for dashanan09
-30 Nov 07:34 AM IST] metadata dashanan09
-30 Nov 07:34 AM IST] queue worked through
+30 Nov 02:23 PM IST] pictures for short_epics_25
+30 Nov 02:23 PM IST] metadata short_epics_25
+30 Nov 02:23 PM IST] standalone Short short_epics_25 uploaded: https://youtu.be/t_G829w2s6I
+30 Nov 02:23 PM IST] short_epics_25 complete
+30 Nov 02:23 PM IST] pictures for lankadhi05
+30 Nov 02:23 PM IST] metadata lankadhi05
+30 Nov 02:24 PM IST] metadata lankadhi05
+30 Nov 02:29 PM IST] metadata lankadhi05
+30 Nov 02:34 PM IST] lankadhi05 complete
+30 Nov 02:34 PM IST] pictures for lankadhi06
+30 Nov 02:38 PM IST] render lankadhi06
+30 Nov 03:21 PM IST] metadata lankadhi06
+30 Nov 03:39 PM IST] render lankadhi06_short1
+30 Nov 03:47 PM IST] metadata lankadhi06
+30 Nov 03:48 PM IST] render lankadhi06_short2
+30 Nov 03:53 PM IST] metadata lankadhi06
+30 Nov 03:55 PM IST] lankadhi06 complete
+30 Nov 03:55 PM IST] pictures for lankadhi07
+30 Nov 03:56 PM IST] render lankadhi07
+30 Nov 04:50 PM IST] metadata lankadhi07
+30 Nov 04:50 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
+30 Nov 04:50 PM IST] render lankadhi07_short1
+30 Nov 04:54 PM IST] render lankadhi07_short2
+30 Nov 04:56 PM IST] pictures for ramayana305
+30 Nov 04:56 PM IST] stopping for now: not enough time left in this run for the renders - continuing next run
 ```
