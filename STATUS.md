@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 30 Nov 2026, 09:05 PM IST by the bot._
+_Updated 30 Nov 2026, 11:44 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 30 Nov 2026, 09:05 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ⏳ |
 
 ## Queue (next to make)
-short_songbhajan_18, short_epics_26, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_poemreunion_2, short_songbhajan_18, short_epics_26, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - lankadhi06_short2: https://youtu.be/iqeT4p0JdwM
@@ -89,21 +89,23 @@ short_songbhajan_18, short_epics_26, lankadhi07, lankadhi08, ramayana305, ramaya
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 12794 (public repo: no limit)
-- YouTube quota today (Pacific): 1122 / 9,800
+- GitHub minutes this month: 12851 (public repo: no limit)
+- YouTube quota today (Pacific): 1138 / 9,800
 
 ## This run
 ```
-30 Nov 06:43 PM IST] health ok | YouTube quota used today 806 | GitHub minutes this month 12650
-30 Nov 08:49 PM IST] pictures for short_songbhajan_18
-30 Nov 09:02 PM IST] render short_songbhajan_18_short1
-30 Nov 09:05 PM IST] metadata short_songbhajan_18
-30 Nov 09:05 PM IST] short_songbhajan_18_short1: upload waits (10 uploads done today - rest upload after the reset)
-30 Nov 09:05 PM IST] pictures for lankadhi07
-30 Nov 09:05 PM IST] metadata lankadhi07
-30 Nov 09:05 PM IST] pictures for ramayana305
-30 Nov 09:05 PM IST] metadata ramayana305
-30 Nov 09:05 PM IST] pictures for dashanan09
-30 Nov 09:05 PM IST] metadata dashanan09
-30 Nov 09:05 PM IST] queue worked through
+30 Nov 10:49 PM IST] health ok | YouTube quota used today 1122 | GitHub minutes this month 12794
+30 Nov 11:33 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 50287s) | gemini-3)
+30 Nov 11:33 PM IST] pictures for short_poemreunion_2
+30 Nov 11:41 PM IST] render short_poemreunion_2_short1
+30 Nov 11:44 PM IST] metadata short_poemreunion_2
+30 Nov 11:44 PM IST] short_poemreunion_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+30 Nov 11:44 PM IST] pictures for short_songbhajan_18
+30 Nov 11:44 PM IST] pictures for lankadhi07
+30 Nov 11:44 PM IST] metadata lankadhi07
+30 Nov 11:44 PM IST] pictures for ramayana305
+30 Nov 11:44 PM IST] metadata ramayana305
+30 Nov 11:44 PM IST] pictures for dashanan09
+30 Nov 11:44 PM IST] metadata dashanan09
+30 Nov 11:44 PM IST] queue worked through
 ```
