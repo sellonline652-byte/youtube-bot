@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 01 Dec 2026, 06:56 PM IST by the bot._
+_Updated 01 Dec 2026, 09:28 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 01 Dec 2026, 06:56 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_songbhairava_1, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - prodweek261201: https://youtu.be/RLn2wjFNQBo
@@ -89,34 +89,26 @@ lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 291 (public repo: no limit)
-- YouTube quota today (Pacific): 749 / 9,800
+- GitHub minutes this month: 440 (public repo: no limit)
+- YouTube quota today (Pacific): 816 / 9,800
 
 ## This run
 ```
-01 Dec 05:26 PM IST] standalone Short short_songbhajan_18 uploaded: https://youtu.be/oVxXO_SruEw
-01 Dec 05:26 PM IST] short_songbhajan_18 complete
-01 Dec 05:26 PM IST] pictures for short_epics_26
-01 Dec 05:26 PM IST] metadata short_epics_26
-01 Dec 05:26 PM IST] standalone Short short_epics_26 uploaded: https://youtu.be/qxEof-VocRQ
-01 Dec 05:26 PM IST] short_epics_26 complete
-01 Dec 05:26 PM IST] pictures for lankadhi07
-01 Dec 05:26 PM IST] metadata lankadhi07
-01 Dec 05:27 PM IST] metadata lankadhi07
-01 Dec 05:27 PM IST] metadata lankadhi07
-01 Dec 05:28 PM IST] lankadhi07 complete
-01 Dec 05:28 PM IST] pictures for lankadhi08
-01 Dec 05:31 PM IST] stopping for now: not enough time left in this run for the renders - continuing next run
-01 Dec 05:36 PM IST] empty slot filled with a backup Short: Why Lord Vishnu Was Cursed To Take Human Avatars - https://youtu.be/rw1pZlFqAF0
-01 Dec 05:36 PM IST] render prodday261201_short1
-01 Dec 05:44 PM IST] metadata prodday261201
-01 Dec 05:44 PM IST] product Short with 18 products: https://youtu.be/JW_JECiRAok
-01 Dec 05:45 PM IST] render prodweek261201
-01 Dec 05:58 PM IST] metadata prodweek261201
-01 Dec 05:58 PM IST] weekly product video with 15 products: https://youtu.be/RLn2wjFNQBo
-01 Dec 06:03 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 70129s) | gemini-3)
-01 Dec 06:42 PM IST] pictures for short_promopromo_12
-01 Dec 06:49 PM IST] render short_promopromo_12_short1
-01 Dec 06:53 PM IST] metadata short_promopromo_12
-01 Dec 06:53 PM IST] promotion Short made: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Val - uploads when an upload is free
+01 Dec 07:00 PM IST] health ok | YouTube quota used today 749 | GitHub minutes this month 291
+01 Dec 08:12 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 62382s) | gemini-3)
+01 Dec 08:12 PM IST] pictures for short_songbhairava_1
+01 Dec 08:17 PM IST] render short_songbhairava_1_short1
+01 Dec 08:22 PM IST] metadata short_songbhairava_1
+01 Dec 08:22 PM IST] short_songbhairava_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+01 Dec 08:22 PM IST] pictures for lankadhi08
+01 Dec 08:22 PM IST] render lankadhi08
+01 Dec 09:12 PM IST] metadata lankadhi08
+01 Dec 09:14 PM IST] render lankadhi08_short1
+01 Dec 09:17 PM IST] render lankadhi08_short2
+01 Dec 09:20 PM IST] pictures for ramayana305
+01 Dec 09:20 PM IST] metadata ramayana305
+01 Dec 09:20 PM IST] pictures for dashanan09
+01 Dec 09:20 PM IST] metadata dashanan09
+01 Dec 09:20 PM IST] queue worked through
+01 Dec 09:28 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 57672s) | gemini-3)
 ```
