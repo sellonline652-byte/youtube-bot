@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 01 Dec 2026, 08:31 AM IST by the bot._
+_Updated 01 Dec 2026, 06:56 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -50,20 +50,20 @@ _Updated 01 Dec 2026, 08:31 AM IST by the bot._
 | मर्यादा पुरुषोत्तम: राम और रावण की गाथा | hi | main | active | 0/30 | ⏳ |
 | लकापति: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | द वेल क्रैक्स: महाप्रलय | hi | main | done | 5/5 | – |
-| विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ⏳ |
+| विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemreunion_2, short_songbhajan_18, short_epics_26, lankadhi07, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
-- lankadhi06_short2: https://youtu.be/iqeT4p0JdwM
-- lankadhi06_short1: https://youtu.be/ogGdNqMDehk
-- lankadhi06: https://youtu.be/N-UQOaRwfA4
-- lankadhi05_short2: https://youtu.be/Pt9ViNrFq6E
-- lankadhi05_short1: https://youtu.be/dB8_tWVCess
-- lankadhi05: https://youtu.be/SIx-ocSkoew
-- short_epics_25_short1: https://youtu.be/t_G829w2s6I
-- short_puranas_22_short1: https://youtu.be/Mnh4L7jyXag
+- prodweek261201: https://youtu.be/RLn2wjFNQBo
+- prodday261201_short1: https://youtu.be/JW_JECiRAok
+- short_curse_1_short1: https://youtu.be/rw1pZlFqAF0
+- vishnupu_movie: https://youtu.be/dQuiIhKnDsk
+- lankadhi07_short2: https://youtu.be/6_-o6rXdnCo
+- lankadhi07_short1: https://youtu.be/LvFXlkV9lgI
+- lankadhi07: https://youtu.be/_VoTXX2C2ms
+- short_epics_26_short1: https://youtu.be/qxEof-VocRQ
 
 ## Titles the bot improved
 - 1 मिनट में महाभारत खत्म करने वाला योद्धा 🏹 #shorts #mythology #mahabharata → **कौन था 1 मिनट में महाभारत खत्म करने वाला योद्धा? 🏹 #shorts**
@@ -73,13 +73,13 @@ short_poemreunion_2, short_songbhajan_18, short_epics_26, lankadhi07, lankadhi08
 - भाग 4 | अयोध्या का शोक और पुत्रकामेष्टि यज्ञ का संकल्प | रामायण गाथा → **क्यों पड़ा अयोध्या में शोक? पुत्रकामेष्टि यज्ञ और विष्णु अवतार 🚩 | रामायण गाथा भाग 4**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
 - 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
 - 2026-11-28: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - uploads when an upload is free
 - 2026-11-27: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - uploads when an upload is free
 - 2026-11-26: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - uploads when an upload is free
 - 2026-11-25: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - uploads when an upload is free
-- 2026-11-24: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -89,25 +89,34 @@ short_poemreunion_2, short_songbhajan_18, short_epics_26, lankadhi07, lankadhi08
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 57 (public repo: no limit)
-- YouTube quota today (Pacific): 1285 / 9,800
+- GitHub minutes this month: 291 (public repo: no limit)
+- YouTube quota today (Pacific): 749 / 9,800
 
 ## This run
 ```
-01 Dec 07:36 AM IST] health ok | YouTube quota used today 1138 | GitHub minutes this month 0
-01 Dec 07:45 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 20794s) | gemini-3)
-01 Dec 08:20 AM IST] pictures for short_poemreunion_2
-01 Dec 08:20 AM IST] metadata short_poemreunion_2
-01 Dec 08:20 AM IST] short_poemreunion_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-01 Dec 08:20 AM IST] pictures for short_songbhajan_18
-01 Dec 08:20 AM IST] pictures for short_epics_26
-01 Dec 08:24 AM IST] render short_epics_26_short1
-01 Dec 08:26 AM IST] pictures for lankadhi07
-01 Dec 08:26 AM IST] metadata lankadhi07
-01 Dec 08:26 AM IST] pictures for ramayana305
-01 Dec 08:26 AM IST] metadata ramayana305
-01 Dec 08:26 AM IST] pictures for dashanan09
-01 Dec 08:26 AM IST] metadata dashanan09
-01 Dec 08:26 AM IST] queue worked through
-01 Dec 08:31 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 17934s) | gemini-3)
+01 Dec 05:26 PM IST] standalone Short short_songbhajan_18 uploaded: https://youtu.be/oVxXO_SruEw
+01 Dec 05:26 PM IST] short_songbhajan_18 complete
+01 Dec 05:26 PM IST] pictures for short_epics_26
+01 Dec 05:26 PM IST] metadata short_epics_26
+01 Dec 05:26 PM IST] standalone Short short_epics_26 uploaded: https://youtu.be/qxEof-VocRQ
+01 Dec 05:26 PM IST] short_epics_26 complete
+01 Dec 05:26 PM IST] pictures for lankadhi07
+01 Dec 05:26 PM IST] metadata lankadhi07
+01 Dec 05:27 PM IST] metadata lankadhi07
+01 Dec 05:27 PM IST] metadata lankadhi07
+01 Dec 05:28 PM IST] lankadhi07 complete
+01 Dec 05:28 PM IST] pictures for lankadhi08
+01 Dec 05:31 PM IST] stopping for now: not enough time left in this run for the renders - continuing next run
+01 Dec 05:36 PM IST] empty slot filled with a backup Short: Why Lord Vishnu Was Cursed To Take Human Avatars - https://youtu.be/rw1pZlFqAF0
+01 Dec 05:36 PM IST] render prodday261201_short1
+01 Dec 05:44 PM IST] metadata prodday261201
+01 Dec 05:44 PM IST] product Short with 18 products: https://youtu.be/JW_JECiRAok
+01 Dec 05:45 PM IST] render prodweek261201
+01 Dec 05:58 PM IST] metadata prodweek261201
+01 Dec 05:58 PM IST] weekly product video with 15 products: https://youtu.be/RLn2wjFNQBo
+01 Dec 06:03 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 70129s) | gemini-3)
+01 Dec 06:42 PM IST] pictures for short_promopromo_12
+01 Dec 06:49 PM IST] render short_promopromo_12_short1
+01 Dec 06:53 PM IST] metadata short_promopromo_12
+01 Dec 06:53 PM IST] promotion Short made: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Val - uploads when an upload is free
 ```
