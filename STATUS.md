@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 03 Dec 2026, 07:16 PM IST by the bot._
+_Updated 04 Dec 2026, 01:08 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 03 Dec 2026, 07:16 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_19, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_poemanguish_2, short_songbhajan_19, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - short_promopromo_8_short1: https://youtu.be/O3oxeqR8whE
@@ -89,23 +89,24 @@ short_songbhajan_19, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1101 (public repo: no limit)
-- YouTube quota today (Pacific): 363 / 9,800
+- GitHub minutes this month: 1189 (public repo: no limit)
+- YouTube quota today (Pacific): 414 / 9,800
 
 ## This run
 ```
-03 Dec 06:35 PM IST] health ok | YouTube quota used today 246 | GitHub minutes this month 1058
-03 Dec 07:06 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 66320s) | gemini-3)
-03 Dec 07:06 PM IST] pictures for short_songbhajan_19
-03 Dec 07:12 PM IST] render short_songbhajan_19_short1
-03 Dec 07:15 PM IST] metadata short_songbhajan_19
-03 Dec 07:15 PM IST] short_songbhajan_19_short1: upload waits (10 uploads done today - rest upload after the reset)
-03 Dec 07:15 PM IST] pictures for lankadhi08
-03 Dec 07:15 PM IST] metadata lankadhi08
-03 Dec 07:15 PM IST] pictures for ramayana305
-03 Dec 07:15 PM IST] metadata ramayana305
-03 Dec 07:15 PM IST] pictures for dashanan09
-03 Dec 07:15 PM IST] metadata dashanan09
-03 Dec 07:15 PM IST] queue worked through
-03 Dec 07:15 PM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 65644s) | gemini-3)
+03 Dec 11:42 PM IST] health ok | YouTube quota used today 363 | GitHub minutes this month 1101
+04 Dec 12:54 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 45451s) | gemini-3)
+04 Dec 12:54 AM IST] pictures for short_poemanguish_2
+04 Dec 01:00 AM IST] render short_poemanguish_2_short1
+04 Dec 01:04 AM IST] metadata short_poemanguish_2
+04 Dec 01:04 AM IST] short_poemanguish_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+04 Dec 01:04 AM IST] pictures for short_songbhajan_19
+04 Dec 01:04 AM IST] pictures for lankadhi08
+04 Dec 01:04 AM IST] metadata lankadhi08
+04 Dec 01:04 AM IST] pictures for ramayana305
+04 Dec 01:04 AM IST] metadata ramayana305
+04 Dec 01:04 AM IST] pictures for dashanan09
+04 Dec 01:04 AM IST] metadata dashanan09
+04 Dec 01:04 AM IST] queue worked through
+04 Dec 01:04 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 44725s) | gemini-3)
 ```
