@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 03 Dec 2026, 07:55 AM IST by the bot._
+_Updated 03 Dec 2026, 06:32 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,17 +53,17 @@ _Updated 03 Dec 2026, 07:55 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songdevotion_1, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
-- short_promopromo_3_short1: https://youtu.be/edHucKmo0yQ
-- short_promoavatar_2_short1: https://youtu.be/wNzIBhQxwC4
-- short_promoavatar_1_short1: https://youtu.be/TZlgTX7qVxE
-- short_promoavatars_1_short1: https://youtu.be/HBDSeISOU2s
-- short_promoshowcas_1_short1: https://youtu.be/_JkuuX3X7xk
-- prodday261203_short1: https://youtu.be/cELN0Zylric
-- short_avatars_1_short1: https://youtu.be/DWfJl6sac1Y
-- short_devadatta_1_short1: https://youtu.be/UDuC4EzLdxU
+- short_promopromo_8_short1: https://youtu.be/O3oxeqR8whE
+- short_promosaga_1_short1: https://youtu.be/p7j2raC7HLg
+- short_promopromo_7_short1: https://youtu.be/K13Eoirc6Cc
+- short_promopromo_6_short1: https://youtu.be/BxGkp9dcYsQ
+- short_promobhakti_1_short1: https://youtu.be/1o_cz0-LkRo
+- short_promopromo_5_short1: https://youtu.be/HOpXWu7B2mk
+- short_promoepic_1_short1: https://youtu.be/h2bgwe3_--E
+- short_promopromo_4_short1: https://youtu.be/eAUpD77rLwU
 
 ## Titles the bot improved
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या हनुमान जी का गणित सच था? Vishnu Ke 24 Avatar ☀️ #shorts**
@@ -89,24 +89,34 @@ short_songdevotion_1, lankadhi08, ramayana305, ramayana306, ramayana307, dashana
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 803 (public repo: no limit)
-- YouTube quota today (Pacific): 937 / 9,800
+- GitHub minutes this month: 1058 (public repo: no limit)
+- YouTube quota today (Pacific): 246 / 9,800
 
 ## This run
 ```
-03 Dec 07:11 AM IST] health ok | YouTube quota used today 920 | GitHub minutes this month 757
-03 Dec 07:45 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 20772s) | gemini-3)
-03 Dec 07:45 AM IST] pictures for short_songdevotion_1
-03 Dec 07:52 AM IST] render short_songdevotion_1_short1
-03 Dec 07:55 AM IST] metadata short_songdevotion_1
-03 Dec 07:55 AM IST] short_songdevotion_1_short1: upload waits (10 uploads done today - rest upload after the reset)
-03 Dec 07:55 AM IST] pictures for lankadhi08
-03 Dec 07:55 AM IST] metadata lankadhi08
-03 Dec 07:55 AM IST] pictures for ramayana305
-03 Dec 07:55 AM IST] metadata ramayana305
-03 Dec 07:55 AM IST] pictures for dashanan09
-03 Dec 07:55 AM IST] metadata dashanan09
-03 Dec 07:55 AM IST] queue worked through
-03 Dec 07:55 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 20055s) | gemini-3)
-03 Dec 07:55 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 20055s) | gemini-3)
+03 Dec 05:24 PM IST] short_poemdevotion_4 complete
+03 Dec 05:24 PM IST] pictures for short_songdevotion_1
+03 Dec 05:24 PM IST] metadata short_songdevotion_1
+03 Dec 05:24 PM IST] standalone Short short_songdevotion_1 uploaded: https://youtu.be/yWCBZxG2WKA
+03 Dec 05:24 PM IST] short_songdevotion_1 complete
+03 Dec 05:24 PM IST] pictures for lankadhi08
+03 Dec 05:24 PM IST] stopping for now: not enough time left in this run for the renders - continuing next run
+03 Dec 05:36 PM IST] fill empty slots: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 71614s) | gemini-3)
+03 Dec 05:42 PM IST] pictures for short_dharma_3
+03 Dec 05:53 PM IST] render short_dharma_3_short1
+03 Dec 05:57 PM IST] metadata short_dharma_3
+03 Dec 05:57 PM IST] backup Short ready: Why Lord Kalki Avatar Will Fight The Demon Koka-Vikoka (1/2)
+03 Dec 06:07 PM IST] pictures for short_prophecy_1
+03 Dec 06:12 PM IST] render short_prophecy_1_short1
+03 Dec 06:17 PM IST] metadata short_prophecy_1
+03 Dec 06:17 PM IST] backup Short ready: कल्कि अवतार 2026: विष्णु कब लौटेंगे? (2/2)
+03 Dec 06:20 PM IST] promotion Short uploaded (unlisted): https://youtu.be/eAUpD77rLwU
+03 Dec 06:23 PM IST] promotion Short uploaded (unlisted): https://youtu.be/h2bgwe3_--E
+03 Dec 06:27 PM IST] promotion Short uploaded (unlisted): https://youtu.be/HOpXWu7B2mk
+03 Dec 06:27 PM IST] promotion Short uploaded (unlisted): https://youtu.be/1o_cz0-LkRo
+03 Dec 06:27 PM IST] promotion Short uploaded (unlisted): https://youtu.be/BxGkp9dcYsQ
+03 Dec 06:30 PM IST] promotion Short uploaded (unlisted): https://youtu.be/K13Eoirc6Cc
+03 Dec 06:30 PM IST] promotion Short uploaded (unlisted): https://youtu.be/p7j2raC7HLg
+03 Dec 06:31 PM IST] promotion Short uploaded (unlisted): https://youtu.be/O3oxeqR8whE
+03 Dec 06:31 PM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 68317s) | gemini-3)
 ```
