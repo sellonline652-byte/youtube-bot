@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 02 Dec 2026, 12:58 AM IST by the bot._
+_Updated 03 Dec 2026, 07:07 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.98 | 10.0 |
-| New subscribers / day | -0.07 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 330.4 | 4000 |
+| Watch hours / day (28-day avg) | 0.93 | 10.0 |
+| New subscribers / day | -0.11 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 331.2 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -53,24 +53,24 @@ _Updated 02 Dec 2026, 12:58 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poempaduka_2, short_songbhairava_1, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
-- prodweek261201: https://youtu.be/RLn2wjFNQBo
-- prodday261201_short1: https://youtu.be/JW_JECiRAok
-- short_curse_1_short1: https://youtu.be/rw1pZlFqAF0
-- vishnupu_movie: https://youtu.be/dQuiIhKnDsk
-- lankadhi07_short2: https://youtu.be/6_-o6rXdnCo
-- lankadhi07_short1: https://youtu.be/LvFXlkV9lgI
-- lankadhi07: https://youtu.be/_VoTXX2C2ms
-- short_epics_26_short1: https://youtu.be/qxEof-VocRQ
+- short_promopromo_3_short1: https://youtu.be/edHucKmo0yQ
+- short_promoavatar_2_short1: https://youtu.be/wNzIBhQxwC4
+- short_promoavatar_1_short1: https://youtu.be/TZlgTX7qVxE
+- short_promoavatars_1_short1: https://youtu.be/HBDSeISOU2s
+- short_promoshowcas_1_short1: https://youtu.be/_JkuuX3X7xk
+- prodday261203_short1: https://youtu.be/cELN0Zylric
+- short_avatars_1_short1: https://youtu.be/DWfJl6sac1Y
+- short_devadatta_1_short1: https://youtu.be/UDuC4EzLdxU
 
 ## Titles the bot improved
-- 1 मिनट में महाभारत खत्म करने वाला योद्धा 🏹 #shorts #mythology #mahabharata → **कौन था 1 मिनट में महाभारत खत्म करने वाला योद्धा? 🏹 #shorts**
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या हनुमान जी का गणित सच था? Vishnu Ke 24 Avatar ☀️ #shorts**
 - महाभारत का प्राचीन परमाणु बम! 💥 #shorts #mythology #facts → **क्या महाभारत का ब्रह्मास्त्र परमाणु बम था? 💥 #shorts**
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या NASA से पहले हनुमान जी ने नापी सूर्य की दूरी? ☀️ #shorts**
 - भाग 4 | अयोध्या का शोक और पुत्रकामेष्टि यज्ञ का संकल्प | रामायण गाथा → **क्यों पड़ा अयोध्या में शोक? पुत्रकामेष्टि यज्ञ और विष्णु अवतार 🚩 | रामायण गाथा भाग 4**
+- यज्ञ की अग्नि से कौन निकला? 😱 राजा दशरथ का पुत्रकामेष्टि यज्ञ | Ramayana भाग 5 → **यज्ञ से कौन प्रकट हुआ? bhagwan vishnu ke 24 avatar | Ramayana भाग 5 🔥**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
@@ -89,25 +89,34 @@ short_poempaduka_2, short_songbhairava_1, lankadhi08, ramayana305, ramayana306, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 520 (public repo: no limit)
-- YouTube quota today (Pacific): 909 / 9,800
+- GitHub minutes this month: 757 (public repo: no limit)
+- YouTube quota today (Pacific): 920 / 9,800
 
 ## This run
 ```
-01 Dec 11:40 PM IST] health ok | YouTube quota used today 816 | GitHub minutes this month 440
-02 Dec 12:43 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 46123s) | gemini-3)
-02 Dec 12:49 AM IST] pictures for short_poempaduka_2
-02 Dec 12:54 AM IST] render short_poempaduka_2_short1
-02 Dec 12:57 AM IST] metadata short_poempaduka_2
-02 Dec 12:57 AM IST] short_poempaduka_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-02 Dec 12:57 AM IST] pictures for short_songbhairava_1
-02 Dec 12:57 AM IST] pictures for lankadhi08
-02 Dec 12:57 AM IST] metadata lankadhi08
-02 Dec 12:57 AM IST] pictures for ramayana305
-02 Dec 12:57 AM IST] metadata ramayana305
-02 Dec 12:57 AM IST] pictures for dashanan09
-02 Dec 12:57 AM IST] metadata dashanan09
-02 Dec 12:57 AM IST] queue worked through
-02 Dec 12:58 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 45115s) | gemini-3)
-02 Dec 12:58 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 45111s) | gemini-3)
+03 Dec 06:31 AM IST] pictures for short_poempaduka_2
+03 Dec 06:31 AM IST] metadata short_poempaduka_2
+03 Dec 06:32 AM IST] standalone Short short_poempaduka_2 uploaded: https://youtu.be/4w-KYylWKSA
+03 Dec 06:32 AM IST] short_poempaduka_2 complete
+03 Dec 06:32 AM IST] pictures for short_songbhairava_1
+03 Dec 06:32 AM IST] metadata short_songbhairava_1
+03 Dec 06:33 AM IST] standalone Short short_songbhairava_1 uploaded: https://youtu.be/r-QKrA_JRBg
+03 Dec 06:33 AM IST] short_songbhairava_1 complete
+03 Dec 06:33 AM IST] pictures for lankadhi08
+03 Dec 06:33 AM IST] stopping for now: not enough time left in this run for the renders - continuing next run
+03 Dec 06:36 AM IST] empty slot filled with a backup Short: कल्कि अवतार के दिव्य घोड़े देवदत्त का रहस्य (भाग 1) - https://youtu.be/UDuC4EzLdxU
+03 Dec 06:41 AM IST] pictures for short_avatars_1
+03 Dec 06:45 AM IST] render short_avatars_1_short1
+03 Dec 06:47 AM IST] metadata short_avatars_1
+03 Dec 06:47 AM IST] empty slot filled with a trending Short: भगवान विष्णु के 24 अवतार: सनकादि से कल्कि तक - https://youtu.be/DWfJl6sac1Y
+03 Dec 06:48 AM IST] render prodday261203_short1
+03 Dec 06:52 AM IST] metadata prodday261203
+03 Dec 06:52 AM IST] product Short with 10 products: https://youtu.be/cELN0Zylric
+03 Dec 06:59 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23524s) | gemini-3)
+03 Dec 07:02 AM IST] promotion Short uploaded (unlisted): https://youtu.be/_JkuuX3X7xk
+03 Dec 07:02 AM IST] promotion Short uploaded (unlisted): https://youtu.be/HBDSeISOU2s
+03 Dec 07:02 AM IST] promotion Short uploaded (unlisted): https://youtu.be/TZlgTX7qVxE
+03 Dec 07:03 AM IST] promotion Short uploaded (unlisted): https://youtu.be/wNzIBhQxwC4
+03 Dec 07:03 AM IST] promotion Short uploaded (unlisted): https://youtu.be/edHucKmo0yQ
+03 Dec 07:03 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23192s) | gemini-3)
 ```
