@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 03 Dec 2026, 07:07 AM IST by the bot._
+_Updated 03 Dec 2026, 07:55 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 03 Dec 2026, 07:07 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_songdevotion_1, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - short_promopromo_3_short1: https://youtu.be/edHucKmo0yQ
@@ -89,34 +89,24 @@ lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 757 (public repo: no limit)
-- YouTube quota today (Pacific): 920 / 9,800
+- GitHub minutes this month: 803 (public repo: no limit)
+- YouTube quota today (Pacific): 937 / 9,800
 
 ## This run
 ```
-03 Dec 06:31 AM IST] pictures for short_poempaduka_2
-03 Dec 06:31 AM IST] metadata short_poempaduka_2
-03 Dec 06:32 AM IST] standalone Short short_poempaduka_2 uploaded: https://youtu.be/4w-KYylWKSA
-03 Dec 06:32 AM IST] short_poempaduka_2 complete
-03 Dec 06:32 AM IST] pictures for short_songbhairava_1
-03 Dec 06:32 AM IST] metadata short_songbhairava_1
-03 Dec 06:33 AM IST] standalone Short short_songbhairava_1 uploaded: https://youtu.be/r-QKrA_JRBg
-03 Dec 06:33 AM IST] short_songbhairava_1 complete
-03 Dec 06:33 AM IST] pictures for lankadhi08
-03 Dec 06:33 AM IST] stopping for now: not enough time left in this run for the renders - continuing next run
-03 Dec 06:36 AM IST] empty slot filled with a backup Short: कल्कि अवतार के दिव्य घोड़े देवदत्त का रहस्य (भाग 1) - https://youtu.be/UDuC4EzLdxU
-03 Dec 06:41 AM IST] pictures for short_avatars_1
-03 Dec 06:45 AM IST] render short_avatars_1_short1
-03 Dec 06:47 AM IST] metadata short_avatars_1
-03 Dec 06:47 AM IST] empty slot filled with a trending Short: भगवान विष्णु के 24 अवतार: सनकादि से कल्कि तक - https://youtu.be/DWfJl6sac1Y
-03 Dec 06:48 AM IST] render prodday261203_short1
-03 Dec 06:52 AM IST] metadata prodday261203
-03 Dec 06:52 AM IST] product Short with 10 products: https://youtu.be/cELN0Zylric
-03 Dec 06:59 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23524s) | gemini-3)
-03 Dec 07:02 AM IST] promotion Short uploaded (unlisted): https://youtu.be/_JkuuX3X7xk
-03 Dec 07:02 AM IST] promotion Short uploaded (unlisted): https://youtu.be/HBDSeISOU2s
-03 Dec 07:02 AM IST] promotion Short uploaded (unlisted): https://youtu.be/TZlgTX7qVxE
-03 Dec 07:03 AM IST] promotion Short uploaded (unlisted): https://youtu.be/wNzIBhQxwC4
-03 Dec 07:03 AM IST] promotion Short uploaded (unlisted): https://youtu.be/edHucKmo0yQ
-03 Dec 07:03 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23192s) | gemini-3)
+03 Dec 07:11 AM IST] health ok | YouTube quota used today 920 | GitHub minutes this month 757
+03 Dec 07:45 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 20772s) | gemini-3)
+03 Dec 07:45 AM IST] pictures for short_songdevotion_1
+03 Dec 07:52 AM IST] render short_songdevotion_1_short1
+03 Dec 07:55 AM IST] metadata short_songdevotion_1
+03 Dec 07:55 AM IST] short_songdevotion_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+03 Dec 07:55 AM IST] pictures for lankadhi08
+03 Dec 07:55 AM IST] metadata lankadhi08
+03 Dec 07:55 AM IST] pictures for ramayana305
+03 Dec 07:55 AM IST] metadata ramayana305
+03 Dec 07:55 AM IST] pictures for dashanan09
+03 Dec 07:55 AM IST] metadata dashanan09
+03 Dec 07:55 AM IST] queue worked through
+03 Dec 07:55 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 20055s) | gemini-3)
+03 Dec 07:55 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 20055s) | gemini-3)
 ```
