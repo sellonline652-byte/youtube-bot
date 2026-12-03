@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 03 Dec 2026, 06:32 PM IST by the bot._
+_Updated 03 Dec 2026, 07:16 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 03 Dec 2026, 06:32 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+short_songbhajan_19, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - short_promopromo_8_short1: https://youtu.be/O3oxeqR8whE
@@ -89,34 +89,23 @@ lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1058 (public repo: no limit)
-- YouTube quota today (Pacific): 246 / 9,800
+- GitHub minutes this month: 1101 (public repo: no limit)
+- YouTube quota today (Pacific): 363 / 9,800
 
 ## This run
 ```
-03 Dec 05:24 PM IST] short_poemdevotion_4 complete
-03 Dec 05:24 PM IST] pictures for short_songdevotion_1
-03 Dec 05:24 PM IST] metadata short_songdevotion_1
-03 Dec 05:24 PM IST] standalone Short short_songdevotion_1 uploaded: https://youtu.be/yWCBZxG2WKA
-03 Dec 05:24 PM IST] short_songdevotion_1 complete
-03 Dec 05:24 PM IST] pictures for lankadhi08
-03 Dec 05:24 PM IST] stopping for now: not enough time left in this run for the renders - continuing next run
-03 Dec 05:36 PM IST] fill empty slots: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 71614s) | gemini-3)
-03 Dec 05:42 PM IST] pictures for short_dharma_3
-03 Dec 05:53 PM IST] render short_dharma_3_short1
-03 Dec 05:57 PM IST] metadata short_dharma_3
-03 Dec 05:57 PM IST] backup Short ready: Why Lord Kalki Avatar Will Fight The Demon Koka-Vikoka (1/2)
-03 Dec 06:07 PM IST] pictures for short_prophecy_1
-03 Dec 06:12 PM IST] render short_prophecy_1_short1
-03 Dec 06:17 PM IST] metadata short_prophecy_1
-03 Dec 06:17 PM IST] backup Short ready: कल्कि अवतार 2026: विष्णु कब लौटेंगे? (2/2)
-03 Dec 06:20 PM IST] promotion Short uploaded (unlisted): https://youtu.be/eAUpD77rLwU
-03 Dec 06:23 PM IST] promotion Short uploaded (unlisted): https://youtu.be/h2bgwe3_--E
-03 Dec 06:27 PM IST] promotion Short uploaded (unlisted): https://youtu.be/HOpXWu7B2mk
-03 Dec 06:27 PM IST] promotion Short uploaded (unlisted): https://youtu.be/1o_cz0-LkRo
-03 Dec 06:27 PM IST] promotion Short uploaded (unlisted): https://youtu.be/BxGkp9dcYsQ
-03 Dec 06:30 PM IST] promotion Short uploaded (unlisted): https://youtu.be/K13Eoirc6Cc
-03 Dec 06:30 PM IST] promotion Short uploaded (unlisted): https://youtu.be/p7j2raC7HLg
-03 Dec 06:31 PM IST] promotion Short uploaded (unlisted): https://youtu.be/O3oxeqR8whE
-03 Dec 06:31 PM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 68317s) | gemini-3)
+03 Dec 06:35 PM IST] health ok | YouTube quota used today 246 | GitHub minutes this month 1058
+03 Dec 07:06 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 66320s) | gemini-3)
+03 Dec 07:06 PM IST] pictures for short_songbhajan_19
+03 Dec 07:12 PM IST] render short_songbhajan_19_short1
+03 Dec 07:15 PM IST] metadata short_songbhajan_19
+03 Dec 07:15 PM IST] short_songbhajan_19_short1: upload waits (10 uploads done today - rest upload after the reset)
+03 Dec 07:15 PM IST] pictures for lankadhi08
+03 Dec 07:15 PM IST] metadata lankadhi08
+03 Dec 07:15 PM IST] pictures for ramayana305
+03 Dec 07:15 PM IST] metadata ramayana305
+03 Dec 07:15 PM IST] pictures for dashanan09
+03 Dec 07:15 PM IST] metadata dashanan09
+03 Dec 07:15 PM IST] queue worked through
+03 Dec 07:15 PM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 65644s) | gemini-3)
 ```
