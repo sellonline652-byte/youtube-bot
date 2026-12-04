@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 04 Dec 2026, 07:11 AM IST by the bot._
+_Updated 04 Dec 2026, 11:06 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,17 +53,17 @@ _Updated 04 Dec 2026, 07:11 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemanguish_2, short_songbhajan_19, lankadhi08, ramayana305, ramayana306, ramayana307, dashanan09
+ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
-- short_promopromo_8_short1: https://youtu.be/O3oxeqR8whE
-- short_promosaga_1_short1: https://youtu.be/p7j2raC7HLg
-- short_promopromo_7_short1: https://youtu.be/K13Eoirc6Cc
-- short_promopromo_6_short1: https://youtu.be/BxGkp9dcYsQ
-- short_promobhakti_1_short1: https://youtu.be/1o_cz0-LkRo
-- short_promopromo_5_short1: https://youtu.be/HOpXWu7B2mk
-- short_promoepic_1_short1: https://youtu.be/h2bgwe3_--E
-- short_promopromo_4_short1: https://youtu.be/eAUpD77rLwU
+- ramayana306_short1: https://youtu.be/YTz0Iq_MIy0
+- ramayana306: https://youtu.be/Myi_U0sDZg0
+- ramayana305_short2: https://youtu.be/NB5bk-f0-hY
+- ramayana305_short1: https://youtu.be/pl50cYqVgfI
+- ramayana305: https://youtu.be/z12bu4wm2Xs
+- lankadhi08_short2: https://youtu.be/-7m_khLRHfg
+- lankadhi08_short1: https://youtu.be/5XbefYaGWxA
+- lankadhi08: https://youtu.be/XWJeMA_oUJA
 
 ## Titles the bot improved
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या हनुमान जी का गणित सच था? Vishnu Ke 24 Avatar ☀️ #shorts**
@@ -73,13 +73,13 @@ short_poemanguish_2, short_songbhajan_19, lankadhi08, ramayana305, ramayana306, 
 - यज्ञ की अग्नि से कौन निकला? 😱 राजा दशरथ का पुत्रकामेष्टि यज्ञ | Ramayana भाग 5 → **यज्ञ से कौन प्रकट हुआ? bhagwan vishnu ke 24 avatar | Ramayana भाग 5 🔥**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-04: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - uploads when an upload is free
 - 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
 - 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
 - 2026-11-28: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - uploads when an upload is free
 - 2026-11-27: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - uploads when an upload is free
 - 2026-11-26: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - uploads when an upload is free
-- 2026-11-25: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -89,23 +89,34 @@ short_poemanguish_2, short_songbhajan_19, lankadhi08, ramayana305, ramayana306, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1223 (public repo: no limit)
-- YouTube quota today (Pacific): 481 / 9,800
+- GitHub minutes this month: 1341 (public repo: no limit)
+- YouTube quota today (Pacific): 1257 / 9,800
 
 ## This run
 ```
-04 Dec 06:38 AM IST] health ok | YouTube quota used today 414 | GitHub minutes this month 1189
-04 Dec 06:40 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 24664s) | gemini-3)
-04 Dec 06:40 AM IST] pictures for short_poemanguish_2
-04 Dec 06:40 AM IST] metadata short_poemanguish_2
-04 Dec 06:40 AM IST] short_poemanguish_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-04 Dec 06:40 AM IST] pictures for short_songbhajan_19
-04 Dec 06:40 AM IST] pictures for lankadhi08
-04 Dec 06:40 AM IST] metadata lankadhi08
-04 Dec 06:41 AM IST] pictures for ramayana305
-04 Dec 06:41 AM IST] metadata ramayana305
-04 Dec 06:41 AM IST] pictures for dashanan09
-04 Dec 06:41 AM IST] metadata dashanan09
-04 Dec 06:41 AM IST] queue worked through
-04 Dec 07:11 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 22706s) | gemini-3)
+04 Dec 09:25 PM IST] pictures for lankadhi08
+04 Dec 09:25 PM IST] metadata lankadhi08
+04 Dec 09:26 PM IST] metadata lankadhi08
+04 Dec 09:27 PM IST] metadata lankadhi08
+04 Dec 09:27 PM IST] lankadhi08 complete
+04 Dec 09:27 PM IST] pictures for ramayana305
+04 Dec 09:27 PM IST] metadata ramayana305
+04 Dec 09:28 PM IST] metadata ramayana305
+04 Dec 09:29 PM IST] metadata ramayana305
+04 Dec 09:29 PM IST] ramayana305 complete
+04 Dec 09:29 PM IST] pictures for ramayana306
+04 Dec 09:29 PM IST] render ramayana306
+04 Dec 10:03 PM IST] metadata ramayana306
+04 Dec 10:05 PM IST] render ramayana306_short1
+04 Dec 10:10 PM IST] metadata ramayana306
+04 Dec 10:11 PM IST] render ramayana306_short2
+04 Dec 10:14 PM IST] metadata ramayana306
+04 Dec 10:14 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
+04 Dec 10:14 PM IST] pictures for dashanan09
+04 Dec 10:14 PM IST] metadata dashanan09
+04 Dec 10:14 PM IST] queue worked through
+04 Dec 10:45 PM IST] pictures for short_promoravana_1
+04 Dec 10:52 PM IST] render short_promoravana_1_short1
+04 Dec 10:55 PM IST] metadata short_promoravana_1
+04 Dec 10:55 PM IST] promotion Short made: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद - uploads when an upload is free
 ```
