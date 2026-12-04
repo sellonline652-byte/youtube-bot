@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 04 Dec 2026, 01:08 AM IST by the bot._
+_Updated 04 Dec 2026, 07:11 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.93 | 10.0 |
+| Watch hours / day (28-day avg) | 0.89 | 10.0 |
 | New subscribers / day | -0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 331.2 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 331.7 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -89,24 +89,23 @@ short_poemanguish_2, short_songbhajan_19, lankadhi08, ramayana305, ramayana306, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1189 (public repo: no limit)
-- YouTube quota today (Pacific): 414 / 9,800
+- GitHub minutes this month: 1223 (public repo: no limit)
+- YouTube quota today (Pacific): 481 / 9,800
 
 ## This run
 ```
-03 Dec 11:42 PM IST] health ok | YouTube quota used today 363 | GitHub minutes this month 1101
-04 Dec 12:54 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 45451s) | gemini-3)
-04 Dec 12:54 AM IST] pictures for short_poemanguish_2
-04 Dec 01:00 AM IST] render short_poemanguish_2_short1
-04 Dec 01:04 AM IST] metadata short_poemanguish_2
-04 Dec 01:04 AM IST] short_poemanguish_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-04 Dec 01:04 AM IST] pictures for short_songbhajan_19
-04 Dec 01:04 AM IST] pictures for lankadhi08
-04 Dec 01:04 AM IST] metadata lankadhi08
-04 Dec 01:04 AM IST] pictures for ramayana305
-04 Dec 01:04 AM IST] metadata ramayana305
-04 Dec 01:04 AM IST] pictures for dashanan09
-04 Dec 01:04 AM IST] metadata dashanan09
-04 Dec 01:04 AM IST] queue worked through
-04 Dec 01:04 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 44725s) | gemini-3)
+04 Dec 06:38 AM IST] health ok | YouTube quota used today 414 | GitHub minutes this month 1189
+04 Dec 06:40 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 24664s) | gemini-3)
+04 Dec 06:40 AM IST] pictures for short_poemanguish_2
+04 Dec 06:40 AM IST] metadata short_poemanguish_2
+04 Dec 06:40 AM IST] short_poemanguish_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+04 Dec 06:40 AM IST] pictures for short_songbhajan_19
+04 Dec 06:40 AM IST] pictures for lankadhi08
+04 Dec 06:40 AM IST] metadata lankadhi08
+04 Dec 06:41 AM IST] pictures for ramayana305
+04 Dec 06:41 AM IST] metadata ramayana305
+04 Dec 06:41 AM IST] pictures for dashanan09
+04 Dec 06:41 AM IST] metadata dashanan09
+04 Dec 06:41 AM IST] queue worked through
+04 Dec 07:11 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 22706s) | gemini-3)
 ```
