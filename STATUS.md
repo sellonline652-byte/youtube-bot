@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 04 Dec 2026, 11:06 PM IST by the bot._
+_Updated 05 Dec 2026, 01:43 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -53,7 +53,7 @@ _Updated 04 Dec 2026, 11:06 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-ramayana306, ramayana307, dashanan09
+short_songhymn_8, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - ramayana306_short1: https://youtu.be/YTz0Iq_MIy0
@@ -73,13 +73,13 @@ ramayana306, ramayana307, dashanan09
 - यज्ञ की अग्नि से कौन निकला? 😱 राजा दशरथ का पुत्रकामेष्टि यज्ञ | Ramayana भाग 5 → **यज्ञ से कौन प्रकट हुआ? bhagwan vishnu ke 24 avatar | Ramayana भाग 5 🔥**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
 - 2026-12-04: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - uploads when an upload is free
 - 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
 - 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
 - 2026-11-28: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - uploads when an upload is free
 - 2026-11-27: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - uploads when an upload is free
-- 2026-11-26: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -89,34 +89,22 @@ ramayana306, ramayana307, dashanan09
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1341 (public repo: no limit)
-- YouTube quota today (Pacific): 1257 / 9,800
+- GitHub minutes this month: 1494 (public repo: no limit)
+- YouTube quota today (Pacific): 1308 / 9,800
 
 ## This run
 ```
-04 Dec 09:25 PM IST] pictures for lankadhi08
-04 Dec 09:25 PM IST] metadata lankadhi08
-04 Dec 09:26 PM IST] metadata lankadhi08
-04 Dec 09:27 PM IST] metadata lankadhi08
-04 Dec 09:27 PM IST] lankadhi08 complete
-04 Dec 09:27 PM IST] pictures for ramayana305
-04 Dec 09:27 PM IST] metadata ramayana305
-04 Dec 09:28 PM IST] metadata ramayana305
-04 Dec 09:29 PM IST] metadata ramayana305
-04 Dec 09:29 PM IST] ramayana305 complete
-04 Dec 09:29 PM IST] pictures for ramayana306
-04 Dec 09:29 PM IST] render ramayana306
-04 Dec 10:03 PM IST] metadata ramayana306
-04 Dec 10:05 PM IST] render ramayana306_short1
-04 Dec 10:10 PM IST] metadata ramayana306
-04 Dec 10:11 PM IST] render ramayana306_short2
-04 Dec 10:14 PM IST] metadata ramayana306
-04 Dec 10:14 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
-04 Dec 10:14 PM IST] pictures for dashanan09
-04 Dec 10:14 PM IST] metadata dashanan09
-04 Dec 10:14 PM IST] queue worked through
-04 Dec 10:45 PM IST] pictures for short_promoravana_1
-04 Dec 10:52 PM IST] render short_promoravana_1_short1
-04 Dec 10:55 PM IST] metadata short_promoravana_1
-04 Dec 10:55 PM IST] promotion Short made: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद - uploads when an upload is free
+04 Dec 11:12 PM IST] health ok | YouTube quota used today 1257 | GitHub minutes this month 1341
+05 Dec 12:39 AM IST] pictures for short_songhymn_8
+05 Dec 12:45 AM IST] render short_songhymn_8_short1
+05 Dec 12:52 AM IST] metadata short_songhymn_8
+05 Dec 12:52 AM IST] short_songhymn_8_short1: upload waits (10 uploads done today - rest upload after the reset)
+05 Dec 12:52 AM IST] pictures for ramayana306
+05 Dec 12:52 AM IST] pictures for dashanan09
+05 Dec 12:52 AM IST] metadata dashanan09
+05 Dec 12:52 AM IST] queue worked through
+05 Dec 01:31 AM IST] pictures for short_promoepic_6
+05 Dec 01:39 AM IST] render short_promoepic_6_short1
+05 Dec 01:42 AM IST] metadata short_promoepic_6
+05 Dec 01:42 AM IST] promotion Short made: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Va - uploads when an upload is free
 ```
