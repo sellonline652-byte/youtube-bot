@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 05 Dec 2026, 05:43 AM IST by the bot._
+_Updated 05 Dec 2026, 09:11 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -18,13 +18,16 @@ _Updated 05 Dec 2026, 05:43 AM IST by the bot._
 | दशानन: लंकापति का उदय और पतन | hi | main | active | 9/30 | ⏳ |
 | दशानन: मर्यादा और अहंकार का महायुद्ध | hi | main | active | 8/30 | ⏳ |
 | दशानन और मर्यादा: रावण का अंत | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान: दिव्य उत्पत्ति और अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | एक घातक भूल: कलयुग का आगमन | hi | main | next | 0/3 | ⏳ |
 | I Regressed 30 Days Before the Glitch Apocalypse | en | main | done | 10/10 | ✅ |
 | कल्कि | hi | main | done | 15/15 | ✅ |
 | कलि संहार: कल्कि अवतार और महायुद्ध | hi | main | done | 5/5 | ✅ |
 | लंकाधिपति: रावण की अनकही गाथा | hi | main | active | 8/30 | ⏳ |
+| महाबली हनुमान: दिव्य गाथा | hi | main | active | 0/30 | ⏳ |
 | मर्यादा और अहंकार: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | श्री नृसिंह कवच: उत्पत्ति, रहस्य और संपूर्ण अर्थ | hi | main | done | 2/2 | ✅ |
+| पवनपुत्र हनुमान: रुद्र अवतार से चिरंजीवी तक | hi | main | active | 0/30 | ⏳ |
 | रक्तबीज बनाम महिषासुर: महाप्रलय | hi | main | done | 5/5 | ✅ |
 | रामायण: रावण का उदय और पतन | hi | main | next | 0/30 | ⏳ |
 | श्रीराम वनवास: धर्म, त्याग और महासंकल्प | hi | main | active | 0/30 | ⏳ |
@@ -47,13 +50,14 @@ _Updated 05 Dec 2026, 05:43 AM IST by the bot._
 | रावण: महाशक्ति का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | रावण: ब्रह्मांड का अधिनायक | hi | main | active | 0/30 | ⏳ |
 | ऋणानुबंध: रावण और राम | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान: महागाथा | hi | main | active | 0/30 | ⏳ |
 | मर्यादा पुरुषोत्तम: राम और रावण की गाथा | hi | main | active | 0/30 | ⏳ |
 | लकापति: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | द वेल क्रैक्स: महाप्रलय | hi | main | done | 5/5 | – |
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemexile_2, short_songhymn_8, ramayana306, ramayana307, dashanan09
+short_devotion_14, short_devotion_13, short_devotion_12, short_devotion_11, short_devotion_10, short_devotion_9, short_devotion_8, short_devotion_7, short_devotion_6, short_devotion_5, short_devotion_4, short_devotion_3
 
 ## Latest uploads
 - ramayana306_short1: https://youtu.be/YTz0Iq_MIy0
@@ -89,19 +93,22 @@ short_poemexile_2, short_songhymn_8, ramayana306, ramayana307, dashanan09
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1552 (public repo: no limit)
-- YouTube quota today (Pacific): 1425 / 9,800
+- GitHub minutes this month: 1625 (public repo: no limit)
+- YouTube quota today (Pacific): 2348 / 9,800
 
 ## This run
 ```
-05 Dec 04:47 AM IST] health ok | YouTube quota used today 1308 | GitHub minutes this month 1494
-05 Dec 05:32 AM IST] pictures for short_poemexile_2
-05 Dec 05:38 AM IST] render short_poemexile_2_short1
-05 Dec 05:41 AM IST] metadata short_poemexile_2
-05 Dec 05:41 AM IST] short_poemexile_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-05 Dec 05:41 AM IST] pictures for short_songhymn_8
-05 Dec 05:41 AM IST] pictures for ramayana306
-05 Dec 05:41 AM IST] pictures for dashanan09
-05 Dec 05:41 AM IST] metadata dashanan09
-05 Dec 05:41 AM IST] queue worked through
+05 Dec 08:00 AM IST] health ok | YouTube quota used today 1425 | GitHub minutes this month 1552
+05 Dec 08:59 AM IST] planner: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 16216s) | gemini-3)
+05 Dec 09:01 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 16202s) | gemini-3)
+05 Dec 09:01 AM IST] pictures for short_devotion_1
+05 Dec 09:08 AM IST] render short_devotion_1_short1
+05 Dec 09:11 AM IST] metadata short_devotion_1
+05 Dec 09:11 AM IST] short_devotion_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+05 Dec 09:11 AM IST] pictures for short_poemexile_2
+05 Dec 09:11 AM IST] pictures for short_songhymn_8
+05 Dec 09:11 AM IST] pictures for ramayana306
+05 Dec 09:11 AM IST] pictures for dashanan09
+05 Dec 09:11 AM IST] metadata dashanan09
+05 Dec 09:11 AM IST] queue worked through
 ```
