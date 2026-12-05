@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 05 Dec 2026, 09:11 AM IST by the bot._
+_Updated 05 Dec 2026, 03:32 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -11,6 +11,7 @@ _Updated 05 Dec 2026, 09:11 AM IST by the bot._
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
 |---|---|---|---|---|---|
+| अनंत शक्ति: हनुमान और अष्ट सिद्धि | hi | main | next | 0/30 | ⏳ |
 | अश्वत्थामा का प्रतिशोध: महाभारत की 18वीं रात | hi | main | active | 0/5 | ⏳ |
 | बप्पा रावल: मेवाड़ का सूर्य और अरबों का अंत | hi | main | done | 4/4 | ✅ |
 | माँ छिन्नमस्ता साधना: गुप्त तंत्र और कटी मुंड का रहस्य | hi | main | done | 3/3 | ✅ |
@@ -21,13 +22,21 @@ _Updated 05 Dec 2026, 09:11 AM IST by the bot._
 | श्री हनुमान: दिव्य उत्पत्ति और अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | एक घातक भूल: कलयुग का आगमन | hi | main | next | 0/3 | ⏳ |
 | I Regressed 30 Days Before the Glitch Apocalypse | en | main | done | 10/10 | ✅ |
+| श्री हनुमान गाथा: किष्किंधा कांड | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान: महागाथा | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान महागाथा | hi | main | next | 0/30 | ⏳ |
+| हनुमान: अनंत शक्ति | hi | main | active | 0/30 | ⏳ |
 | कल्कि | hi | main | done | 15/15 | ✅ |
 | कलि संहार: कल्कि अवतार और महायुद्ध | hi | main | done | 5/5 | ✅ |
+| लंका एडवेंचर्स: श्री हनुमान महागाथा | hi | main | active | 0/30 | ⏳ |
 | लंकाधिपति: रावण की अनकही गाथा | hi | main | active | 8/30 | ⏳ |
 | महाबली हनुमान: दिव्य गाथा | hi | main | active | 0/30 | ⏳ |
+| महाबली: हनुमान की शाश्वत यात्रा | hi | main | active | 0/30 | ⏳ |
+| महाबली हनुमान: ज्ञानपुंज | hi | main | next | 0/30 | ⏳ |
 | मर्यादा और अहंकार: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | श्री नृसिंह कवच: उत्पत्ति, रहस्य और संपूर्ण अर्थ | hi | main | done | 2/2 | ✅ |
 | पवनपुत्र हनुमान: रुद्र अवतार से चिरंजीवी तक | hi | main | active | 0/30 | ⏳ |
+| पवनपुत्र: महाबली हनुमान की अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | रक्तबीज बनाम महिषासुर: महाप्रलय | hi | main | done | 5/5 | ✅ |
 | रामायण: रावण का उदय और पतन | hi | main | next | 0/30 | ⏳ |
 | श्रीराम वनवास: धर्म, त्याग और महासंकल्प | hi | main | active | 0/30 | ⏳ |
@@ -51,13 +60,18 @@ _Updated 05 Dec 2026, 09:11 AM IST by the bot._
 | रावण: ब्रह्मांड का अधिनायक | hi | main | active | 0/30 | ⏳ |
 | ऋणानुबंध: रावण और राम | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान: महागाथा | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान महागाथा: अनंत शक्ति का उदय | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान महागाथा: अनंत शक्ति | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान महागाथा: अनंत शक्ति का जागरण | hi | main | next | 0/30 | ⏳ |
+| महाबली हनुमान: चिरंजीवी गाथा | hi | main | next | 0/30 | ⏳ |
 | मर्यादा पुरुषोत्तम: राम और रावण की गाथा | hi | main | active | 0/30 | ⏳ |
 | लकापति: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
+| बजरंगबली: रामदूत की महागाथा | hi | main | active | 0/30 | ⏳ |
 | द वेल क्रैक्स: महाप्रलय | hi | main | done | 5/5 | – |
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_devotion_14, short_devotion_13, short_devotion_12, short_devotion_11, short_devotion_10, short_devotion_9, short_devotion_8, short_devotion_7, short_devotion_6, short_devotion_5, short_devotion_4, short_devotion_3
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
 - ramayana306_short1: https://youtu.be/YTz0Iq_MIy0
@@ -93,22 +107,25 @@ short_devotion_14, short_devotion_13, short_devotion_12, short_devotion_11, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1625 (public repo: no limit)
-- YouTube quota today (Pacific): 2348 / 9,800
+- GitHub minutes this month: 1758 (public repo: no limit)
+- YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-05 Dec 08:00 AM IST] health ok | YouTube quota used today 1425 | GitHub minutes this month 1552
-05 Dec 08:59 AM IST] planner: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 16216s) | gemini-3)
-05 Dec 09:01 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 16202s) | gemini-3)
-05 Dec 09:01 AM IST] pictures for short_devotion_1
-05 Dec 09:08 AM IST] render short_devotion_1_short1
-05 Dec 09:11 AM IST] metadata short_devotion_1
-05 Dec 09:11 AM IST] short_devotion_1_short1: upload waits (10 uploads done today - rest upload after the reset)
-05 Dec 09:11 AM IST] pictures for short_poemexile_2
-05 Dec 09:11 AM IST] pictures for short_songhymn_8
-05 Dec 09:11 AM IST] pictures for ramayana306
-05 Dec 09:11 AM IST] pictures for dashanan09
-05 Dec 09:11 AM IST] metadata dashanan09
-05 Dec 09:11 AM IST] queue worked through
+05 Dec 01:21 PM IST] health ok | YouTube quota used today 2348 | GitHub minutes this month 1625
+05 Dec 03:21 PM IST] planner: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 79755s) | gemini-3)
+05 Dec 03:24 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 79653s) | gemini-3)
+05 Dec 03:24 PM IST] pictures for short_devotion_15
+05 Dec 03:29 PM IST] render short_devotion_15_short1
+05 Dec 03:32 PM IST] metadata short_devotion_15
+05 Dec 03:32 PM IST] short_devotion_15_short1: upload waits (YouTube quota: 10000 used today, need 110)
+05 Dec 03:32 PM IST] pictures for short_devotion_1
+05 Dec 03:32 PM IST] pictures for short_poemexile_2
+05 Dec 03:32 PM IST] pictures for short_songhymn_8
+05 Dec 03:32 PM IST] pictures for ramayana306
+05 Dec 03:32 PM IST] pictures for dashanan09
+05 Dec 03:32 PM IST] metadata dashanan09
+05 Dec 03:32 PM IST] queue worked through
+05 Dec 03:32 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+05 Dec 03:32 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
 ```
