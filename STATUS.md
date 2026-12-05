@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 05 Dec 2026, 03:32 PM IST by the bot._
+_Updated 05 Dec 2026, 09:43 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -107,25 +107,14 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1758 (public repo: no limit)
+- GitHub minutes this month: 1760 (public repo: no limit)
 - YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-05 Dec 01:21 PM IST] health ok | YouTube quota used today 2348 | GitHub minutes this month 1625
-05 Dec 03:21 PM IST] planner: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 79755s) | gemini-3)
-05 Dec 03:24 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 79653s) | gemini-3)
-05 Dec 03:24 PM IST] pictures for short_devotion_15
-05 Dec 03:29 PM IST] render short_devotion_15_short1
-05 Dec 03:32 PM IST] metadata short_devotion_15
-05 Dec 03:32 PM IST] short_devotion_15_short1: upload waits (YouTube quota: 10000 used today, need 110)
-05 Dec 03:32 PM IST] pictures for short_devotion_1
-05 Dec 03:32 PM IST] pictures for short_poemexile_2
-05 Dec 03:32 PM IST] pictures for short_songhymn_8
-05 Dec 03:32 PM IST] pictures for ramayana306
-05 Dec 03:32 PM IST] pictures for dashanan09
-05 Dec 03:32 PM IST] metadata dashanan09
-05 Dec 03:32 PM IST] queue worked through
-05 Dec 03:32 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-05 Dec 03:32 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
+05 Dec 09:43 PM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1758
+05 Dec 09:43 PM IST] stopping for now: YouTube quota: 10000 used today, need 1
+05 Dec 09:43 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+05 Dec 09:43 PM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
+05 Dec 09:43 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
 ```
