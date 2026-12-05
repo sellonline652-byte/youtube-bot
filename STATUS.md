@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 05 Dec 2026, 01:43 AM IST by the bot._
+_Updated 05 Dec 2026, 05:43 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.89 | 10.0 |
-| New subscribers / day | -0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 331.7 | 4000 |
+| Watch hours / day (28-day avg) | 1.03 | 10.0 |
+| New subscribers / day | -0.18 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 336.6 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -53,7 +53,7 @@ _Updated 05 Dec 2026, 01:43 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songhymn_8, ramayana306, ramayana307, dashanan09
+short_poemexile_2, short_songhymn_8, ramayana306, ramayana307, dashanan09
 
 ## Latest uploads
 - ramayana306_short1: https://youtu.be/YTz0Iq_MIy0
@@ -66,11 +66,11 @@ short_songhymn_8, ramayana306, ramayana307, dashanan09
 - lankadhi08: https://youtu.be/XWJeMA_oUJA
 
 ## Titles the bot improved
-- NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या हनुमान जी का गणित सच था? Vishnu Ke 24 Avatar ☀️ #shorts**
 - महाभारत का प्राचीन परमाणु बम! 💥 #shorts #mythology #facts → **क्या महाभारत का ब्रह्मास्त्र परमाणु बम था? 💥 #shorts**
 - NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या NASA से पहले हनुमान जी ने नापी सूर्य की दूरी? ☀️ #shorts**
 - भाग 4 | अयोध्या का शोक और पुत्रकामेष्टि यज्ञ का संकल्प | रामायण गाथा → **क्यों पड़ा अयोध्या में शोक? पुत्रकामेष्टि यज्ञ और विष्णु अवतार 🚩 | रामायण गाथा भाग 4**
 - यज्ञ की अग्नि से कौन निकला? 😱 राजा दशरथ का पुत्रकामेष्टि यज्ञ | Ramayana भाग 5 → **यज्ञ से कौन प्रकट हुआ? bhagwan vishnu ke 24 avatar | Ramayana भाग 5 🔥**
+- गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
@@ -89,22 +89,19 @@ short_songhymn_8, ramayana306, ramayana307, dashanan09
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1494 (public repo: no limit)
-- YouTube quota today (Pacific): 1308 / 9,800
+- GitHub minutes this month: 1552 (public repo: no limit)
+- YouTube quota today (Pacific): 1425 / 9,800
 
 ## This run
 ```
-04 Dec 11:12 PM IST] health ok | YouTube quota used today 1257 | GitHub minutes this month 1341
-05 Dec 12:39 AM IST] pictures for short_songhymn_8
-05 Dec 12:45 AM IST] render short_songhymn_8_short1
-05 Dec 12:52 AM IST] metadata short_songhymn_8
-05 Dec 12:52 AM IST] short_songhymn_8_short1: upload waits (10 uploads done today - rest upload after the reset)
-05 Dec 12:52 AM IST] pictures for ramayana306
-05 Dec 12:52 AM IST] pictures for dashanan09
-05 Dec 12:52 AM IST] metadata dashanan09
-05 Dec 12:52 AM IST] queue worked through
-05 Dec 01:31 AM IST] pictures for short_promoepic_6
-05 Dec 01:39 AM IST] render short_promoepic_6_short1
-05 Dec 01:42 AM IST] metadata short_promoepic_6
-05 Dec 01:42 AM IST] promotion Short made: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Va - uploads when an upload is free
+05 Dec 04:47 AM IST] health ok | YouTube quota used today 1308 | GitHub minutes this month 1494
+05 Dec 05:32 AM IST] pictures for short_poemexile_2
+05 Dec 05:38 AM IST] render short_poemexile_2_short1
+05 Dec 05:41 AM IST] metadata short_poemexile_2
+05 Dec 05:41 AM IST] short_poemexile_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+05 Dec 05:41 AM IST] pictures for short_songhymn_8
+05 Dec 05:41 AM IST] pictures for ramayana306
+05 Dec 05:41 AM IST] pictures for dashanan09
+05 Dec 05:41 AM IST] metadata dashanan09
+05 Dec 05:41 AM IST] queue worked through
 ```
