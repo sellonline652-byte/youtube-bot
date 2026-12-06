@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 06 Dec 2026, 05:15 AM IST by the bot._
+_Updated 06 Dec 2026, 01:08 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -107,16 +107,16 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1824 (public repo: no limit)
+- GitHub minutes this month: 1826 (public repo: no limit)
 - YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-06 Dec 04:15 AM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1762
-06 Dec 04:15 AM IST] stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 04:15 AM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 04:15 AM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
-06 Dec 05:15 AM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 05:15 AM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 05:15 AM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
+06 Dec 01:08 PM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1824
+06 Dec 01:08 PM IST] stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 01:08 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 01:08 PM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
+06 Dec 01:08 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 01:08 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 01:08 PM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
 ```
