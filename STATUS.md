@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 06 Dec 2026, 01:08 PM IST by the bot._
+_Updated 06 Dec 2026, 11:26 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -11,7 +11,7 @@ _Updated 06 Dec 2026, 01:08 PM IST by the bot._
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
 |---|---|---|---|---|---|
-| अनंत शक्ति: हनुमान और अष्ट सिद्धि | hi | main | next | 0/30 | ⏳ |
+| अनंत शक्ति: हनुमान और अष्ट सिद्धि | hi | main | active | 0/30 | ⏳ |
 | अश्वत्थामा का प्रतिशोध: महाभारत की 18वीं रात | hi | main | active | 0/5 | ⏳ |
 | बप्पा रावल: मेवाड़ का सूर्य और अरबों का अंत | hi | main | done | 4/4 | ✅ |
 | माँ छिन्नमस्ता साधना: गुप्त तंत्र और कटी मुंड का रहस्य | hi | main | done | 3/3 | ✅ |
@@ -22,17 +22,20 @@ _Updated 06 Dec 2026, 01:08 PM IST by the bot._
 | श्री हनुमान: दिव्य उत्पत्ति और अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | एक घातक भूल: कलयुग का आगमन | hi | main | next | 0/3 | ⏳ |
 | I Regressed 30 Days Before the Glitch Apocalypse | en | main | done | 10/10 | ✅ |
+| श्री हनुमान: सनातन शक्ति और अमर गाथा | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान: दिव्य अवतार से शाश्वत चिरंजीवी गाथा | hi | main | next | 0/30 | ⏳ |
 | श्री हनुमान गाथा: किष्किंधा कांड | hi | main | active | 0/30 | ⏳ |
-| श्री हनुमान: महागाथा | hi | main | next | 0/30 | ⏳ |
-| श्री हनुमान महागाथा | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान: महागाथा | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान महागाथा | hi | main | active | 0/30 | ⏳ |
 | हनुमान: अनंत शक्ति | hi | main | active | 0/30 | ⏳ |
 | कल्कि | hi | main | done | 15/15 | ✅ |
 | कलि संहार: कल्कि अवतार और महायुद्ध | hi | main | done | 5/5 | ✅ |
 | लंका एडवेंचर्स: श्री हनुमान महागाथा | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान: लंका विजय गाथा | hi | main | active | 0/30 | ⏳ |
 | लंकाधिपति: रावण की अनकही गाथा | hi | main | active | 8/30 | ⏳ |
 | महाबली हनुमान: दिव्य गाथा | hi | main | active | 0/30 | ⏳ |
 | महाबली: हनुमान की शाश्वत यात्रा | hi | main | active | 0/30 | ⏳ |
-| महाबली हनुमान: ज्ञानपुंज | hi | main | next | 0/30 | ⏳ |
+| महाबली हनुमान: ज्ञानपुंज | hi | main | active | 0/30 | ⏳ |
 | मर्यादा और अहंकार: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | श्री नृसिंह कवच: उत्पत्ति, रहस्य और संपूर्ण अर्थ | hi | main | done | 2/2 | ✅ |
 | पवनपुत्र हनुमान: रुद्र अवतार से चिरंजीवी तक | hi | main | active | 0/30 | ⏳ |
@@ -44,6 +47,7 @@ _Updated 06 Dec 2026, 01:08 PM IST by the bot._
 | दशानन: रावण का उदय और राम कथा | hi | main | active | 0/30 | ⏳ |
 | रामायण: रावण का अहंकार और स्वर्ण मृग | hi | main | active | 0/30 | ⏳ |
 | श्रीराम कथा: पंचवटी से अशोक वाटिका | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान गाथा: लंका युद्ध और संजीवनी | hi | main | active | 0/30 | ⏳ |
 | सनातन रामायण: दशानन और मर्यादा पुरुषोत्तम | hi | main | next | 0/30 | ⏳ |
 | मर्यादा पुरुषोत्तम: रावण का उदय और पतन | hi | main | active | 7/30 | ⏳ |
 | रामायण: दशानन और धर्मयुद्ध | hi | main | active | 0/30 | ⏳ |
@@ -53,6 +57,7 @@ _Updated 06 Dec 2026, 01:08 PM IST by the bot._
 | मर्यादा और अहंकार: राम और रावण की अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | रामायण: दशानन और धर्म का उत्थान | hi | main | active | 0/30 | ⏳ |
 | मर्यादा पुरुषोत्तम: दशानन का उदय और पतन | hi | main | active | 0/30 | ⏳ |
+| रामभक्त हनुमान: समर्पण और अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | दशानन: साम्राज्य और विनाश | hi | main | next | 0/30 | ⏳ |
 | दशानन: धर्म, अहंकार और महासंग्राम | hi | main | active | 0/30 | ⏳ |
 | रावण: महाशक्ति का उदय और पतन | hi | main | next | 0/30 | ⏳ |
@@ -60,10 +65,11 @@ _Updated 06 Dec 2026, 01:08 PM IST by the bot._
 | रावण: ब्रह्मांड का अधिनायक | hi | main | active | 0/30 | ⏳ |
 | ऋणानुबंध: रावण और राम | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान: महागाथा | hi | main | active | 0/30 | ⏳ |
-| श्री हनुमान महागाथा: अनंत शक्ति का उदय | hi | main | next | 0/30 | ⏳ |
-| श्री हनुमान महागाथा: अनंत शक्ति | hi | main | next | 0/30 | ⏳ |
-| श्री हनुमान महागाथा: अनंत शक्ति का जागरण | hi | main | next | 0/30 | ⏳ |
-| महाबली हनुमान: चिरंजीवी गाथा | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान महागाथा: अनंत शक्ति का उदय | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान महागाथा: अनंत शक्ति | hi | main | active | 0/30 | ⏳ |
+| श्री हनुमान महागाथा: अनंत शक्ति का जागरण | hi | main | active | 0/30 | ⏳ |
+| महाबली हनुमान: चिरंजीवी गाथा | hi | main | active | 0/30 | ⏳ |
+| दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार | hi | main | next | 0/30 | ⏳ |
 | मर्यादा पुरुषोत्तम: राम और रावण की गाथा | hi | main | active | 0/30 | ⏳ |
 | लकापति: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | बजरंगबली: रामदूत की महागाथा | hi | main | active | 0/30 | ⏳ |
@@ -91,13 +97,13 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 - गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-06: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
 - 2026-12-04: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - uploads when an upload is free
 - 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
 - 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
 - 2026-11-28: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - uploads when an upload is free
-- 2026-11-27: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -107,16 +113,31 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1826 (public repo: no limit)
+- GitHub minutes this month: 1930 (public repo: no limit)
 - YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-06 Dec 01:08 PM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1824
-06 Dec 01:08 PM IST] stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 01:08 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 01:08 PM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
-06 Dec 01:08 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 01:08 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 01:08 PM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
+06 Dec 09:44 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 1826
+06 Dec 10:31 PM IST] pictures for short_devotion_16
+06 Dec 10:40 PM IST] render short_devotion_16_short1
+06 Dec 10:43 PM IST] metadata short_devotion_16
+06 Dec 10:43 PM IST] short_devotion_16_short1: upload waits (YouTube quota: 10000 used today, need 110)
+06 Dec 10:43 PM IST] pictures for short_devotion_15
+06 Dec 10:43 PM IST] pictures for short_devotion_2
+06 Dec 10:50 PM IST] render short_devotion_2_short1
+06 Dec 10:54 PM IST] pictures for short_devotion_1
+06 Dec 10:54 PM IST] pictures for short_poemexile_2
+06 Dec 10:54 PM IST] pictures for short_songhymn_8
+06 Dec 10:54 PM IST] pictures for ramayana306
+06 Dec 10:54 PM IST] pictures for dashanan09
+06 Dec 10:54 PM IST] metadata dashanan09
+06 Dec 10:54 PM IST] queue worked through
+06 Dec 10:54 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 10:54 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 10:54 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 10:56 PM IST] pictures for short_promoepic_7
+06 Dec 11:03 PM IST] render short_promoepic_7_short1
+06 Dec 11:07 PM IST] metadata short_promoepic_7
+06 Dec 11:07 PM IST] promotion Short made: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय औ - uploads when an upload is free
 ```
