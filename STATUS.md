@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 06 Dec 2026, 11:26 PM IST by the bot._
+_Updated 06 Dec 2026, 11:29 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -113,31 +113,15 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1930 (public repo: no limit)
+- GitHub minutes this month: 1932 (public repo: no limit)
 - YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-06 Dec 09:44 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 1826
-06 Dec 10:31 PM IST] pictures for short_devotion_16
-06 Dec 10:40 PM IST] render short_devotion_16_short1
-06 Dec 10:43 PM IST] metadata short_devotion_16
-06 Dec 10:43 PM IST] short_devotion_16_short1: upload waits (YouTube quota: 10000 used today, need 110)
-06 Dec 10:43 PM IST] pictures for short_devotion_15
-06 Dec 10:43 PM IST] pictures for short_devotion_2
-06 Dec 10:50 PM IST] render short_devotion_2_short1
-06 Dec 10:54 PM IST] pictures for short_devotion_1
-06 Dec 10:54 PM IST] pictures for short_poemexile_2
-06 Dec 10:54 PM IST] pictures for short_songhymn_8
-06 Dec 10:54 PM IST] pictures for ramayana306
-06 Dec 10:54 PM IST] pictures for dashanan09
-06 Dec 10:54 PM IST] metadata dashanan09
-06 Dec 10:54 PM IST] queue worked through
-06 Dec 10:54 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 10:54 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 10:54 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 10:56 PM IST] pictures for short_promoepic_7
-06 Dec 11:03 PM IST] render short_promoepic_7_short1
-06 Dec 11:07 PM IST] metadata short_promoepic_7
-06 Dec 11:07 PM IST] promotion Short made: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय औ - uploads when an upload is free
+06 Dec 11:29 PM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1930
+06 Dec 11:29 PM IST] stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 11:29 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 11:29 PM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
+06 Dec 11:29 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
+06 Dec 11:29 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
 ```
