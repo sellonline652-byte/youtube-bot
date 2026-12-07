@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 07 Dec 2026, 05:57 AM IST by the bot._
+_Updated 07 Dec 2026, 01:53 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -22,7 +22,7 @@ _Updated 07 Dec 2026, 05:57 AM IST by the bot._
 | श्री हनुमान: दिव्य उत्पत्ति और अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | एक घातक भूल: कलयुग का आगमन | hi | main | next | 0/3 | ⏳ |
 | I Regressed 30 Days Before the Glitch Apocalypse | en | main | done | 10/10 | ✅ |
-| श्री हनुमान: सनातन शक्ति और अमर गाथा | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान: सनातन शक्ति और अमर गाथा | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान: दिव्य अवतार से शाश्वत चिरंजीवी गाथा | hi | main | next | 0/30 | ⏳ |
 | श्री हनुमान गाथा: किष्किंधा कांड | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान: महागाथा | hi | main | active | 0/30 | ⏳ |
@@ -69,7 +69,7 @@ _Updated 07 Dec 2026, 05:57 AM IST by the bot._
 | श्री हनुमान महागाथा: अनंत शक्ति | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान महागाथा: अनंत शक्ति का जागरण | hi | main | active | 0/30 | ⏳ |
 | महाबली हनुमान: चिरंजीवी गाथा | hi | main | active | 0/30 | ⏳ |
-| दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार | hi | main | next | 0/30 | ⏳ |
+| दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार | hi | main | active | 0/30 | ⏳ |
 | मर्यादा पुरुषोत्तम: राम और रावण की गाथा | hi | main | active | 0/30 | ⏳ |
 | लकापति: रावण का उदय और पतन | hi | main | active | 0/30 | ⏳ |
 | बजरंगबली: रामदूत की महागाथा | hi | main | active | 0/30 | ⏳ |
@@ -113,19 +113,15 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2032 (public repo: no limit)
+- GitHub minutes this month: 2039 (public repo: no limit)
 - YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-07 Dec 04:19 AM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1932
-07 Dec 04:19 AM IST] stopping for now: YouTube quota: 10000 used today, need 1
-07 Dec 04:19 AM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-07 Dec 04:19 AM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
-07 Dec 05:40 AM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
-07 Dec 05:40 AM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
-07 Dec 05:46 AM IST] pictures for short_promopromo_13
-07 Dec 05:50 AM IST] render short_promopromo_13_short1
-07 Dec 05:52 AM IST] metadata short_promopromo_13
-07 Dec 05:52 AM IST] promotion Short made: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा - uploads when an upload is free
+07 Dec 01:47 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 2032
+07 Dec 01:47 PM IST] stopping for now: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet%2Cstatus&alt=json returned "Resource has been exhausted (e.g. check quota).". Details: "[{'domain': 'you
+07 Dec 01:47 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+07 Dec 01:48 PM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
+07 Dec 01:52 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
+07 Dec 01:52 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
 ```
