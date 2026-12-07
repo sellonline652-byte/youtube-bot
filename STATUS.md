@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 07 Dec 2026, 01:53 PM IST by the bot._
+_Updated 08 Dec 2026, 02:49 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -113,15 +113,16 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2039 (public repo: no limit)
+- GitHub minutes this month: 2081 (public repo: no limit)
 - YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-07 Dec 01:47 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 2032
-07 Dec 01:47 PM IST] stopping for now: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/playlists?part=snippet%2Cstatus&alt=json returned "Resource has been exhausted (e.g. check quota).". Details: "[{'domain': 'you
-07 Dec 01:47 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-07 Dec 01:48 PM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
-07 Dec 01:52 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
-07 Dec 01:52 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
+08 Dec 02:08 AM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 2039
+08 Dec 02:08 AM IST] stopping for now: YouTube quota: 10000 used today, need 1
+08 Dec 02:08 AM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+08 Dec 02:08 AM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
+08 Dec 02:49 AM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
+08 Dec 02:49 AM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
+08 Dec 02:49 AM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
 ```
