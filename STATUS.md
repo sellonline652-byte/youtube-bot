@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 06 Dec 2026, 11:29 PM IST by the bot._
+_Updated 07 Dec 2026, 05:57 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -97,13 +97,13 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 - गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-07: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-06: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
 - 2026-12-04: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - uploads when an upload is free
 - 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
 - 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
-- 2026-11-28: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,15 +113,19 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 1932 (public repo: no limit)
+- GitHub minutes this month: 2032 (public repo: no limit)
 - YouTube quota today (Pacific): 10000 / 9,800
 
 ## This run
 ```
-06 Dec 11:29 PM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1930
-06 Dec 11:29 PM IST] stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 11:29 PM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 11:29 PM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
-06 Dec 11:29 PM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
-06 Dec 11:29 PM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
+07 Dec 04:19 AM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 1932
+07 Dec 04:19 AM IST] stopping for now: YouTube quota: 10000 used today, need 1
+07 Dec 04:19 AM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
+07 Dec 04:19 AM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
+07 Dec 05:40 AM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
+07 Dec 05:40 AM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
+07 Dec 05:46 AM IST] pictures for short_promopromo_13
+07 Dec 05:50 AM IST] render short_promopromo_13_short1
+07 Dec 05:52 AM IST] metadata short_promopromo_13
+07 Dec 05:52 AM IST] promotion Short made: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा - uploads when an upload is free
 ```
