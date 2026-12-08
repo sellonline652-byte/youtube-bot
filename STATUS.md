@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 08 Dec 2026, 06:30 PM IST by the bot._
+_Updated 09 Dec 2026, 03:36 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.36 | 10.0 |
-| New subscribers / day | -0.14 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.7 | 4000 |
+| Watch hours / day (28-day avg) | 1.37 | 10.0 |
+| New subscribers / day | -0.11 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.8 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 08 Dec 2026, 06:30 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
+short_songhymn_9, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
 
 ## Latest uploads
 - short_songhymn_8_short1: https://youtu.be/PS33JB06v34
@@ -113,34 +113,23 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2208 (public repo: no limit)
-- YouTube quota today (Pacific): 1516 / 9,800
+- GitHub minutes this month: 2373 (public repo: no limit)
+- YouTube quota today (Pacific): 1884 / 9,800
 
 ## This run
 ```
-08 Dec 05:40 PM IST] metadata short_devotion_2
-08 Dec 05:40 PM IST] standalone Short short_devotion_2 uploaded: https://youtu.be/FjxzDVEa7-A
-08 Dec 05:40 PM IST] short_devotion_2 complete
-08 Dec 05:40 PM IST] pictures for short_devotion_1
-08 Dec 05:40 PM IST] metadata short_devotion_1
-08 Dec 05:40 PM IST] standalone Short short_devotion_1 uploaded: https://youtu.be/6iFV1xlEM1Y
-08 Dec 05:40 PM IST] short_devotion_1 complete
-08 Dec 05:40 PM IST] pictures for short_poemexile_2
-08 Dec 05:40 PM IST] metadata short_poemexile_2
-08 Dec 05:43 PM IST] standalone Short short_poemexile_2 uploaded: https://youtu.be/XTuRRiE3P1k
-08 Dec 05:43 PM IST] short_poemexile_2 complete
-08 Dec 05:43 PM IST] pictures for short_songhymn_8
-08 Dec 05:43 PM IST] metadata short_songhymn_8
-08 Dec 05:43 PM IST] standalone Short short_songhymn_8 uploaded: https://youtu.be/PS33JB06v34
-08 Dec 05:43 PM IST] short_songhymn_8 complete
-08 Dec 05:43 PM IST] pictures for ramayana306
-08 Dec 05:43 PM IST] metadata ramayana306
-08 Dec 05:43 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
-08 Dec 05:43 PM IST] pictures for dashanan09
-08 Dec 05:43 PM IST] metadata dashanan09
-08 Dec 05:43 PM IST] queue worked through
-08 Dec 06:17 PM IST] pictures for short_promopromo_14
-08 Dec 06:24 PM IST] render short_promopromo_14_short1
-08 Dec 06:27 PM IST] metadata short_promopromo_14
-08 Dec 06:27 PM IST] promotion Short made: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय औ - uploads when an upload is free
+09 Dec 12:55 AM IST] health ok | YouTube quota used today 1516 | GitHub minutes this month 2208
+09 Dec 02:44 AM IST] pictures for short_songhymn_9
+09 Dec 02:56 AM IST] render short_songhymn_9_short1
+09 Dec 02:59 AM IST] metadata short_songhymn_9
+09 Dec 02:59 AM IST] short_songhymn_9_short1: upload waits (10 uploads done today - rest upload after the reset)
+09 Dec 02:59 AM IST] pictures for short_devotion_19
+09 Dec 03:04 AM IST] render short_devotion_19_short1
+09 Dec 03:06 AM IST] pictures for short_devotion_5
+09 Dec 03:10 AM IST] render short_devotion_5_short1
+09 Dec 03:13 AM IST] pictures for ramayana306
+09 Dec 03:13 AM IST] pictures for dashanan09
+09 Dec 03:13 AM IST] metadata dashanan09
+09 Dec 03:13 AM IST] queue worked through
+09 Dec 03:33 AM IST] promotion Short problem (the run continues): RuntimeError: short still invalid: ['spoken text is about 67 seconds; make it 40-55 seconds']
 ```
