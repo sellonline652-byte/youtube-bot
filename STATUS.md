@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 08 Dec 2026, 10:35 AM IST by the bot._
+_Updated 08 Dec 2026, 06:30 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.03 | 10.0 |
-| New subscribers / day | -0.18 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 336.6 | 4000 |
+| Watch hours / day (28-day avg) | 1.36 | 10.0 |
+| New subscribers / day | -0.14 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.7 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -23,7 +23,7 @@ _Updated 08 Dec 2026, 10:35 AM IST by the bot._
 | एक घातक भूल: कलयुग का आगमन | hi | main | next | 0/3 | ⏳ |
 | I Regressed 30 Days Before the Glitch Apocalypse | en | main | done | 10/10 | ✅ |
 | श्री हनुमान: सनातन शक्ति और अमर गाथा | hi | main | active | 0/30 | ⏳ |
-| श्री हनुमान: दिव्य अवतार से शाश्वत चिरंजीवी गाथा | hi | main | next | 0/30 | ⏳ |
+| श्री हनुमान: दिव्य अवतार से शाश्वत चिरंजीवी गाथा | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान गाथा: किष्किंधा कांड | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान: महागाथा | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान महागाथा | hi | main | active | 0/30 | ⏳ |
@@ -80,14 +80,14 @@ _Updated 08 Dec 2026, 10:35 AM IST by the bot._
 short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
-- ramayana306_short1: https://youtu.be/YTz0Iq_MIy0
-- ramayana306: https://youtu.be/Myi_U0sDZg0
-- ramayana305_short2: https://youtu.be/NB5bk-f0-hY
-- ramayana305_short1: https://youtu.be/pl50cYqVgfI
-- ramayana305: https://youtu.be/z12bu4wm2Xs
-- lankadhi08_short2: https://youtu.be/-7m_khLRHfg
-- lankadhi08_short1: https://youtu.be/5XbefYaGWxA
-- lankadhi08: https://youtu.be/XWJeMA_oUJA
+- short_songhymn_8_short1: https://youtu.be/PS33JB06v34
+- short_poemexile_2_short1: https://youtu.be/XTuRRiE3P1k
+- short_devotion_1_short1: https://youtu.be/6iFV1xlEM1Y
+- short_devotion_2_short1: https://youtu.be/FjxzDVEa7-A
+- short_devotion_3_short1: https://youtu.be/oAxBq_8mbDk
+- short_devotion_4_short1: https://youtu.be/8jRln7MTUTI
+- short_devotion_15_short1: https://youtu.be/TjHKThSpK58
+- short_devotion_16_short1: https://youtu.be/Y9rS3jhKfzA
 
 ## Titles the bot improved
 - महाभारत का प्राचीन परमाणु बम! 💥 #shorts #mythology #facts → **क्या महाभारत का ब्रह्मास्त्र परमाणु बम था? 💥 #shorts**
@@ -97,13 +97,13 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 - गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-08: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-07: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-06: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
 - 2026-12-04: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - uploads when an upload is free
 - 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
-- 2026-11-29: promotion for the whole channel: the best of Sujay Ganguly Creations - - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,16 +113,34 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2085 (public repo: no limit)
-- YouTube quota today (Pacific): 10000 / 9,800
+- GitHub minutes this month: 2208 (public repo: no limit)
+- YouTube quota today (Pacific): 1516 / 9,800
 
 ## This run
 ```
-08 Dec 10:35 AM IST] health ok | YouTube quota used today 10000 | GitHub minutes this month 2083
-08 Dec 10:35 AM IST] stopping for now: YouTube quota: 10000 used today, need 1
-08 Dec 10:35 AM IST] improve: stopping for now: YouTube quota: 10000 used today, need 1
-08 Dec 10:35 AM IST] fill empty slots: stopping for now: YouTube quota: 10000 used today, need 110
-08 Dec 10:35 AM IST] playlist sync: stopping for now: YouTube quota: 10000 used today, need 1
-08 Dec 10:35 AM IST] channel page: stopping for now: YouTube quota: 10000 used today, need 1
-08 Dec 10:35 AM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
+08 Dec 05:40 PM IST] metadata short_devotion_2
+08 Dec 05:40 PM IST] standalone Short short_devotion_2 uploaded: https://youtu.be/FjxzDVEa7-A
+08 Dec 05:40 PM IST] short_devotion_2 complete
+08 Dec 05:40 PM IST] pictures for short_devotion_1
+08 Dec 05:40 PM IST] metadata short_devotion_1
+08 Dec 05:40 PM IST] standalone Short short_devotion_1 uploaded: https://youtu.be/6iFV1xlEM1Y
+08 Dec 05:40 PM IST] short_devotion_1 complete
+08 Dec 05:40 PM IST] pictures for short_poemexile_2
+08 Dec 05:40 PM IST] metadata short_poemexile_2
+08 Dec 05:43 PM IST] standalone Short short_poemexile_2 uploaded: https://youtu.be/XTuRRiE3P1k
+08 Dec 05:43 PM IST] short_poemexile_2 complete
+08 Dec 05:43 PM IST] pictures for short_songhymn_8
+08 Dec 05:43 PM IST] metadata short_songhymn_8
+08 Dec 05:43 PM IST] standalone Short short_songhymn_8 uploaded: https://youtu.be/PS33JB06v34
+08 Dec 05:43 PM IST] short_songhymn_8 complete
+08 Dec 05:43 PM IST] pictures for ramayana306
+08 Dec 05:43 PM IST] metadata ramayana306
+08 Dec 05:43 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
+08 Dec 05:43 PM IST] pictures for dashanan09
+08 Dec 05:43 PM IST] metadata dashanan09
+08 Dec 05:43 PM IST] queue worked through
+08 Dec 06:17 PM IST] pictures for short_promopromo_14
+08 Dec 06:24 PM IST] render short_promopromo_14_short1
+08 Dec 06:27 PM IST] metadata short_promopromo_14
+08 Dec 06:27 PM IST] promotion Short made: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय औ - uploads when an upload is free
 ```
