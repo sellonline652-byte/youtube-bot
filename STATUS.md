@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 09 Dec 2026, 03:36 AM IST by the bot._
+_Updated 09 Dec 2026, 04:46 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,7 +77,7 @@ _Updated 09 Dec 2026, 03:36 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songhymn_9, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poempatience_2, short_songhymn_9, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_songhymn_8_short1: https://youtu.be/PS33JB06v34
@@ -97,13 +97,13 @@ short_songhymn_9, short_devotion_38, short_devotion_37, short_devotion_36, short
 - गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-09: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-08: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-07: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-06: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
 - 2026-12-04: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - uploads when an upload is free
 - 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
-- 2026-11-30: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,23 +113,25 @@ short_songhymn_9, short_devotion_38, short_devotion_37, short_devotion_36, short
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2373 (public repo: no limit)
-- YouTube quota today (Pacific): 1884 / 9,800
+- GitHub minutes this month: 2441 (public repo: no limit)
+- YouTube quota today (Pacific): 1901 / 9,800
 
 ## This run
 ```
-09 Dec 12:55 AM IST] health ok | YouTube quota used today 1516 | GitHub minutes this month 2208
-09 Dec 02:44 AM IST] pictures for short_songhymn_9
-09 Dec 02:56 AM IST] render short_songhymn_9_short1
-09 Dec 02:59 AM IST] metadata short_songhymn_9
-09 Dec 02:59 AM IST] short_songhymn_9_short1: upload waits (10 uploads done today - rest upload after the reset)
-09 Dec 02:59 AM IST] pictures for short_devotion_19
-09 Dec 03:04 AM IST] render short_devotion_19_short1
-09 Dec 03:06 AM IST] pictures for short_devotion_5
-09 Dec 03:10 AM IST] render short_devotion_5_short1
-09 Dec 03:13 AM IST] pictures for ramayana306
-09 Dec 03:13 AM IST] pictures for dashanan09
-09 Dec 03:13 AM IST] metadata dashanan09
-09 Dec 03:13 AM IST] queue worked through
-09 Dec 03:33 AM IST] promotion Short problem (the run continues): RuntimeError: short still invalid: ['spoken text is about 67 seconds; make it 40-55 seconds']
+09 Dec 03:39 AM IST] health ok | YouTube quota used today 1884 | GitHub minutes this month 2373
+09 Dec 04:28 AM IST] pictures for short_poempatience_2
+09 Dec 04:33 AM IST] render short_poempatience_2_short1
+09 Dec 04:36 AM IST] metadata short_poempatience_2
+09 Dec 04:36 AM IST] short_poempatience_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+09 Dec 04:36 AM IST] pictures for short_songhymn_9
+09 Dec 04:36 AM IST] pictures for short_devotion_19
+09 Dec 04:36 AM IST] pictures for short_devotion_5
+09 Dec 04:36 AM IST] pictures for ramayana306
+09 Dec 04:36 AM IST] pictures for dashanan09
+09 Dec 04:36 AM IST] metadata dashanan09
+09 Dec 04:36 AM IST] queue worked through
+09 Dec 04:38 AM IST] pictures for short_promodevotio_1
+09 Dec 04:43 AM IST] render short_promodevotio_1_short1
+09 Dec 04:46 AM IST] metadata short_promodevotio_1
+09 Dec 04:46 AM IST] promotion Short made: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा - uploads when an upload is free
 ```
