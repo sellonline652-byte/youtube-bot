@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 09 Dec 2026, 07:46 AM IST by the bot._
+_Updated 09 Dec 2026, 06:33 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,17 +77,17 @@ _Updated 09 Dec 2026, 07:46 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poempatience_2, short_songhymn_9, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
-- short_songhymn_8_short1: https://youtu.be/PS33JB06v34
-- short_poemexile_2_short1: https://youtu.be/XTuRRiE3P1k
-- short_devotion_1_short1: https://youtu.be/6iFV1xlEM1Y
-- short_devotion_2_short1: https://youtu.be/FjxzDVEa7-A
-- short_devotion_3_short1: https://youtu.be/oAxBq_8mbDk
-- short_devotion_4_short1: https://youtu.be/8jRln7MTUTI
-- short_devotion_15_short1: https://youtu.be/TjHKThSpK58
-- short_devotion_16_short1: https://youtu.be/Y9rS3jhKfzA
+- dashanan09_short1: https://youtu.be/D2FGvC6OlG4
+- dashanan09: https://youtu.be/IkFmlvIEyBc
+- ramayana307_short2: https://youtu.be/cSgRMQqmuZs
+- ramayana307_short1: https://youtu.be/z2HYRdnA6rg
+- ramayana307: https://youtu.be/jWDcKJMhLKY
+- ramayana306_short2: https://youtu.be/Sp8Z1PabgsI
+- short_devotion_5_short1: https://youtu.be/m5dnryO7QWs
+- short_devotion_19_short1: https://youtu.be/7WO-AuXqZTs
 
 ## Titles the bot improved
 - महाभारत का प्राचीन परमाणु बम! 💥 #shorts #mythology #facts → **क्या महाभारत का ब्रह्मास्त्र परमाणु बम था? 💥 #shorts**
@@ -113,21 +113,34 @@ short_poempatience_2, short_songhymn_9, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2467 (public repo: no limit)
-- YouTube quota today (Pacific): 2018 / 9,800
+- GitHub minutes this month: 2565 (public repo: no limit)
+- YouTube quota today (Pacific): 658 / 9,800
 
 ## This run
 ```
-09 Dec 07:24 AM IST] health ok | YouTube quota used today 1901 | GitHub minutes this month 2441
-09 Dec 07:40 AM IST] pictures for short_poempatience_2
-09 Dec 07:40 AM IST] metadata short_poempatience_2
-09 Dec 07:40 AM IST] short_poempatience_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-09 Dec 07:40 AM IST] pictures for short_songhymn_9
-09 Dec 07:40 AM IST] pictures for short_devotion_19
-09 Dec 07:40 AM IST] pictures for short_devotion_5
-09 Dec 07:40 AM IST] pictures for ramayana306
-09 Dec 07:40 AM IST] pictures for dashanan09
-09 Dec 07:40 AM IST] metadata dashanan09
-09 Dec 07:40 AM IST] queue worked through
-watchdog: stuck for 3 runs - self-repair started
+09 Dec 05:25 PM IST] pictures for short_devotion_19
+09 Dec 05:25 PM IST] metadata short_devotion_19
+09 Dec 05:25 PM IST] standalone Short short_devotion_19 uploaded: https://youtu.be/7WO-AuXqZTs
+09 Dec 05:25 PM IST] short_devotion_19 complete
+09 Dec 05:25 PM IST] pictures for short_devotion_5
+09 Dec 05:25 PM IST] metadata short_devotion_5
+09 Dec 05:25 PM IST] standalone Short short_devotion_5 uploaded: https://youtu.be/m5dnryO7QWs
+09 Dec 05:25 PM IST] short_devotion_5 complete
+09 Dec 05:25 PM IST] pictures for ramayana306
+09 Dec 05:25 PM IST] metadata ramayana306
+09 Dec 05:25 PM IST] ramayana306 complete
+09 Dec 05:25 PM IST] pictures for ramayana307
+09 Dec 05:26 PM IST] render ramayana307
+09 Dec 06:20 PM IST] metadata ramayana307
+09 Dec 06:22 PM IST] render ramayana307_short1
+09 Dec 06:26 PM IST] metadata ramayana307
+09 Dec 06:26 PM IST] render ramayana307_short2
+09 Dec 06:31 PM IST] metadata ramayana307
+09 Dec 06:31 PM IST] ramayana307 complete
+09 Dec 06:31 PM IST] pictures for dashanan09
+09 Dec 06:31 PM IST] metadata dashanan09
+09 Dec 06:33 PM IST] metadata dashanan09
+09 Dec 06:33 PM IST] metadata dashanan09
+09 Dec 06:33 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
+09 Dec 06:33 PM IST] queue worked through
 ```
