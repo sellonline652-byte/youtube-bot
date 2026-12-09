@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 09 Dec 2026, 04:46 AM IST by the bot._
+_Updated 09 Dec 2026, 07:46 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.37 | 10.0 |
+| Watch hours / day (28-day avg) | 1.36 | 10.0 |
 | New subscribers / day | -0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.8 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.3 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -113,25 +113,21 @@ short_poempatience_2, short_songhymn_9, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2441 (public repo: no limit)
-- YouTube quota today (Pacific): 1901 / 9,800
+- GitHub minutes this month: 2467 (public repo: no limit)
+- YouTube quota today (Pacific): 2018 / 9,800
 
 ## This run
 ```
-09 Dec 03:39 AM IST] health ok | YouTube quota used today 1884 | GitHub minutes this month 2373
-09 Dec 04:28 AM IST] pictures for short_poempatience_2
-09 Dec 04:33 AM IST] render short_poempatience_2_short1
-09 Dec 04:36 AM IST] metadata short_poempatience_2
-09 Dec 04:36 AM IST] short_poempatience_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-09 Dec 04:36 AM IST] pictures for short_songhymn_9
-09 Dec 04:36 AM IST] pictures for short_devotion_19
-09 Dec 04:36 AM IST] pictures for short_devotion_5
-09 Dec 04:36 AM IST] pictures for ramayana306
-09 Dec 04:36 AM IST] pictures for dashanan09
-09 Dec 04:36 AM IST] metadata dashanan09
-09 Dec 04:36 AM IST] queue worked through
-09 Dec 04:38 AM IST] pictures for short_promodevotio_1
-09 Dec 04:43 AM IST] render short_promodevotio_1_short1
-09 Dec 04:46 AM IST] metadata short_promodevotio_1
-09 Dec 04:46 AM IST] promotion Short made: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा - uploads when an upload is free
+09 Dec 07:24 AM IST] health ok | YouTube quota used today 1901 | GitHub minutes this month 2441
+09 Dec 07:40 AM IST] pictures for short_poempatience_2
+09 Dec 07:40 AM IST] metadata short_poempatience_2
+09 Dec 07:40 AM IST] short_poempatience_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+09 Dec 07:40 AM IST] pictures for short_songhymn_9
+09 Dec 07:40 AM IST] pictures for short_devotion_19
+09 Dec 07:40 AM IST] pictures for short_devotion_5
+09 Dec 07:40 AM IST] pictures for ramayana306
+09 Dec 07:40 AM IST] pictures for dashanan09
+09 Dec 07:40 AM IST] metadata dashanan09
+09 Dec 07:40 AM IST] queue worked through
+watchdog: stuck for 3 runs - self-repair started
 ```
