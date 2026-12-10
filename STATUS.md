@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 10 Dec 2026, 11:57 AM IST by the bot._
+_Updated 10 Dec 2026, 10:21 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,17 +77,17 @@ _Updated 10 Dec 2026, 11:57 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemdisrobin_2, short_songbhajan_20, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
-- dashanan09_short1: https://youtu.be/D2FGvC6OlG4
-- dashanan09: https://youtu.be/IkFmlvIEyBc
-- ramayana307_short2: https://youtu.be/cSgRMQqmuZs
-- ramayana307_short1: https://youtu.be/z2HYRdnA6rg
-- ramayana307: https://youtu.be/jWDcKJMhLKY
-- ramayana306_short2: https://youtu.be/Sp8Z1PabgsI
-- short_devotion_5_short1: https://youtu.be/m5dnryO7QWs
-- short_devotion_19_short1: https://youtu.be/7WO-AuXqZTs
+- short_promoepic_2_short1: https://youtu.be/pRe4SuG51nI
+- short_promoramayan_1_short1: https://youtu.be/sgmOr-pFXpg
+- prodweek261210: https://youtu.be/sBYK1BB_Wa0
+- prodday261210_short1: https://youtu.be/xa2WsWSXXmY
+- short_dharma_3_short1: https://youtu.be/Oy65rppyQBI
+- dashanan09_short2: https://youtu.be/ucUe-T-GFpE
+- short_devotion_6_short1: https://youtu.be/iLNhJAHkoyY
+- short_devotion_20_short1: https://youtu.be/gYZYy7tnz9s
 
 ## Titles the bot improved
 - भाग 4 | अयोध्या का शोक और पुत्रकामेष्टि यज्ञ का संकल्प | रामायण गाथा → **क्यों पड़ा अयोध्या में शोक? पुत्रकामेष्टि यज्ञ और विष्णु अवतार 🚩 | रामायण गाथा भाग 4**
@@ -113,18 +113,34 @@ short_poemdisrobin_2, short_songbhajan_20, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2759 (public repo: no limit)
-- YouTube quota today (Pacific): 1136 / 9,800
+- GitHub minutes this month: 2900 (public repo: no limit)
+- YouTube quota today (Pacific): 650 / 9,800
 
 ## This run
 ```
-10 Dec 11:48 AM IST] health ok | YouTube quota used today 818 | GitHub minutes this month 2749
-10 Dec 11:56 AM IST] pictures for short_poemdisrobin_2
-10 Dec 11:56 AM IST] metadata short_poemdisrobin_2
-10 Dec 11:56 AM IST] short_poemdisrobin_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-10 Dec 11:56 AM IST] pictures for short_songbhajan_20
-10 Dec 11:56 AM IST] pictures for short_devotion_20
-10 Dec 11:56 AM IST] pictures for short_devotion_6
-10 Dec 11:56 AM IST] pictures for dashanan09
-10 Dec 11:56 AM IST] queue worked through
+10 Dec 10:00 PM IST] metadata short_songbhajan_20
+10 Dec 10:01 PM IST] standalone Short short_songbhajan_20 uploaded: https://youtu.be/iYQRybzpyr4
+10 Dec 10:01 PM IST] short_songbhajan_20 complete
+10 Dec 10:01 PM IST] pictures for short_devotion_20
+10 Dec 10:01 PM IST] metadata short_devotion_20
+10 Dec 10:01 PM IST] standalone Short short_devotion_20 uploaded: https://youtu.be/gYZYy7tnz9s
+10 Dec 10:01 PM IST] short_devotion_20 complete
+10 Dec 10:01 PM IST] pictures for short_devotion_6
+10 Dec 10:01 PM IST] metadata short_devotion_6
+10 Dec 10:01 PM IST] standalone Short short_devotion_6 uploaded: https://youtu.be/iLNhJAHkoyY
+10 Dec 10:01 PM IST] short_devotion_6 complete
+10 Dec 10:01 PM IST] pictures for dashanan09
+10 Dec 10:01 PM IST] metadata dashanan09
+10 Dec 10:01 PM IST] dashanan09 complete
+10 Dec 10:01 PM IST] queue worked through
+10 Dec 10:01 PM IST] empty slot filled with a backup Short: Why Lord Kalki Avatar Will Fight The Demon Koka-Vikoka - https://youtu.be/Oy65rppyQBI
+10 Dec 10:02 PM IST] render prodday261210_short1
+10 Dec 10:11 PM IST] metadata prodday261210
+10 Dec 10:11 PM IST] product Short with 18 products: https://youtu.be/xa2WsWSXXmY
+10 Dec 10:11 PM IST] render prodweek261210
+10 Dec 10:20 PM IST] metadata prodweek261210
+10 Dec 10:20 PM IST] weekly product video with 15 products: https://youtu.be/sBYK1BB_Wa0
+10 Dec 10:20 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 54541s) | gemini-3)
+10 Dec 10:21 PM IST] promotion Short uploaded (unlisted): https://youtu.be/sgmOr-pFXpg
+10 Dec 10:21 PM IST] promotion Short uploaded (unlisted): https://youtu.be/pRe4SuG51nI
 ```
