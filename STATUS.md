@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 09 Dec 2026, 06:33 PM IST by the bot._
+_Updated 10 Dec 2026, 05:43 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
 | Watch hours / day (28-day avg) | 1.36 | 10.0 |
 | New subscribers / day | -0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.3 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.4 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 09 Dec 2026, 06:33 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
+short_songbhajan_20, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
 
 ## Latest uploads
 - dashanan09_short1: https://youtu.be/D2FGvC6OlG4
@@ -97,13 +97,13 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 - गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-10: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' (Valmiki  - uploads when an upload is free
 - 2026-12-09: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-08: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-07: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-06: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
 - 2026-12-04: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - uploads when an upload is free
-- 2026-12-01: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,34 +113,24 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2565 (public repo: no limit)
-- YouTube quota today (Pacific): 658 / 9,800
+- GitHub minutes this month: 2687 (public repo: no limit)
+- YouTube quota today (Pacific): 700 / 9,800
 
 ## This run
 ```
-09 Dec 05:25 PM IST] pictures for short_devotion_19
-09 Dec 05:25 PM IST] metadata short_devotion_19
-09 Dec 05:25 PM IST] standalone Short short_devotion_19 uploaded: https://youtu.be/7WO-AuXqZTs
-09 Dec 05:25 PM IST] short_devotion_19 complete
-09 Dec 05:25 PM IST] pictures for short_devotion_5
-09 Dec 05:25 PM IST] metadata short_devotion_5
-09 Dec 05:25 PM IST] standalone Short short_devotion_5 uploaded: https://youtu.be/m5dnryO7QWs
-09 Dec 05:25 PM IST] short_devotion_5 complete
-09 Dec 05:25 PM IST] pictures for ramayana306
-09 Dec 05:25 PM IST] metadata ramayana306
-09 Dec 05:25 PM IST] ramayana306 complete
-09 Dec 05:25 PM IST] pictures for ramayana307
-09 Dec 05:26 PM IST] render ramayana307
-09 Dec 06:20 PM IST] metadata ramayana307
-09 Dec 06:22 PM IST] render ramayana307_short1
-09 Dec 06:26 PM IST] metadata ramayana307
-09 Dec 06:26 PM IST] render ramayana307_short2
-09 Dec 06:31 PM IST] metadata ramayana307
-09 Dec 06:31 PM IST] ramayana307 complete
-09 Dec 06:31 PM IST] pictures for dashanan09
-09 Dec 06:31 PM IST] metadata dashanan09
-09 Dec 06:33 PM IST] metadata dashanan09
-09 Dec 06:33 PM IST] metadata dashanan09
-09 Dec 06:33 PM IST] YouTube quota used up (10 uploads done today - rest upload after the reset) - rendering continues, uploads next run
-09 Dec 06:33 PM IST] queue worked through
+10 Dec 03:42 AM IST] health ok | YouTube quota used today 658 | GitHub minutes this month 2565
+10 Dec 05:05 AM IST] pictures for short_songbhajan_20
+10 Dec 05:09 AM IST] render short_songbhajan_20_short1
+10 Dec 05:12 AM IST] metadata short_songbhajan_20
+10 Dec 05:12 AM IST] short_songbhajan_20_short1: upload waits (10 uploads done today - rest upload after the reset)
+10 Dec 05:12 AM IST] pictures for short_devotion_20
+10 Dec 05:16 AM IST] render short_devotion_20_short1
+10 Dec 05:19 AM IST] pictures for short_devotion_6
+10 Dec 05:22 AM IST] render short_devotion_6_short1
+10 Dec 05:24 AM IST] pictures for dashanan09
+10 Dec 05:24 AM IST] queue worked through
+10 Dec 05:34 AM IST] pictures for short_promopromo_15
+10 Dec 05:38 AM IST] render short_promopromo_15_short1
+10 Dec 05:40 AM IST] metadata short_promopromo_15
+10 Dec 05:41 AM IST] promotion Short made: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' - uploads when an upload is free
 ```
