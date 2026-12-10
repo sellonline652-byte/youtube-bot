@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 10 Dec 2026, 05:43 AM IST by the bot._
+_Updated 10 Dec 2026, 06:46 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
 | Watch hours / day (28-day avg) | 1.36 | 10.0 |
 | New subscribers / day | -0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.4 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.1 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 10 Dec 2026, 05:43 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_20, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poemdisrobin_2, short_songbhajan_20, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - dashanan09_short1: https://youtu.be/D2FGvC6OlG4
@@ -90,11 +90,11 @@ short_songbhajan_20, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_devotion_19_short1: https://youtu.be/7WO-AuXqZTs
 
 ## Titles the bot improved
-- महाभारत का प्राचीन परमाणु बम! 💥 #shorts #mythology #facts → **क्या महाभारत का ब्रह्मास्त्र परमाणु बम था? 💥 #shorts**
-- NASA हैरान: हनुमान जी का प्राचीन गणित! ☀️ #shorts #mythology #facts → **क्या NASA से पहले हनुमान जी ने नापी सूर्य की दूरी? ☀️ #shorts**
 - भाग 4 | अयोध्या का शोक और पुत्रकामेष्टि यज्ञ का संकल्प | रामायण गाथा → **क्यों पड़ा अयोध्या में शोक? पुत्रकामेष्टि यज्ञ और विष्णु अवतार 🚩 | रामायण गाथा भाग 4**
 - यज्ञ की अग्नि से कौन निकला? 😱 राजा दशरथ का पुत्रकामेष्टि यज्ञ | Ramayana भाग 5 → **यज्ञ से कौन प्रकट हुआ? bhagwan vishnu ke 24 avatar | Ramayana भाग 5 🔥**
 - गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
+- Printable PDF Guides: Planners, Kids Activities, and AI Prompts for Digital Creators → **Who is the Final Kalki Avatar? 24 Avatars of Lord Vishnu Explained 🕉️**
+- श्री राम जन्म कथा 😱 कौशल्या को दिखे चतुर्भुज विष्णु! | Ram Janma Leela | रामायण गाथा भाग 6 → **श्रीराम ने क्यों दिखाया चतुर्भुज रूप? 😲 विष्णु के 24 अवतार | रामायण गाथा भाग 6**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-10: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' (Valmiki  - uploads when an upload is free
@@ -113,24 +113,19 @@ short_songbhajan_20, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 2687 (public repo: no limit)
-- YouTube quota today (Pacific): 700 / 9,800
+- GitHub minutes this month: 2749 (public repo: no limit)
+- YouTube quota today (Pacific): 818 / 9,800
 
 ## This run
 ```
-10 Dec 03:42 AM IST] health ok | YouTube quota used today 658 | GitHub minutes this month 2565
-10 Dec 05:05 AM IST] pictures for short_songbhajan_20
-10 Dec 05:09 AM IST] render short_songbhajan_20_short1
-10 Dec 05:12 AM IST] metadata short_songbhajan_20
-10 Dec 05:12 AM IST] short_songbhajan_20_short1: upload waits (10 uploads done today - rest upload after the reset)
-10 Dec 05:12 AM IST] pictures for short_devotion_20
-10 Dec 05:16 AM IST] render short_devotion_20_short1
-10 Dec 05:19 AM IST] pictures for short_devotion_6
-10 Dec 05:22 AM IST] render short_devotion_6_short1
-10 Dec 05:24 AM IST] pictures for dashanan09
-10 Dec 05:24 AM IST] queue worked through
-10 Dec 05:34 AM IST] pictures for short_promopromo_15
-10 Dec 05:38 AM IST] render short_promopromo_15_short1
-10 Dec 05:40 AM IST] metadata short_promopromo_15
-10 Dec 05:41 AM IST] promotion Short made: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' - uploads when an upload is free
+10 Dec 05:46 AM IST] health ok | YouTube quota used today 700 | GitHub minutes this month 2687
+10 Dec 06:36 AM IST] pictures for short_poemdisrobin_2
+10 Dec 06:41 AM IST] render short_poemdisrobin_2_short1
+10 Dec 06:45 AM IST] metadata short_poemdisrobin_2
+10 Dec 06:45 AM IST] short_poemdisrobin_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+10 Dec 06:45 AM IST] pictures for short_songbhajan_20
+10 Dec 06:45 AM IST] pictures for short_devotion_20
+10 Dec 06:45 AM IST] pictures for short_devotion_6
+10 Dec 06:45 AM IST] pictures for dashanan09
+10 Dec 06:45 AM IST] queue worked through
 ```
