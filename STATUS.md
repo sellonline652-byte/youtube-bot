@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 11 Dec 2026, 07:33 AM IST by the bot._
+_Updated 11 Dec 2026, 08:21 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,7 +77,7 @@ _Updated 11 Dec 2026, 07:33 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_21, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poemsacrific_3, short_songbhajan_21, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promoepic_2_short1: https://youtu.be/pRe4SuG51nI
@@ -113,27 +113,19 @@ short_songbhajan_21, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3036 (public repo: no limit)
-- YouTube quota today (Pacific): 800 / 9,800
+- GitHub minutes this month: 3086 (public repo: no limit)
+- YouTube quota today (Pacific): 818 / 9,800
 
 ## This run
 ```
-11 Dec 05:19 AM IST] health ok | YouTube quota used today 650 | GitHub minutes this month 2900
-11 Dec 06:35 AM IST] pictures for short_songbhajan_21
-11 Dec 06:40 AM IST] render short_songbhajan_21_short1
-11 Dec 06:44 AM IST] metadata short_songbhajan_21
-11 Dec 06:44 AM IST] short_songbhajan_21_short1: upload waits (10 uploads done today - rest upload after the reset)
-11 Dec 06:44 AM IST] pictures for short_devotion_21
-11 Dec 06:50 AM IST] render short_devotion_21_short1
-11 Dec 06:53 AM IST] pictures for short_devotion_7
-11 Dec 06:59 AM IST] render short_devotion_7_short1
-11 Dec 07:02 AM IST] queue worked through
-11 Dec 07:14 AM IST] pictures for short_shambhala_1
-11 Dec 07:19 AM IST] render short_shambhala_1_short1
-11 Dec 07:21 AM IST] metadata short_shambhala_1
-11 Dec 07:21 AM IST] backup Short ready: Kalki Avatar: The Mystery of Shambhala Village (2/2)
-11 Dec 07:22 AM IST] pictures for short_promoravana_2
-11 Dec 07:29 AM IST] render short_promoravana_2_short1
-11 Dec 07:32 AM IST] metadata short_promoravana_2
-11 Dec 07:32 AM IST] promotion Short made: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Val - uploads when an upload is free
+11 Dec 07:36 AM IST] health ok | YouTube quota used today 800 | GitHub minutes this month 3036
+11 Dec 08:09 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 19379s) | gemini-3)
+11 Dec 08:09 AM IST] pictures for short_poemsacrific_3
+11 Dec 08:14 AM IST] render short_poemsacrific_3_short1
+11 Dec 08:17 AM IST] metadata short_poemsacrific_3
+11 Dec 08:17 AM IST] short_poemsacrific_3_short1: upload waits (10 uploads done today - rest upload after the reset)
+11 Dec 08:17 AM IST] pictures for short_songbhajan_21
+11 Dec 08:17 AM IST] pictures for short_devotion_21
+11 Dec 08:17 AM IST] pictures for short_devotion_7
+11 Dec 08:17 AM IST] queue worked through
 ```
