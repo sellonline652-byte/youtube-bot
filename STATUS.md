@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 11 Dec 2026, 08:21 AM IST by the bot._
+_Updated 11 Dec 2026, 02:39 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,17 +77,17 @@ _Updated 11 Dec 2026, 08:21 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemsacrific_3, short_songbhajan_21, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
-- short_promoepic_2_short1: https://youtu.be/pRe4SuG51nI
-- short_promoramayan_1_short1: https://youtu.be/sgmOr-pFXpg
-- prodweek261210: https://youtu.be/sBYK1BB_Wa0
-- prodday261210_short1: https://youtu.be/xa2WsWSXXmY
-- short_dharma_3_short1: https://youtu.be/Oy65rppyQBI
-- dashanan09_short2: https://youtu.be/ucUe-T-GFpE
-- short_devotion_6_short1: https://youtu.be/iLNhJAHkoyY
-- short_devotion_20_short1: https://youtu.be/gYZYy7tnz9s
+- short_promopromo_10_short1: https://youtu.be/FxLb9th1flk
+- short_promopromo_9_short1: https://youtu.be/M8SNdLyQzOk
+- short_promoepic_3_short1: https://youtu.be/Vz25qityUgU
+- prodday261211_short1: https://youtu.be/Q0d7xnVXh2k
+- short_shambhala_1_short1: https://youtu.be/FRGZ7fWVeyk
+- short_prophecy_1_short1: https://youtu.be/fMzYojnIfqE
+- short_devotion_7_short1: https://youtu.be/bCqmoyBpZP4
+- short_devotion_21_short1: https://youtu.be/ISfRnmvlr5o
 
 ## Titles the bot improved
 - यज्ञ की अग्नि से कौन निकला? 😱 राजा दशरथ का पुत्रकामेष्टि यज्ञ | Ramayana भाग 5 → **यज्ञ से कौन प्रकट हुआ? bhagwan vishnu ke 24 avatar | Ramayana भाग 5 🔥**
@@ -113,19 +113,34 @@ short_poemsacrific_3, short_songbhajan_21, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3086 (public repo: no limit)
-- YouTube quota today (Pacific): 818 / 9,800
+- GitHub minutes this month: 3159 (public repo: no limit)
+- YouTube quota today (Pacific): 299 / 9,800
 
 ## This run
 ```
-11 Dec 07:36 AM IST] health ok | YouTube quota used today 800 | GitHub minutes this month 3036
-11 Dec 08:09 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 19379s) | gemini-3)
-11 Dec 08:09 AM IST] pictures for short_poemsacrific_3
-11 Dec 08:14 AM IST] render short_poemsacrific_3_short1
-11 Dec 08:17 AM IST] metadata short_poemsacrific_3
-11 Dec 08:17 AM IST] short_poemsacrific_3_short1: upload waits (10 uploads done today - rest upload after the reset)
-11 Dec 08:17 AM IST] pictures for short_songbhajan_21
-11 Dec 08:17 AM IST] pictures for short_devotion_21
-11 Dec 08:17 AM IST] pictures for short_devotion_7
-11 Dec 08:17 AM IST] queue worked through
+11 Dec 01:49 PM IST] metadata short_poemsacrific_3
+11 Dec 01:49 PM IST] standalone Short short_poemsacrific_3 uploaded: https://youtu.be/HklmAsQuPzY
+11 Dec 01:49 PM IST] short_poemsacrific_3 complete
+11 Dec 01:49 PM IST] pictures for short_songbhajan_21
+11 Dec 01:49 PM IST] metadata short_songbhajan_21
+11 Dec 01:49 PM IST] standalone Short short_songbhajan_21 uploaded: https://youtu.be/cE9C7ndDm1g
+11 Dec 01:49 PM IST] short_songbhajan_21 complete
+11 Dec 01:49 PM IST] pictures for short_devotion_21
+11 Dec 01:49 PM IST] metadata short_devotion_21
+11 Dec 01:49 PM IST] standalone Short short_devotion_21 uploaded: https://youtu.be/ISfRnmvlr5o
+11 Dec 01:49 PM IST] short_devotion_21 complete
+11 Dec 01:49 PM IST] pictures for short_devotion_7
+11 Dec 01:49 PM IST] metadata short_devotion_7
+11 Dec 01:50 PM IST] standalone Short short_devotion_7 uploaded: https://youtu.be/bCqmoyBpZP4
+11 Dec 01:50 PM IST] short_devotion_7 complete
+11 Dec 01:50 PM IST] queue worked through
+11 Dec 01:50 PM IST] empty slot filled with a backup Short: कल्कि अवतार 2026: विष्णु कब लौटेंगे? - https://youtu.be/fMzYojnIfqE
+11 Dec 01:50 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Mystery of Shambhala Village - https://youtu.be/FRGZ7fWVeyk
+11 Dec 01:51 PM IST] render prodday261211_short1
+11 Dec 01:55 PM IST] metadata prodday261211
+11 Dec 01:55 PM IST] product Short with 12 products: https://youtu.be/Q0d7xnVXh2k
+11 Dec 02:25 PM IST] backup Shorts problem (the run continues): RuntimeError: short still invalid: ['line uses picture kalki_hero that is not in IMAGES', 'spoken text is about 67 seconds; make it 40-55 seconds']
+11 Dec 02:26 PM IST] promotion Short uploaded (unlisted): https://youtu.be/Vz25qityUgU
+11 Dec 02:26 PM IST] promotion Short uploaded (unlisted): https://youtu.be/M8SNdLyQzOk
+11 Dec 02:26 PM IST] promotion Short uploaded (unlisted): https://youtu.be/FxLb9th1flk
 ```
