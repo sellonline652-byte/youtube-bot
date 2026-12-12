@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 12 Dec 2026, 03:16 PM IST by the bot._
+_Updated 12 Dec 2026, 09:18 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,7 +77,7 @@ _Updated 12 Dec 2026, 03:16 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
+short_songbhajan_22, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
 
 ## Latest uploads
 - short_promoepic_5_short1: https://youtu.be/-X2D05qZAcY
@@ -113,34 +113,15 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3518 (public repo: no limit)
-- YouTube quota today (Pacific): 449 / 9,800
+- GitHub minutes this month: 3575 (public repo: no limit)
+- YouTube quota today (Pacific): 967 / 9,800
 
 ## This run
 ```
-12 Dec 02:04 PM IST] pictures for short_devotion_22
-12 Dec 02:04 PM IST] metadata short_devotion_22
-12 Dec 02:06 PM IST] standalone Short short_devotion_22 uploaded: https://youtu.be/kNp1Qm7nqhc
-12 Dec 02:06 PM IST] short_devotion_22 complete
-12 Dec 02:06 PM IST] pictures for short_devotion_8
-12 Dec 02:06 PM IST] metadata short_devotion_8
-12 Dec 02:06 PM IST] standalone Short short_devotion_8 uploaded: https://youtu.be/i6kZvMsM5t4
-12 Dec 02:06 PM IST] short_devotion_8 complete
-12 Dec 02:06 PM IST] queue worked through
-12 Dec 02:08 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Terrifying Signs Before His Final Arrival - https://youtu.be/OZwSYjplWMA
-12 Dec 02:09 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Army of the 8 Chiranjivis - https://youtu.be/HHnDDZHXinI
-12 Dec 02:10 PM IST] render prodday261212_short1
-12 Dec 02:16 PM IST] metadata prodday261212
-12 Dec 02:16 PM IST] product Short with 10 products: https://youtu.be/h9d0BktXSB4
-12 Dec 02:49 PM IST] pictures for short_enchantres_1
-12 Dec 02:54 PM IST] render short_enchantres_1_short1
-12 Dec 02:59 PM IST] metadata short_enchantres_1
-12 Dec 02:59 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Mohini Roop Ka Rahasya (1/2)
-12 Dec 03:02 PM IST] pictures for short_arjuna_1
-12 Dec 03:07 PM IST] render short_arjuna_1_short1
-12 Dec 03:13 PM IST] metadata short_arjuna_1
-12 Dec 03:13 PM IST] backup Short ready: Kalki Avatar: The Secret Identity of Kalki Ka Parth (2/2)
-12 Dec 03:14 PM IST] promotion Short uploaded (unlisted): https://youtu.be/qQLfTqOq2JY
-12 Dec 03:15 PM IST] promotion Short uploaded (unlisted): https://youtu.be/My8CDB3j5y4
-12 Dec 03:16 PM IST] promotion Short uploaded (unlisted): https://youtu.be/-X2D05qZAcY
+12 Dec 08:22 PM IST] health ok | YouTube quota used today 449 | GitHub minutes this month 3518
+12 Dec 09:06 PM IST] pictures for short_songbhajan_22
+12 Dec 09:12 PM IST] render short_songbhajan_22_short1
+12 Dec 09:17 PM IST] metadata short_songbhajan_22
+12 Dec 09:17 PM IST] short_songbhajan_22_short1: upload waits (10 uploads done today - rest upload after the reset)
+12 Dec 09:17 PM IST] queue worked through
 ```
