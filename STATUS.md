@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 11 Dec 2026, 10:44 PM IST by the bot._
+_Updated 12 Dec 2026, 07:51 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.36 | 10.0 |
+| Watch hours / day (28-day avg) | 1.35 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.6 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.7 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 11 Dec 2026, 10:44 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songhymn_10, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poemsharasha_2, short_songhymn_10, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promopromo_10_short1: https://youtu.be/FxLb9th1flk
@@ -90,20 +90,20 @@ short_songhymn_10, short_devotion_38, short_devotion_37, short_devotion_36, shor
 - short_devotion_21_short1: https://youtu.be/ISfRnmvlr5o
 
 ## Titles the bot improved
-- यज्ञ की अग्नि से कौन निकला? 😱 राजा दशरथ का पुत्रकामेष्टि यज्ञ | Ramayana भाग 5 → **यज्ञ से कौन प्रकट हुआ? bhagwan vishnu ke 24 avatar | Ramayana भाग 5 🔥**
 - गुरु वशिष्ठ की कठोर शिक्षा 🏹 दिव्यास्त्रों का अलौकिक ज्ञान | Dashanan Ep 8 → **कैसे मिले अलौकिक दिव्यास्त्र? 🏹 गुरु वशिष्ठ की कठोर शिक्षा | Dashanan Ep 8**
 - Printable PDF Guides: Planners, Kids Activities, and AI Prompts for Digital Creators → **Who is the Final Kalki Avatar? 24 Avatars of Lord Vishnu Explained 🕉️**
 - श्री राम जन्म कथा 😱 कौशल्या को दिखे चतुर्भुज विष्णु! | Ram Janma Leela | रामायण गाथा भाग 6 → **श्रीराम ने क्यों दिखाया चतुर्भुज रूप? 😲 विष्णु के 24 अवतार | रामायण गाथा भाग 6**
 - जब यज्ञ की ज्वाला से प्रकट हुए यज्ञपुरुष! 😱 पुत्रकामेष्टि यज्ञ का रहस्य | रामायण भाग 5 → **यज्ञ कुंड से अचानक कौन प्रकट हुआ? Vishnu Ke 24 Avatar | रामायण भाग 5 😱**
+- ब्रह्मा जी के लिए रावण की भयानक बलि 😱 #shorts #mythology → **रावण ने ब्रह्मा जी को क्यों दी अपने ही सिर की बलि? 😱 #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-12: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - uploads when an upload is free
 - 2026-12-11: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-12-10: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' (Valmiki  - uploads when an upload is free
 - 2026-12-09: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-08: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 - 2026-12-07: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-06: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
-- 2026-12-05: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,23 +113,24 @@ short_songhymn_10, short_devotion_38, short_devotion_37, short_devotion_36, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3285 (public repo: no limit)
-- YouTube quota today (Pacific): 417 / 9,800
+- GitHub minutes this month: 3410 (public repo: no limit)
+- YouTube quota today (Pacific): 560 / 9,800
 
 ## This run
 ```
-11 Dec 08:40 PM IST] health ok | YouTube quota used today 299 | GitHub minutes this month 3159
-11 Dec 09:42 PM IST] pictures for short_songhymn_10
-11 Dec 09:55 PM IST] render short_songhymn_10_short1
-11 Dec 10:04 PM IST] metadata short_songhymn_10
-11 Dec 10:04 PM IST] short_songhymn_10_short1: upload waits (10 uploads done today - rest upload after the reset)
-11 Dec 10:04 PM IST] queue worked through
-11 Dec 10:11 PM IST] pictures for short_apocalypse_1
-11 Dec 10:23 PM IST] render short_apocalypse_1_short1
-11 Dec 10:25 PM IST] metadata short_apocalypse_1
-11 Dec 10:25 PM IST] backup Short ready: Kalki Avatar: The Terrifying Signs Before His Final Arrival (1/2)
-11 Dec 10:31 PM IST] pictures for short_avatar_1
-11 Dec 10:41 PM IST] render short_avatar_1_short1
-11 Dec 10:44 PM IST] metadata short_avatar_1
-11 Dec 10:44 PM IST] backup Short ready: Kalki Avatar: The Secret Army of the 8 Chiranjivis (2/2)
+12 Dec 05:47 AM IST] health ok | YouTube quota used today 417 | GitHub minutes this month 3285
+12 Dec 07:04 AM IST] pictures for short_poemsharasha_2
+12 Dec 07:12 AM IST] render short_poemsharasha_2_short1
+12 Dec 07:16 AM IST] metadata short_poemsharasha_2
+12 Dec 07:16 AM IST] short_poemsharasha_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+12 Dec 07:16 AM IST] pictures for short_songhymn_10
+12 Dec 07:16 AM IST] pictures for short_devotion_22
+12 Dec 07:20 AM IST] render short_devotion_22_short1
+12 Dec 07:22 AM IST] pictures for short_devotion_8
+12 Dec 07:28 AM IST] render short_devotion_8_short1
+12 Dec 07:30 AM IST] queue worked through
+12 Dec 07:41 AM IST] pictures for short_promopromo_16
+12 Dec 07:47 AM IST] render short_promopromo_16_short1
+12 Dec 07:50 AM IST] metadata short_promopromo_16
+12 Dec 07:50 AM IST] promotion Short made: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmi - uploads when an upload is free
 ```
