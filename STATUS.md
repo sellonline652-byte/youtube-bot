@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 12 Dec 2026, 07:51 AM IST by the bot._
+_Updated 12 Dec 2026, 08:08 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -113,24 +113,17 @@ short_poemsharasha_2, short_songhymn_10, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3410 (public repo: no limit)
-- YouTube quota today (Pacific): 560 / 9,800
+- GitHub minutes this month: 3426 (public repo: no limit)
+- YouTube quota today (Pacific): 578 / 9,800
 
 ## This run
 ```
-12 Dec 05:47 AM IST] health ok | YouTube quota used today 417 | GitHub minutes this month 3285
-12 Dec 07:04 AM IST] pictures for short_poemsharasha_2
-12 Dec 07:12 AM IST] render short_poemsharasha_2_short1
-12 Dec 07:16 AM IST] metadata short_poemsharasha_2
-12 Dec 07:16 AM IST] short_poemsharasha_2_short1: upload waits (10 uploads done today - rest upload after the reset)
-12 Dec 07:16 AM IST] pictures for short_songhymn_10
-12 Dec 07:16 AM IST] pictures for short_devotion_22
-12 Dec 07:20 AM IST] render short_devotion_22_short1
-12 Dec 07:22 AM IST] pictures for short_devotion_8
-12 Dec 07:28 AM IST] render short_devotion_8_short1
-12 Dec 07:30 AM IST] queue worked through
-12 Dec 07:41 AM IST] pictures for short_promopromo_16
-12 Dec 07:47 AM IST] render short_promopromo_16_short1
-12 Dec 07:50 AM IST] metadata short_promopromo_16
-12 Dec 07:50 AM IST] promotion Short made: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmi - uploads when an upload is free
+12 Dec 07:54 AM IST] health ok | YouTube quota used today 560 | GitHub minutes this month 3410
+12 Dec 08:07 AM IST] pictures for short_poemsharasha_2
+12 Dec 08:07 AM IST] metadata short_poemsharasha_2
+12 Dec 08:07 AM IST] short_poemsharasha_2_short1: upload waits (10 uploads done today - rest upload after the reset)
+12 Dec 08:07 AM IST] pictures for short_songhymn_10
+12 Dec 08:07 AM IST] pictures for short_devotion_22
+12 Dec 08:07 AM IST] pictures for short_devotion_8
+12 Dec 08:07 AM IST] queue worked through
 ```
