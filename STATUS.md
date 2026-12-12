@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 12 Dec 2026, 09:18 PM IST by the bot._
+_Updated 12 Dec 2026, 10:12 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,7 +77,7 @@ _Updated 12 Dec 2026, 09:18 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_22, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poemencircle_1, short_songbhajan_22, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promoepic_5_short1: https://youtu.be/-X2D05qZAcY
@@ -113,15 +113,16 @@ short_songbhajan_22, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3575 (public repo: no limit)
-- YouTube quota today (Pacific): 967 / 9,800
+- GitHub minutes this month: 3627 (public repo: no limit)
+- YouTube quota today (Pacific): 985 / 9,800
 
 ## This run
 ```
-12 Dec 08:22 PM IST] health ok | YouTube quota used today 449 | GitHub minutes this month 3518
-12 Dec 09:06 PM IST] pictures for short_songbhajan_22
-12 Dec 09:12 PM IST] render short_songbhajan_22_short1
-12 Dec 09:17 PM IST] metadata short_songbhajan_22
-12 Dec 09:17 PM IST] short_songbhajan_22_short1: upload waits (10 uploads done today - rest upload after the reset)
-12 Dec 09:17 PM IST] queue worked through
+12 Dec 09:21 PM IST] health ok | YouTube quota used today 967 | GitHub minutes this month 3575
+12 Dec 09:57 PM IST] pictures for short_poemencircle_1
+12 Dec 10:08 PM IST] render short_poemencircle_1_short1
+12 Dec 10:11 PM IST] metadata short_poemencircle_1
+12 Dec 10:11 PM IST] short_poemencircle_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+12 Dec 10:11 PM IST] pictures for short_songbhajan_22
+12 Dec 10:11 PM IST] queue worked through
 ```
