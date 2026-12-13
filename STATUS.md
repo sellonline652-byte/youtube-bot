@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 13 Dec 2026, 12:24 PM IST by the bot._
+_Updated 13 Dec 2026, 08:49 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,17 +77,17 @@ _Updated 13 Dec 2026, 12:24 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemencircle_1, short_songbhajan_22, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
-- short_promoepic_5_short1: https://youtu.be/-X2D05qZAcY
-- short_promopromo_11_short1: https://youtu.be/My8CDB3j5y4
-- short_promoepic_4_short1: https://youtu.be/qQLfTqOq2JY
-- prodday261212_short1: https://youtu.be/h9d0BktXSB4
-- short_avatar_1_short1: https://youtu.be/HHnDDZHXinI
-- short_apocalypse_1_short1: https://youtu.be/OZwSYjplWMA
-- short_devotion_8_short1: https://youtu.be/i6kZvMsM5t4
-- short_devotion_22_short1: https://youtu.be/kNp1Qm7nqhc
+- short_promoapocaly_2_short1: https://youtu.be/QKSRubs-Y9c
+- short_promoapocaly_1_short1: https://youtu.be/hVqOLA5HjUc
+- short_promolankapa_1_short1: https://youtu.be/QoyDUNG2Sxw
+- prodday261213_short1: https://youtu.be/f_ekVZsseBA
+- short_arjuna_1_short1: https://youtu.be/UqrhW-jewOI
+- short_enchantres_1_short1: https://youtu.be/ZfsVRlpbmJw
+- short_devotion_9_short1: https://youtu.be/OwPN69RNZOc
+- short_devotion_23_short1: https://youtu.be/_dh83fKF-n4
 
 ## Titles the bot improved
 - श्री राम जन्म कथा 😱 कौशल्या को दिखे चतुर्भुज विष्णु! | Ram Janma Leela | रामायण गाथा भाग 6 → **श्रीराम ने क्यों दिखाया चतुर्भुज रूप? 😲 विष्णु के 24 अवतार | रामायण गाथा भाग 6**
@@ -113,17 +113,34 @@ short_poemencircle_1, short_songbhajan_22, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3742 (public repo: no limit)
-- YouTube quota today (Pacific): 1423 / 9,800
+- GitHub minutes this month: 3851 (public repo: no limit)
+- YouTube quota today (Pacific): 248 / 9,800
 
 ## This run
 ```
-13 Dec 11:57 AM IST] health ok | YouTube quota used today 1206 | GitHub minutes this month 3713
-13 Dec 12:24 PM IST] pictures for short_poemencircle_1
-13 Dec 12:24 PM IST] metadata short_poemencircle_1
-13 Dec 12:24 PM IST] short_poemencircle_1_short1: upload waits (10 uploads done today - rest upload after the reset)
-13 Dec 12:24 PM IST] pictures for short_songbhajan_22
-13 Dec 12:24 PM IST] pictures for short_devotion_23
-13 Dec 12:24 PM IST] pictures for short_devotion_9
-13 Dec 12:24 PM IST] queue worked through
+13 Dec 07:20 PM IST] pictures for short_devotion_23
+13 Dec 07:20 PM IST] metadata short_devotion_23
+13 Dec 07:21 PM IST] standalone Short short_devotion_23 uploaded: https://youtu.be/_dh83fKF-n4
+13 Dec 07:21 PM IST] short_devotion_23 complete
+13 Dec 07:21 PM IST] pictures for short_devotion_9
+13 Dec 07:21 PM IST] metadata short_devotion_9
+13 Dec 07:22 PM IST] standalone Short short_devotion_9 uploaded: https://youtu.be/OwPN69RNZOc
+13 Dec 07:22 PM IST] short_devotion_9 complete
+13 Dec 07:22 PM IST] queue worked through
+13 Dec 07:23 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Mohini Roop Ka Rahasya - https://youtu.be/ZfsVRlpbmJw
+13 Dec 07:24 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Identity of Kalki Ka Parth - https://youtu.be/UqrhW-jewOI
+13 Dec 07:25 PM IST] render prodday261213_short1
+13 Dec 07:30 PM IST] metadata prodday261213
+13 Dec 07:30 PM IST] product Short with 9 products: https://youtu.be/f_ekVZsseBA
+13 Dec 08:08 PM IST] pictures for short_apocalypse_2
+13 Dec 08:14 PM IST] render short_apocalypse_2_short1
+13 Dec 08:23 PM IST] metadata short_apocalypse_2
+13 Dec 08:24 PM IST] backup Short ready: Kalki Avatar: The Final Prophecy of Kali Yuga (1/2)
+13 Dec 08:31 PM IST] pictures for short_consort_1
+13 Dec 08:41 PM IST] render short_consort_1_short1
+13 Dec 08:44 PM IST] metadata short_consort_1
+13 Dec 08:44 PM IST] backup Short ready: Kalki Avatar: The Untold Mystery of Devi Padmavati (2/2)
+13 Dec 08:46 PM IST] promotion Short uploaded (unlisted): https://youtu.be/QoyDUNG2Sxw
+13 Dec 08:48 PM IST] promotion Short uploaded (unlisted): https://youtu.be/hVqOLA5HjUc
+13 Dec 08:49 PM IST] promotion Short uploaded (unlisted): https://youtu.be/QKSRubs-Y9c
 ```
