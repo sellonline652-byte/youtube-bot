@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 14 Dec 2026, 12:18 PM IST by the bot._
+_Updated 14 Dec 2026, 11:24 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,17 +77,17 @@ _Updated 14 Dec 2026, 12:18 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemdevotion_5, short_songsavior_1, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
-- short_promoapocaly_2_short1: https://youtu.be/QKSRubs-Y9c
-- short_promoapocaly_1_short1: https://youtu.be/hVqOLA5HjUc
-- short_promolankapa_1_short1: https://youtu.be/QoyDUNG2Sxw
-- prodday261213_short1: https://youtu.be/f_ekVZsseBA
-- short_arjuna_1_short1: https://youtu.be/UqrhW-jewOI
-- short_enchantres_1_short1: https://youtu.be/ZfsVRlpbmJw
-- short_devotion_9_short1: https://youtu.be/OwPN69RNZOc
-- short_devotion_23_short1: https://youtu.be/_dh83fKF-n4
+- short_promoepic_7_short1: https://youtu.be/kd9eZ19dB0I
+- short_promoepic_6_short1: https://youtu.be/e8aIBQU4wzQ
+- short_promoravana_1_short1: https://youtu.be/udqYMLB0_pM
+- short_promopromo_12_short1: https://youtu.be/ENivZYZjsB4
+- prodday261214_short1: https://youtu.be/oX2Ox0cJA3M
+- short_apocalypse_2_short1: https://youtu.be/8Sw5poX5ONQ
+- short_devotion_10_short1: https://youtu.be/HyS-65jeiRA
+- short_devotion_24_short1: https://youtu.be/2Zh8AQBXuNI
 
 ## Titles the bot improved
 - ब्रह्मा जी के लिए रावण की भयानक बलि 😱 #shorts #mythology → **रावण ने ब्रह्मा जी को क्यों दी अपने ही सिर की बलि? 😱 #shorts**
@@ -113,17 +113,34 @@ short_poemdevotion_5, short_songsavior_1, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 4011 (public repo: no limit)
-- YouTube quota today (Pacific): 777 / 9,800
+- GitHub minutes this month: 4235 (public repo: no limit)
+- YouTube quota today (Pacific): 199 / 9,800
 
 ## This run
 ```
-14 Dec 11:59 AM IST] health ok | YouTube quota used today 409 | GitHub minutes this month 3990
-14 Dec 12:18 PM IST] pictures for short_poemdevotion_5
-14 Dec 12:18 PM IST] metadata short_poemdevotion_5
-14 Dec 12:18 PM IST] short_poemdevotion_5_short1: upload waits (10 uploads done today - rest upload after the reset)
-14 Dec 12:18 PM IST] pictures for short_songsavior_1
-14 Dec 12:18 PM IST] pictures for short_devotion_24
-14 Dec 12:18 PM IST] pictures for short_devotion_10
-14 Dec 12:18 PM IST] queue worked through
+14 Dec 08:30 PM IST] pictures for short_songsavior_1
+14 Dec 08:30 PM IST] metadata short_songsavior_1
+14 Dec 08:31 PM IST] standalone Short short_songsavior_1 uploaded: https://youtu.be/PMvVaqGKgp8
+14 Dec 08:31 PM IST] short_songsavior_1 complete
+14 Dec 08:31 PM IST] pictures for short_devotion_24
+14 Dec 08:31 PM IST] metadata short_devotion_24
+14 Dec 08:35 PM IST] standalone Short short_devotion_24 uploaded: https://youtu.be/2Zh8AQBXuNI
+14 Dec 08:35 PM IST] short_devotion_24 complete
+14 Dec 08:35 PM IST] pictures for short_devotion_10
+14 Dec 08:35 PM IST] metadata short_devotion_10
+14 Dec 08:39 PM IST] standalone Short short_devotion_10 uploaded: https://youtu.be/HyS-65jeiRA
+14 Dec 08:39 PM IST] short_devotion_10 complete
+14 Dec 08:39 PM IST] queue worked through
+14 Dec 08:43 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Final Prophecy of Kali Yuga - https://youtu.be/8Sw5poX5ONQ
+14 Dec 08:52 PM IST] render prodday261214_short1
+14 Dec 08:54 PM IST] metadata prodday261214
+14 Dec 08:54 PM IST] product Short with 2 products: https://youtu.be/oX2Ox0cJA3M
+14 Dec 10:22 PM IST] pictures for short_prophecy_2
+14 Dec 10:29 PM IST] render short_prophecy_2_short1
+14 Dec 10:32 PM IST] metadata short_prophecy_2
+14 Dec 10:32 PM IST] backup Short ready: Kalki Avatar: The Secret Prophecy of Ashwatthama (2/2)
+14 Dec 10:42 PM IST] promotion Short uploaded (unlisted): https://youtu.be/ENivZYZjsB4
+14 Dec 10:43 PM IST] promotion Short uploaded (unlisted): https://youtu.be/udqYMLB0_pM
+14 Dec 10:54 PM IST] promotion Short uploaded (unlisted): https://youtu.be/e8aIBQU4wzQ
+14 Dec 11:05 PM IST] promotion Short uploaded (unlisted): https://youtu.be/kd9eZ19dB0I
 ```
