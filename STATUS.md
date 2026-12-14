@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 13 Dec 2026, 08:49 PM IST by the bot._
+_Updated 14 Dec 2026, 05:36 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.35 | 10.0 |
+| Watch hours / day (28-day avg) | 1.36 | 10.0 |
 | New subscribers / day | 0.0 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.1 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.2 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 13 Dec 2026, 08:49 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
+short_songsavior_1, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
 
 ## Latest uploads
 - short_promoapocaly_2_short1: https://youtu.be/QKSRubs-Y9c
@@ -97,13 +97,13 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 - रावण ने अपनी नस से बनाई वीणा 😱 शिव तांडव स्तोत्र का रहस्य #shorts #ramayana → **अपनी ही नस से क्यों बनाई रावण ने वीणा? 😱 शिव तांडव स्तोत्र #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-14: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रामायण, रामच - uploads when an upload is free
 - 2026-12-13: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - uploads when an upload is free
 - 2026-12-12: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - uploads when an upload is free
 - 2026-12-11: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-12-10: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' (Valmiki  - uploads when an upload is free
 - 2026-12-09: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 - 2026-12-08: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
-- 2026-12-07: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,34 +113,23 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 3851 (public repo: no limit)
-- YouTube quota today (Pacific): 248 / 9,800
+- GitHub minutes this month: 3937 (public repo: no limit)
+- YouTube quota today (Pacific): 291 / 9,800
 
 ## This run
 ```
-13 Dec 07:20 PM IST] pictures for short_devotion_23
-13 Dec 07:20 PM IST] metadata short_devotion_23
-13 Dec 07:21 PM IST] standalone Short short_devotion_23 uploaded: https://youtu.be/_dh83fKF-n4
-13 Dec 07:21 PM IST] short_devotion_23 complete
-13 Dec 07:21 PM IST] pictures for short_devotion_9
-13 Dec 07:21 PM IST] metadata short_devotion_9
-13 Dec 07:22 PM IST] standalone Short short_devotion_9 uploaded: https://youtu.be/OwPN69RNZOc
-13 Dec 07:22 PM IST] short_devotion_9 complete
-13 Dec 07:22 PM IST] queue worked through
-13 Dec 07:23 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Mohini Roop Ka Rahasya - https://youtu.be/ZfsVRlpbmJw
-13 Dec 07:24 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Identity of Kalki Ka Parth - https://youtu.be/UqrhW-jewOI
-13 Dec 07:25 PM IST] render prodday261213_short1
-13 Dec 07:30 PM IST] metadata prodday261213
-13 Dec 07:30 PM IST] product Short with 9 products: https://youtu.be/f_ekVZsseBA
-13 Dec 08:08 PM IST] pictures for short_apocalypse_2
-13 Dec 08:14 PM IST] render short_apocalypse_2_short1
-13 Dec 08:23 PM IST] metadata short_apocalypse_2
-13 Dec 08:24 PM IST] backup Short ready: Kalki Avatar: The Final Prophecy of Kali Yuga (1/2)
-13 Dec 08:31 PM IST] pictures for short_consort_1
-13 Dec 08:41 PM IST] render short_consort_1_short1
-13 Dec 08:44 PM IST] metadata short_consort_1
-13 Dec 08:44 PM IST] backup Short ready: Kalki Avatar: The Untold Mystery of Devi Padmavati (2/2)
-13 Dec 08:46 PM IST] promotion Short uploaded (unlisted): https://youtu.be/QoyDUNG2Sxw
-13 Dec 08:48 PM IST] promotion Short uploaded (unlisted): https://youtu.be/hVqOLA5HjUc
-13 Dec 08:49 PM IST] promotion Short uploaded (unlisted): https://youtu.be/QKSRubs-Y9c
+14 Dec 04:12 AM IST] health ok | YouTube quota used today 248 | GitHub minutes this month 3851
+14 Dec 05:06 AM IST] pictures for short_songsavior_1
+14 Dec 05:11 AM IST] render short_songsavior_1_short1
+14 Dec 05:14 AM IST] metadata short_songsavior_1
+14 Dec 05:14 AM IST] short_songsavior_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+14 Dec 05:14 AM IST] pictures for short_devotion_24
+14 Dec 05:18 AM IST] render short_devotion_24_short1
+14 Dec 05:21 AM IST] pictures for short_devotion_10
+14 Dec 05:25 AM IST] render short_devotion_10_short1
+14 Dec 05:27 AM IST] queue worked through
+14 Dec 05:28 AM IST] pictures for short_promopromo_17
+14 Dec 05:32 AM IST] render short_promopromo_17_short1
+14 Dec 05:35 AM IST] metadata short_promopromo_17
+14 Dec 05:35 AM IST] promotion Short made: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रा - uploads when an upload is free
 ```
