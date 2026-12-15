@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 14 Dec 2026, 11:24 PM IST by the bot._
+_Updated 15 Dec 2026, 10:54 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.34 | 10.0 |
-| New subscribers / day | 0.0 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.1 | 4000 |
+| Watch hours / day (28-day avg) | 1.35 | 10.0 |
+| New subscribers / day | -0.04 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.4 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 14 Dec 2026, 11:24 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
+short_songbhajan_23, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
 
 ## Latest uploads
 - short_promoepic_7_short1: https://youtu.be/kd9eZ19dB0I
@@ -90,20 +90,20 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 - short_devotion_24_short1: https://youtu.be/2Zh8AQBXuNI
 
 ## Titles the bot improved
-- ब्रह्मा जी के लिए रावण की भयानक बलि 😱 #shorts #mythology → **रावण ने ब्रह्मा जी को क्यों दी अपने ही सिर की बलि? 😱 #shorts**
 - जब रावण ने भाई के शांति प्रस्ताव को आग में फेंक दिया 😱 #shorts #mythology → **क्यों रावण ने विष्णु अवतार राम का शांति प्रस्ताव जलाया? 😱 #shorts**
 - रावण ने अपनी नस से बनाई वीणा 😱 शिव तांडव स्तोत्र का रहस्य #shorts #ramayana → **अपनी ही नस से क्यों बनाई रावण ने वीणा? 😱 शिव तांडव स्तोत्र #shorts**
 - जब रावण ने काटा अपना दसवां सिर! 😱 ब्रह्मा जी का वरदान #shorts #mythology → **रावण ने अपना 10वां सिर क्यों काटा? 😱 ब्रह्मा जी का वरदान #shorts**
 - जब रावण ने छुए तपस्विनी के बाल 😱 #shorts #ramayana → **रावण ने तपस्विनी के बाल क्यों छुए? 😱 विष्णु के 24 अवतार #shorts**
+- वरदान में रावण से हुई ये एक भूल 🚨 विनाश तय था! #shorts #mythology → **रावण ने वरदान में क्या गलती की? विष्णु के 24 अवतार 🚨 #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-15: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का उदय' (Val - uploads when an upload is free
 - 2026-12-14: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रामायण, रामच - uploads when an upload is free
 - 2026-12-13: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - uploads when an upload is free
 - 2026-12-12: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - uploads when an upload is free
 - 2026-12-11: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-12-10: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' (Valmiki  - uploads when an upload is free
 - 2026-12-09: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
-- 2026-12-08: promotion for the series 'मर्यादा पुरुषोत्तम: दशानन का उदय और पतन' (Va - uploads when an upload is free
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,34 +113,23 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 4235 (public repo: no limit)
-- YouTube quota today (Pacific): 199 / 9,800
+- GitHub minutes this month: 4360 (public repo: no limit)
+- YouTube quota today (Pacific): 806 / 9,800
 
 ## This run
 ```
-14 Dec 08:30 PM IST] pictures for short_songsavior_1
-14 Dec 08:30 PM IST] metadata short_songsavior_1
-14 Dec 08:31 PM IST] standalone Short short_songsavior_1 uploaded: https://youtu.be/PMvVaqGKgp8
-14 Dec 08:31 PM IST] short_songsavior_1 complete
-14 Dec 08:31 PM IST] pictures for short_devotion_24
-14 Dec 08:31 PM IST] metadata short_devotion_24
-14 Dec 08:35 PM IST] standalone Short short_devotion_24 uploaded: https://youtu.be/2Zh8AQBXuNI
-14 Dec 08:35 PM IST] short_devotion_24 complete
-14 Dec 08:35 PM IST] pictures for short_devotion_10
-14 Dec 08:35 PM IST] metadata short_devotion_10
-14 Dec 08:39 PM IST] standalone Short short_devotion_10 uploaded: https://youtu.be/HyS-65jeiRA
-14 Dec 08:39 PM IST] short_devotion_10 complete
-14 Dec 08:39 PM IST] queue worked through
-14 Dec 08:43 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Final Prophecy of Kali Yuga - https://youtu.be/8Sw5poX5ONQ
-14 Dec 08:52 PM IST] render prodday261214_short1
-14 Dec 08:54 PM IST] metadata prodday261214
-14 Dec 08:54 PM IST] product Short with 2 products: https://youtu.be/oX2Ox0cJA3M
-14 Dec 10:22 PM IST] pictures for short_prophecy_2
-14 Dec 10:29 PM IST] render short_prophecy_2_short1
-14 Dec 10:32 PM IST] metadata short_prophecy_2
-14 Dec 10:32 PM IST] backup Short ready: Kalki Avatar: The Secret Prophecy of Ashwatthama (2/2)
-14 Dec 10:42 PM IST] promotion Short uploaded (unlisted): https://youtu.be/ENivZYZjsB4
-14 Dec 10:43 PM IST] promotion Short uploaded (unlisted): https://youtu.be/udqYMLB0_pM
-14 Dec 10:54 PM IST] promotion Short uploaded (unlisted): https://youtu.be/e8aIBQU4wzQ
-14 Dec 11:05 PM IST] promotion Short uploaded (unlisted): https://youtu.be/kd9eZ19dB0I
+15 Dec 08:51 AM IST] health ok | YouTube quota used today 199 | GitHub minutes this month 4235
+15 Dec 10:18 AM IST] pictures for short_songbhajan_23
+15 Dec 10:24 AM IST] render short_songbhajan_23_short1
+15 Dec 10:29 AM IST] metadata short_songbhajan_23
+15 Dec 10:29 AM IST] short_songbhajan_23_short1: upload waits (10 uploads done today - rest upload after the reset)
+15 Dec 10:29 AM IST] pictures for short_devotion_25
+15 Dec 10:33 AM IST] render short_devotion_25_short1
+15 Dec 10:36 AM IST] pictures for short_devotion_11
+15 Dec 10:41 AM IST] render short_devotion_11_short1
+15 Dec 10:44 AM IST] queue worked through
+15 Dec 10:45 AM IST] pictures for short_promoepic_8
+15 Dec 10:51 AM IST] render short_promoepic_8_short1
+15 Dec 10:53 AM IST] metadata short_promoepic_8
+15 Dec 10:53 AM IST] promotion Short made: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का - uploads when an upload is free
 ```
