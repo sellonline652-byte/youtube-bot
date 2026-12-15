@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 15 Dec 2026, 11:29 AM IST by the bot._
+_Updated 15 Dec 2026, 08:56 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,17 +77,17 @@ _Updated 15 Dec 2026, 11:29 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_23, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_27
 
 ## Latest uploads
-- short_promoepic_7_short1: https://youtu.be/kd9eZ19dB0I
-- short_promoepic_6_short1: https://youtu.be/e8aIBQU4wzQ
-- short_promoravana_1_short1: https://youtu.be/udqYMLB0_pM
-- short_promopromo_12_short1: https://youtu.be/ENivZYZjsB4
-- prodday261214_short1: https://youtu.be/oX2Ox0cJA3M
-- short_apocalypse_2_short1: https://youtu.be/8Sw5poX5ONQ
-- short_devotion_10_short1: https://youtu.be/HyS-65jeiRA
-- short_devotion_24_short1: https://youtu.be/2Zh8AQBXuNI
+- short_promodevotio_1_short1: https://youtu.be/OSWb4Ri9DT0
+- short_promopromo_14_short1: https://youtu.be/7hwofnzToRk
+- short_promopromo_13_short1: https://youtu.be/mTXFYhDfoqE
+- prodday261215_short1: https://youtu.be/veWtz5UkJCY
+- short_prophecy_2_short1: https://youtu.be/qP8IdNJoZRg
+- short_consort_1_short1: https://youtu.be/_hla_onjQBo
+- short_devotion_11_short1: https://youtu.be/GeqWMsndJWY
+- short_devotion_25_short1: https://youtu.be/NReGkByfoEU
 
 ## Titles the bot improved
 - जब रावण ने भाई के शांति प्रस्ताव को आग में फेंक दिया 😱 #shorts #mythology → **क्यों रावण ने विष्णु अवतार राम का शांति प्रस्ताव जलाया? 😱 #shorts**
@@ -103,7 +103,7 @@ short_songbhajan_23, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - 2026-12-12: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - uploads when an upload is free
 - 2026-12-11: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Valmiki Ramay - uploads when an upload is free
 - 2026-12-10: promotion for the series 'दशानन: धर्म, अहंकार और महासंग्राम' (Valmiki  - uploads when an upload is free
-- 2026-12-09: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - uploads when an upload is free
+- 2026-12-09: promotion for the series 'रामभक्त हनुमान: समर्पण और अमर गाथा' (Valmiki - https://youtu.be/OSWb4Ri9DT0
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,17 +113,34 @@ short_songbhajan_23, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 4394 (public repo: no limit)
-- YouTube quota today (Pacific): 825 / 9,800
+- GitHub minutes this month: 4559 (public repo: no limit)
+- YouTube quota today (Pacific): 250 / 9,800
 
 ## This run
 ```
-15 Dec 10:57 AM IST] health ok | YouTube quota used today 806 | GitHub minutes this month 4360
-15 Dec 11:29 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 7234s) | gemini-3.)
-15 Dec 11:29 AM IST] pictures for short_songbhajan_23
-15 Dec 11:29 AM IST] metadata short_songbhajan_23
-15 Dec 11:29 AM IST] short_songbhajan_23_short1: upload waits (10 uploads done today - rest upload after the reset)
-15 Dec 11:29 AM IST] pictures for short_devotion_25
-15 Dec 11:29 AM IST] pictures for short_devotion_11
-15 Dec 11:29 AM IST] queue worked through
+15 Dec 07:07 PM IST] pictures for short_devotion_25
+15 Dec 07:07 PM IST] metadata short_devotion_25
+15 Dec 07:07 PM IST] standalone Short short_devotion_25 uploaded: https://youtu.be/NReGkByfoEU
+15 Dec 07:07 PM IST] short_devotion_25 complete
+15 Dec 07:07 PM IST] pictures for short_devotion_11
+15 Dec 07:07 PM IST] metadata short_devotion_11
+15 Dec 07:07 PM IST] standalone Short short_devotion_11 uploaded: https://youtu.be/GeqWMsndJWY
+15 Dec 07:07 PM IST] short_devotion_11 complete
+15 Dec 07:07 PM IST] queue worked through
+15 Dec 07:08 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Untold Mystery of Devi Padmavati - https://youtu.be/_hla_onjQBo
+15 Dec 07:08 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Prophecy of Ashwatthama - https://youtu.be/qP8IdNJoZRg
+15 Dec 07:08 PM IST] render prodday261215_short1
+15 Dec 07:13 PM IST] metadata prodday261215
+15 Dec 07:13 PM IST] product Short with 9 products: https://youtu.be/veWtz5UkJCY
+15 Dec 07:21 PM IST] pictures for short_battle_1
+15 Dec 07:28 PM IST] render short_battle_1_short1
+15 Dec 07:31 PM IST] metadata short_battle_1
+15 Dec 07:31 PM IST] backup Short ready: 24 Avatars of Lord Vishnu: Nar Narayana War (1/2)
+15 Dec 07:44 PM IST] pictures for short_earth_1
+15 Dec 07:51 PM IST] render short_earth_1_short1
+15 Dec 07:54 PM IST] metadata short_earth_1
+15 Dec 07:54 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Prithu Avatar Ka Rahasya (2/2)
+15 Dec 07:56 PM IST] promotion Short uploaded (unlisted): https://youtu.be/mTXFYhDfoqE
+15 Dec 08:01 PM IST] promotion Short uploaded (unlisted): https://youtu.be/7hwofnzToRk
+15 Dec 08:07 PM IST] promotion Short uploaded (unlisted): https://youtu.be/OSWb4Ri9DT0
 ```
