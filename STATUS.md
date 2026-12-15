@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 15 Dec 2026, 10:54 AM IST by the bot._
+_Updated 15 Dec 2026, 11:29 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -113,23 +113,17 @@ short_songbhajan_23, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 4360 (public repo: no limit)
-- YouTube quota today (Pacific): 806 / 9,800
+- GitHub minutes this month: 4394 (public repo: no limit)
+- YouTube quota today (Pacific): 825 / 9,800
 
 ## This run
 ```
-15 Dec 08:51 AM IST] health ok | YouTube quota used today 199 | GitHub minutes this month 4235
-15 Dec 10:18 AM IST] pictures for short_songbhajan_23
-15 Dec 10:24 AM IST] render short_songbhajan_23_short1
-15 Dec 10:29 AM IST] metadata short_songbhajan_23
-15 Dec 10:29 AM IST] short_songbhajan_23_short1: upload waits (10 uploads done today - rest upload after the reset)
-15 Dec 10:29 AM IST] pictures for short_devotion_25
-15 Dec 10:33 AM IST] render short_devotion_25_short1
-15 Dec 10:36 AM IST] pictures for short_devotion_11
-15 Dec 10:41 AM IST] render short_devotion_11_short1
-15 Dec 10:44 AM IST] queue worked through
-15 Dec 10:45 AM IST] pictures for short_promoepic_8
-15 Dec 10:51 AM IST] render short_promoepic_8_short1
-15 Dec 10:53 AM IST] metadata short_promoepic_8
-15 Dec 10:53 AM IST] promotion Short made: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का - uploads when an upload is free
+15 Dec 10:57 AM IST] health ok | YouTube quota used today 806 | GitHub minutes this month 4360
+15 Dec 11:29 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 7234s) | gemini-3.)
+15 Dec 11:29 AM IST] pictures for short_songbhajan_23
+15 Dec 11:29 AM IST] metadata short_songbhajan_23
+15 Dec 11:29 AM IST] short_songbhajan_23_short1: upload waits (10 uploads done today - rest upload after the reset)
+15 Dec 11:29 AM IST] pictures for short_devotion_25
+15 Dec 11:29 AM IST] pictures for short_devotion_11
+15 Dec 11:29 AM IST] queue worked through
 ```
