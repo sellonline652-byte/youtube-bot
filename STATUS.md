@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 17 Dec 2026, 02:26 AM IST by the bot._
+_Updated 17 Dec 2026, 05:09 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -113,18 +113,17 @@ short_poemreplicat_3, short_songhymn_11, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5125 (public repo: no limit)
-- YouTube quota today (Pacific): 571 / 9,800
+- GitHub minutes this month: 5158 (public repo: no limit)
+- YouTube quota today (Pacific): 590 / 9,800
 
 ## This run
 ```
-17 Dec 01:26 AM IST] health ok | YouTube quota used today 552 | GitHub minutes this month 5064
-17 Dec 02:18 AM IST] pictures for short_poemreplicat_3
-17 Dec 02:23 AM IST] render short_poemreplicat_3_short1
-17 Dec 02:26 AM IST] metadata short_poemreplicat_3
-17 Dec 02:26 AM IST] short_poemreplicat_3_short1: upload waits (10 uploads done today - rest upload after the reset)
-17 Dec 02:26 AM IST] pictures for short_songhymn_11
-17 Dec 02:26 AM IST] pictures for short_devotion_27
-17 Dec 02:26 AM IST] pictures for short_devotion_13
-17 Dec 02:26 AM IST] queue worked through
+17 Dec 04:38 AM IST] health ok | YouTube quota used today 571 | GitHub minutes this month 5125
+17 Dec 05:09 AM IST] pictures for short_poemreplicat_3
+17 Dec 05:09 AM IST] metadata short_poemreplicat_3
+17 Dec 05:09 AM IST] short_poemreplicat_3_short1: upload waits (10 uploads done today - rest upload after the reset)
+17 Dec 05:09 AM IST] pictures for short_songhymn_11
+17 Dec 05:09 AM IST] pictures for short_devotion_27
+17 Dec 05:09 AM IST] pictures for short_devotion_13
+17 Dec 05:09 AM IST] queue worked through
 ```
