@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 16 Dec 2026, 02:58 AM IST by the bot._
+_Updated 16 Dec 2026, 09:30 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.36 | 10.0 |
+| Watch hours / day (28-day avg) | 1.35 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.6 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.4 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 16 Dec 2026, 02:58 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_24, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poemshowdown_1, short_songbhajan_24, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promodevotio_1_short1: https://youtu.be/OSWb4Ri9DT0
@@ -90,11 +90,11 @@ short_songbhajan_24, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_devotion_25_short1: https://youtu.be/NReGkByfoEU
 
 ## Titles the bot improved
-- जब रावण ने भाई के शांति प्रस्ताव को आग में फेंक दिया 😱 #shorts #mythology → **क्यों रावण ने विष्णु अवतार राम का शांति प्रस्ताव जलाया? 😱 #shorts**
-- रावण ने अपनी नस से बनाई वीणा 😱 शिव तांडव स्तोत्र का रहस्य #shorts #ramayana → **अपनी ही नस से क्यों बनाई रावण ने वीणा? 😱 शिव तांडव स्तोत्र #shorts**
 - जब रावण ने काटा अपना दसवां सिर! 😱 ब्रह्मा जी का वरदान #shorts #mythology → **रावण ने अपना 10वां सिर क्यों काटा? 😱 ब्रह्मा जी का वरदान #shorts**
 - जब रावण ने छुए तपस्विनी के बाल 😱 #shorts #ramayana → **रावण ने तपस्विनी के बाल क्यों छुए? 😱 विष्णु के 24 अवतार #shorts**
 - वरदान में रावण से हुई ये एक भूल 🚨 विनाश तय था! #shorts #mythology → **रावण ने वरदान में क्या गलती की? विष्णु के 24 अवतार 🚨 #shorts**
+- जब पुष्पक विमान ने रावण को बैठाने से मना कर दिया 😱 #shorts #mythology → **पुष्पक विमान ने रावण को क्यों ठुकराया? विष्णु के 24 अवतार की कथा #shorts 😱**
+- यज्ञकुंड से निकले साक्षात यज्ञपुरुष 😱 #shorts #ramayana → **विष्णु जी के 24 अवतार: यज्ञकुंड से कौन प्रकट हुआ? 😱 #shorts #24avatar**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-16: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' (Valmiki Ra - uploads when an upload is free
@@ -113,23 +113,18 @@ short_songbhajan_24, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 4672 (public repo: no limit)
-- YouTube quota today (Pacific): 291 / 9,800
+- GitHub minutes this month: 4741 (public repo: no limit)
+- YouTube quota today (Pacific): 660 / 9,800
 
 ## This run
 ```
-16 Dec 01:06 AM IST] health ok | YouTube quota used today 250 | GitHub minutes this month 4559
-16 Dec 02:19 AM IST] pictures for short_songbhajan_24
-16 Dec 02:24 AM IST] render short_songbhajan_24_short1
-16 Dec 02:26 AM IST] metadata short_songbhajan_24
-16 Dec 02:26 AM IST] short_songbhajan_24_short1: upload waits (10 uploads done today - rest upload after the reset)
-16 Dec 02:26 AM IST] pictures for short_devotion_26
-16 Dec 02:30 AM IST] render short_devotion_26_short1
-16 Dec 02:33 AM IST] pictures for short_devotion_12
-16 Dec 02:36 AM IST] render short_devotion_12_short1
-16 Dec 02:38 AM IST] queue worked through
-16 Dec 02:45 AM IST] pictures for short_promopromo_18
-16 Dec 02:49 AM IST] render short_promopromo_18_short1
-16 Dec 02:52 AM IST] metadata short_promopromo_18
-16 Dec 02:52 AM IST] promotion Short made: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' ( - uploads when an upload is free
+16 Dec 08:23 AM IST] health ok | YouTube quota used today 291 | GitHub minutes this month 4672
+16 Dec 09:21 AM IST] pictures for short_poemshowdown_1
+16 Dec 09:27 AM IST] render short_poemshowdown_1_short1
+16 Dec 09:29 AM IST] metadata short_poemshowdown_1
+16 Dec 09:29 AM IST] short_poemshowdown_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+16 Dec 09:29 AM IST] pictures for short_songbhajan_24
+16 Dec 09:29 AM IST] pictures for short_devotion_26
+16 Dec 09:29 AM IST] pictures for short_devotion_12
+16 Dec 09:29 AM IST] queue worked through
 ```
