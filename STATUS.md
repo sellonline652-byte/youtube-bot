@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 17 Dec 2026, 01:21 AM IST by the bot._
+_Updated 17 Dec 2026, 02:26 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,7 +77,7 @@ _Updated 17 Dec 2026, 01:21 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songhymn_11, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poemreplicat_3, short_songhymn_11, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promopromo_16_short1: https://youtu.be/-2E3yLCXX_A
@@ -113,23 +113,18 @@ short_songhymn_11, short_devotion_38, short_devotion_37, short_devotion_36, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5064 (public repo: no limit)
-- YouTube quota today (Pacific): 552 / 9,800
+- GitHub minutes this month: 5125 (public repo: no limit)
+- YouTube quota today (Pacific): 571 / 9,800
 
 ## This run
 ```
-16 Dec 11:22 PM IST] health ok | YouTube quota used today 150 | GitHub minutes this month 4943
-17 Dec 12:46 AM IST] pictures for short_songhymn_11
-17 Dec 12:49 AM IST] render short_songhymn_11_short1
-17 Dec 12:53 AM IST] metadata short_songhymn_11
-17 Dec 12:53 AM IST] short_songhymn_11_short1: upload waits (10 uploads done today - rest upload after the reset)
-17 Dec 12:53 AM IST] pictures for short_devotion_27
-17 Dec 12:58 AM IST] render short_devotion_27_short1
-17 Dec 01:01 AM IST] pictures for short_devotion_13
-17 Dec 01:06 AM IST] render short_devotion_13_short1
-17 Dec 01:09 AM IST] queue worked through
-17 Dec 01:14 AM IST] pictures for short_promoawakeni_1
-17 Dec 01:19 AM IST] render short_promoawakeni_1_short1
-17 Dec 01:21 AM IST] metadata short_promoawakeni_1
-17 Dec 01:21 AM IST] promotion Short made: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का - uploads when an upload is free
+17 Dec 01:26 AM IST] health ok | YouTube quota used today 552 | GitHub minutes this month 5064
+17 Dec 02:18 AM IST] pictures for short_poemreplicat_3
+17 Dec 02:23 AM IST] render short_poemreplicat_3_short1
+17 Dec 02:26 AM IST] metadata short_poemreplicat_3
+17 Dec 02:26 AM IST] short_poemreplicat_3_short1: upload waits (10 uploads done today - rest upload after the reset)
+17 Dec 02:26 AM IST] pictures for short_songhymn_11
+17 Dec 02:26 AM IST] pictures for short_devotion_27
+17 Dec 02:26 AM IST] pictures for short_devotion_13
+17 Dec 02:26 AM IST] queue worked through
 ```
