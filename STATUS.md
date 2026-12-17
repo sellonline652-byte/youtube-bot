@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 17 Dec 2026, 11:44 PM IST by the bot._
+_Updated 18 Dec 2026, 04:16 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.34 | 10.0 |
+| Watch hours / day (28-day avg) | 1.35 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.3 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.5 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 17 Dec 2026, 11:44 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songhymn_12, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
+short_poemadvent_1, short_songhymn_12, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promoepic_8_short1: https://youtu.be/_QYm_sHSn1Y
@@ -97,13 +97,13 @@ short_songhymn_12, short_devotion_38, short_devotion_37, short_devotion_36, shor
 - This week's 15 printable PDFs | kids worksheets, planners, journals → **Want 24 Avatars of Lord Vishnu Printables? 15 Kids Worksheets & Planners 📝**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - uploads when an upload is free
 - 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - uploads when an upload is free
 - 2026-12-16: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' (Valmiki Ra - uploads when an upload is free
 - 2026-12-15: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का उदय' (Val - https://youtu.be/_QYm_sHSn1Y
 - 2026-12-14: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रामायण, रामच - https://youtu.be/0tBwVuh7Ibg
 - 2026-12-13: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - https://youtu.be/NN3baXqQrAg
 - 2026-12-12: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - https://youtu.be/-2E3yLCXX_A
-- 2026-12-11: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Valmiki Ramay - https://youtu.be/LOrIiN_Ugtk
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,15 +113,24 @@ short_songhymn_12, short_devotion_38, short_devotion_37, short_devotion_36, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5430 (public repo: no limit)
-- YouTube quota today (Pacific): 269 / 9,800
+- GitHub minutes this month: 5560 (public repo: no limit)
+- YouTube quota today (Pacific): 312 / 9,800
 
 ## This run
 ```
-17 Dec 10:23 PM IST] health ok | YouTube quota used today 250 | GitHub minutes this month 5348
-17 Dec 11:34 PM IST] pictures for short_songhymn_12
-17 Dec 11:41 PM IST] render short_songhymn_12_short1
-17 Dec 11:44 PM IST] metadata short_songhymn_12
-17 Dec 11:44 PM IST] short_songhymn_12_short1: upload waits (10 uploads done today - rest upload after the reset)
-17 Dec 11:44 PM IST] queue worked through
+18 Dec 02:07 AM IST] health ok | YouTube quota used today 269 | GitHub minutes this month 5430
+18 Dec 03:26 AM IST] pictures for short_poemadvent_1
+18 Dec 03:32 AM IST] render short_poemadvent_1_short1
+18 Dec 03:34 AM IST] metadata short_poemadvent_1
+18 Dec 03:34 AM IST] short_poemadvent_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+18 Dec 03:34 AM IST] pictures for short_songhymn_12
+18 Dec 03:34 AM IST] pictures for short_devotion_28
+18 Dec 03:38 AM IST] render short_devotion_28_short1
+18 Dec 03:40 AM IST] pictures for short_devotion_14
+18 Dec 03:44 AM IST] render short_devotion_14_short1
+18 Dec 03:46 AM IST] queue worked through
+18 Dec 04:07 AM IST] pictures for short_promopromo_19
+18 Dec 04:12 AM IST] render short_promopromo_19_short1
+18 Dec 04:14 AM IST] metadata short_promopromo_19
+18 Dec 04:14 AM IST] promotion Short made: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल - uploads when an upload is free
 ```
