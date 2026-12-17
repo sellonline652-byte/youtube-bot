@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 17 Dec 2026, 10:19 PM IST by the bot._
+_Updated 17 Dec 2026, 11:44 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,7 +77,7 @@ _Updated 17 Dec 2026, 10:19 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_14
+short_songhymn_12, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28
 
 ## Latest uploads
 - short_promoepic_8_short1: https://youtu.be/_QYm_sHSn1Y
@@ -113,34 +113,15 @@ short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, shor
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5348 (public repo: no limit)
-- YouTube quota today (Pacific): 250 / 9,800
+- GitHub minutes this month: 5430 (public repo: no limit)
+- YouTube quota today (Pacific): 269 / 9,800
 
 ## This run
 ```
-17 Dec 08:31 PM IST] pictures for short_devotion_27
-17 Dec 08:31 PM IST] metadata short_devotion_27
-17 Dec 08:33 PM IST] standalone Short short_devotion_27 uploaded: https://youtu.be/-F6HLsTP4U8
-17 Dec 08:33 PM IST] short_devotion_27 complete
-17 Dec 08:33 PM IST] pictures for short_devotion_13
-17 Dec 08:33 PM IST] metadata short_devotion_13
-17 Dec 08:36 PM IST] standalone Short short_devotion_13 uploaded: https://youtu.be/RZ5mhOAKatc
-17 Dec 08:36 PM IST] short_devotion_13 complete
-17 Dec 08:36 PM IST] queue worked through
-17 Dec 08:37 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Varaha Avatar (भाग 1) - https://youtu.be/EaInwR9rDN8
-17 Dec 08:39 PM IST] empty slot filled with a backup Short: Kalki Avatar: Guru Yagnavalkya Aur Divya Astra (भाग 1) - https://youtu.be/oghmkT6YLc4
-17 Dec 08:44 PM IST] render prodday261217_short1
-17 Dec 08:46 PM IST] metadata prodday261217
-17 Dec 08:46 PM IST] product Short with 2 products: https://youtu.be/gynY76BrD44
-17 Dec 09:50 PM IST] pictures for short_wrath_1
-17 Dec 09:53 PM IST] render short_wrath_1_short1
-17 Dec 09:55 PM IST] metadata short_wrath_1
-17 Dec 09:55 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Kapila Muni Ka Krodh (1/2)
-17 Dec 10:02 PM IST] pictures for short_apocalypse_3
-17 Dec 10:09 PM IST] render short_apocalypse_3_short1
-17 Dec 10:11 PM IST] metadata short_apocalypse_3
-17 Dec 10:12 PM IST] backup Short ready: Kalki Avatar: The Terrifying Secret of Kali's General (2/2)
-17 Dec 10:14 PM IST] promotion Short uploaded (unlisted): https://youtu.be/NN3baXqQrAg
-17 Dec 10:17 PM IST] promotion Short uploaded (unlisted): https://youtu.be/0tBwVuh7Ibg
-17 Dec 10:18 PM IST] promotion Short uploaded (unlisted): https://youtu.be/_QYm_sHSn1Y
+17 Dec 10:23 PM IST] health ok | YouTube quota used today 250 | GitHub minutes this month 5348
+17 Dec 11:34 PM IST] pictures for short_songhymn_12
+17 Dec 11:41 PM IST] render short_songhymn_12_short1
+17 Dec 11:44 PM IST] metadata short_songhymn_12
+17 Dec 11:44 PM IST] short_songhymn_12_short1: upload waits (10 uploads done today - rest upload after the reset)
+17 Dec 11:44 PM IST] queue worked through
 ```
