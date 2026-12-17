@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 17 Dec 2026, 05:09 AM IST by the bot._
+_Updated 17 Dec 2026, 11:49 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.35 | 10.0 |
+| Watch hours / day (28-day avg) | 1.34 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.4 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.3 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -90,11 +90,11 @@ short_poemreplicat_3, short_songhymn_11, short_devotion_38, short_devotion_37, s
 - short_devotion_26_short1: https://youtu.be/G7pVLZ3oPBY
 
 ## Titles the bot improved
-- जब रावण ने काटा अपना दसवां सिर! 😱 ब्रह्मा जी का वरदान #shorts #mythology → **रावण ने अपना 10वां सिर क्यों काटा? 😱 ब्रह्मा जी का वरदान #shorts**
 - जब रावण ने छुए तपस्विनी के बाल 😱 #shorts #ramayana → **रावण ने तपस्विनी के बाल क्यों छुए? 😱 विष्णु के 24 अवतार #shorts**
 - वरदान में रावण से हुई ये एक भूल 🚨 विनाश तय था! #shorts #mythology → **रावण ने वरदान में क्या गलती की? विष्णु के 24 अवतार 🚨 #shorts**
 - जब पुष्पक विमान ने रावण को बैठाने से मना कर दिया 😱 #shorts #mythology → **पुष्पक विमान ने रावण को क्यों ठुकराया? विष्णु के 24 अवतार की कथा #shorts 😱**
 - यज्ञकुंड से निकले साक्षात यज्ञपुरुष 😱 #shorts #ramayana → **विष्णु जी के 24 अवतार: यज्ञकुंड से कौन प्रकट हुआ? 😱 #shorts #24avatar**
+- This week's 15 printable PDFs | kids worksheets, planners, journals → **Want 24 Avatars of Lord Vishnu Printables? 15 Kids Worksheets & Planners 📝**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - uploads when an upload is free
@@ -113,17 +113,17 @@ short_poemreplicat_3, short_songhymn_11, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5158 (public repo: no limit)
-- YouTube quota today (Pacific): 590 / 9,800
+- GitHub minutes this month: 5182 (public repo: no limit)
+- YouTube quota today (Pacific): 809 / 9,800
 
 ## This run
 ```
-17 Dec 04:38 AM IST] health ok | YouTube quota used today 571 | GitHub minutes this month 5125
-17 Dec 05:09 AM IST] pictures for short_poemreplicat_3
-17 Dec 05:09 AM IST] metadata short_poemreplicat_3
-17 Dec 05:09 AM IST] short_poemreplicat_3_short1: upload waits (10 uploads done today - rest upload after the reset)
-17 Dec 05:09 AM IST] pictures for short_songhymn_11
-17 Dec 05:09 AM IST] pictures for short_devotion_27
-17 Dec 05:09 AM IST] pictures for short_devotion_13
-17 Dec 05:09 AM IST] queue worked through
+17 Dec 11:27 AM IST] health ok | YouTube quota used today 590 | GitHub minutes this month 5158
+17 Dec 11:43 AM IST] pictures for short_poemreplicat_3
+17 Dec 11:43 AM IST] metadata short_poemreplicat_3
+17 Dec 11:43 AM IST] short_poemreplicat_3_short1: upload waits (10 uploads done today - rest upload after the reset)
+17 Dec 11:43 AM IST] pictures for short_songhymn_11
+17 Dec 11:43 AM IST] pictures for short_devotion_27
+17 Dec 11:43 AM IST] pictures for short_devotion_13
+17 Dec 11:44 AM IST] queue worked through
 ```
