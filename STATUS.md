@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 17 Dec 2026, 11:49 AM IST by the bot._
+_Updated 17 Dec 2026, 10:19 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -77,17 +77,17 @@ _Updated 17 Dec 2026, 11:49 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemreplicat_3, short_songhymn_11, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29, short_devotion_28, short_devotion_14
 
 ## Latest uploads
-- short_promopromo_16_short1: https://youtu.be/-2E3yLCXX_A
-- short_promoravana_2_short1: https://youtu.be/LOrIiN_Ugtk
-- short_promopromo_15_short1: https://youtu.be/96tfByd1s6A
-- prodday261216_short1: https://youtu.be/AXqUM88a_X4
-- short_earth_1_short1: https://youtu.be/XodilzQlatQ
-- short_battle_1_short1: https://youtu.be/iFmHP31voNI
-- short_devotion_12_short1: https://youtu.be/vsAV3CH9XPk
-- short_devotion_26_short1: https://youtu.be/G7pVLZ3oPBY
+- short_promoepic_8_short1: https://youtu.be/_QYm_sHSn1Y
+- short_promopromo_17_short1: https://youtu.be/0tBwVuh7Ibg
+- short_promodestiny_1_short1: https://youtu.be/NN3baXqQrAg
+- prodday261217_short1: https://youtu.be/gynY76BrD44
+- short_avatar_2_short1: https://youtu.be/oghmkT6YLc4
+- short_boar_1_short1: https://youtu.be/EaInwR9rDN8
+- short_devotion_13_short1: https://youtu.be/RZ5mhOAKatc
+- short_devotion_27_short1: https://youtu.be/-F6HLsTP4U8
 
 ## Titles the bot improved
 - जब रावण ने छुए तपस्विनी के बाल 😱 #shorts #ramayana → **रावण ने तपस्विनी के बाल क्यों छुए? 😱 विष्णु के 24 अवतार #shorts**
@@ -99,9 +99,9 @@ short_poemreplicat_3, short_songhymn_11, short_devotion_38, short_devotion_37, s
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - uploads when an upload is free
 - 2026-12-16: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' (Valmiki Ra - uploads when an upload is free
-- 2026-12-15: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का उदय' (Val - uploads when an upload is free
-- 2026-12-14: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रामायण, रामच - uploads when an upload is free
-- 2026-12-13: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - uploads when an upload is free
+- 2026-12-15: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का उदय' (Val - https://youtu.be/_QYm_sHSn1Y
+- 2026-12-14: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रामायण, रामच - https://youtu.be/0tBwVuh7Ibg
+- 2026-12-13: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - https://youtu.be/NN3baXqQrAg
 - 2026-12-12: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - https://youtu.be/-2E3yLCXX_A
 - 2026-12-11: promotion for the series 'रावण: महाशक्ति का उदय और पतन' (Valmiki Ramay - https://youtu.be/LOrIiN_Ugtk
 
@@ -113,17 +113,34 @@ short_poemreplicat_3, short_songhymn_11, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5182 (public repo: no limit)
-- YouTube quota today (Pacific): 809 / 9,800
+- GitHub minutes this month: 5348 (public repo: no limit)
+- YouTube quota today (Pacific): 250 / 9,800
 
 ## This run
 ```
-17 Dec 11:27 AM IST] health ok | YouTube quota used today 590 | GitHub minutes this month 5158
-17 Dec 11:43 AM IST] pictures for short_poemreplicat_3
-17 Dec 11:43 AM IST] metadata short_poemreplicat_3
-17 Dec 11:43 AM IST] short_poemreplicat_3_short1: upload waits (10 uploads done today - rest upload after the reset)
-17 Dec 11:43 AM IST] pictures for short_songhymn_11
-17 Dec 11:43 AM IST] pictures for short_devotion_27
-17 Dec 11:43 AM IST] pictures for short_devotion_13
-17 Dec 11:44 AM IST] queue worked through
+17 Dec 08:31 PM IST] pictures for short_devotion_27
+17 Dec 08:31 PM IST] metadata short_devotion_27
+17 Dec 08:33 PM IST] standalone Short short_devotion_27 uploaded: https://youtu.be/-F6HLsTP4U8
+17 Dec 08:33 PM IST] short_devotion_27 complete
+17 Dec 08:33 PM IST] pictures for short_devotion_13
+17 Dec 08:33 PM IST] metadata short_devotion_13
+17 Dec 08:36 PM IST] standalone Short short_devotion_13 uploaded: https://youtu.be/RZ5mhOAKatc
+17 Dec 08:36 PM IST] short_devotion_13 complete
+17 Dec 08:36 PM IST] queue worked through
+17 Dec 08:37 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Varaha Avatar (भाग 1) - https://youtu.be/EaInwR9rDN8
+17 Dec 08:39 PM IST] empty slot filled with a backup Short: Kalki Avatar: Guru Yagnavalkya Aur Divya Astra (भाग 1) - https://youtu.be/oghmkT6YLc4
+17 Dec 08:44 PM IST] render prodday261217_short1
+17 Dec 08:46 PM IST] metadata prodday261217
+17 Dec 08:46 PM IST] product Short with 2 products: https://youtu.be/gynY76BrD44
+17 Dec 09:50 PM IST] pictures for short_wrath_1
+17 Dec 09:53 PM IST] render short_wrath_1_short1
+17 Dec 09:55 PM IST] metadata short_wrath_1
+17 Dec 09:55 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Kapila Muni Ka Krodh (1/2)
+17 Dec 10:02 PM IST] pictures for short_apocalypse_3
+17 Dec 10:09 PM IST] render short_apocalypse_3_short1
+17 Dec 10:11 PM IST] metadata short_apocalypse_3
+17 Dec 10:12 PM IST] backup Short ready: Kalki Avatar: The Terrifying Secret of Kali's General (2/2)
+17 Dec 10:14 PM IST] promotion Short uploaded (unlisted): https://youtu.be/NN3baXqQrAg
+17 Dec 10:17 PM IST] promotion Short uploaded (unlisted): https://youtu.be/0tBwVuh7Ibg
+17 Dec 10:18 PM IST] promotion Short uploaded (unlisted): https://youtu.be/_QYm_sHSn1Y
 ```
