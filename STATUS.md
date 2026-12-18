@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 18 Dec 2026, 10:44 PM IST by the bot._
+_Updated 19 Dec 2026, 04:39 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
 | Watch hours / day (28-day avg) | 1.34 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.1 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.2 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -77,7 +77,7 @@ _Updated 18 Dec 2026, 10:44 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_poemblindfol_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promopromo_19_short1: https://youtu.be/S69y1KK6DMM
@@ -97,13 +97,13 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - तीन रानियाँ और दिव्य प्रसाद का रहस्य 😱 #shorts #ramayana → **क्या था 3 रानियों के दिव्य प्रसाद का रहस्य? 😱 vishnu ke 24 avatar #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - uploads when an upload is free
 - 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - https://youtu.be/S69y1KK6DMM
 - 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - https://youtu.be/jfaE_um8seA
 - 2026-12-16: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' (Valmiki Ra - https://youtu.be/s3MIvsngy7g
 - 2026-12-15: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का उदय' (Val - https://youtu.be/_QYm_sHSn1Y
 - 2026-12-14: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रामायण, रामच - https://youtu.be/0tBwVuh7Ibg
 - 2026-12-13: promotion for the series 'ऋणानुबंध: रावण और राम' (Valmiki Ramayana and - https://youtu.be/NN3baXqQrAg
-- 2026-12-12: promotion for the series 'रावण: ब्रह्मांड का अधिनायक' (Valmiki Ramayan - https://youtu.be/-2E3yLCXX_A
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -113,15 +113,22 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5845 (public repo: no limit)
-- YouTube quota today (Pacific): 569 / 9,800
+- GitHub minutes this month: 6000 (public repo: no limit)
+- YouTube quota today (Pacific): 618 / 9,800
 
 ## This run
 ```
-18 Dec 09:27 PM IST] health ok | YouTube quota used today 350 | GitHub minutes this month 5767
-18 Dec 10:33 PM IST] pictures for short_songbhajan_25
-18 Dec 10:41 PM IST] render short_songbhajan_25_short1
-18 Dec 10:44 PM IST] metadata short_songbhajan_25
-18 Dec 10:44 PM IST] short_songbhajan_25_short1: upload waits (10 uploads done today - rest upload after the reset)
-18 Dec 10:44 PM IST] queue worked through
+19 Dec 02:05 AM IST] health ok | YouTube quota used today 569 | GitHub minutes this month 5845
+19 Dec 03:57 AM IST] pictures for short_poemblindfol_3
+19 Dec 04:02 AM IST] render short_poemblindfol_3_short1
+19 Dec 04:05 AM IST] metadata short_poemblindfol_3
+19 Dec 04:05 AM IST] short_poemblindfol_3_short1: upload waits (10 uploads done today - rest upload after the reset)
+19 Dec 04:05 AM IST] pictures for short_songbhajan_25
+19 Dec 04:05 AM IST] pictures for short_devotion_29
+19 Dec 04:09 AM IST] render short_devotion_29_short1
+19 Dec 04:11 AM IST] queue worked through
+19 Dec 04:32 AM IST] pictures for short_promohanuman_1
+19 Dec 04:36 AM IST] render short_promohanuman_1_short1
+19 Dec 04:38 AM IST] metadata short_promohanuman_1
+19 Dec 04:38 AM IST] promotion Short made: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचम - uploads when an upload is free
 ```
