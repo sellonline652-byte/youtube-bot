@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 18 Dec 2026, 04:16 AM IST by the bot._
+_Updated 18 Dec 2026, 12:10 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.35 | 10.0 |
+| Watch hours / day (28-day avg) | 1.34 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.5 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.1 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -90,11 +90,11 @@ short_poemadvent_1, short_songhymn_12, short_devotion_38, short_devotion_37, sho
 - short_devotion_27_short1: https://youtu.be/-F6HLsTP4U8
 
 ## Titles the bot improved
-- जब रावण ने छुए तपस्विनी के बाल 😱 #shorts #ramayana → **रावण ने तपस्विनी के बाल क्यों छुए? 😱 विष्णु के 24 अवतार #shorts**
-- वरदान में रावण से हुई ये एक भूल 🚨 विनाश तय था! #shorts #mythology → **रावण ने वरदान में क्या गलती की? विष्णु के 24 अवतार 🚨 #shorts**
 - जब पुष्पक विमान ने रावण को बैठाने से मना कर दिया 😱 #shorts #mythology → **पुष्पक विमान ने रावण को क्यों ठुकराया? विष्णु के 24 अवतार की कथा #shorts 😱**
 - यज्ञकुंड से निकले साक्षात यज्ञपुरुष 😱 #shorts #ramayana → **विष्णु जी के 24 अवतार: यज्ञकुंड से कौन प्रकट हुआ? 😱 #shorts #24avatar**
 - This week's 15 printable PDFs | kids worksheets, planners, journals → **Want 24 Avatars of Lord Vishnu Printables? 15 Kids Worksheets & Planners 📝**
+- पुष्पक विमान का रावण को मिला भयानक शाप 😱 #shorts #mythology → **रावण को पुष्पक विमान से क्यों मिला भयानक शाप? 😱 #shorts**
+- तीन रानियाँ और दिव्य प्रसाद का रहस्य 😱 #shorts #ramayana → **क्या था 3 रानियों के दिव्य प्रसाद का रहस्य? 😱 vishnu ke 24 avatar #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - uploads when an upload is free
@@ -113,24 +113,17 @@ short_poemadvent_1, short_songhymn_12, short_devotion_38, short_devotion_37, sho
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 5560 (public repo: no limit)
-- YouTube quota today (Pacific): 312 / 9,800
+- GitHub minutes this month: 5639 (public repo: no limit)
+- YouTube quota today (Pacific): 631 / 9,800
 
 ## This run
 ```
-18 Dec 02:07 AM IST] health ok | YouTube quota used today 269 | GitHub minutes this month 5430
-18 Dec 03:26 AM IST] pictures for short_poemadvent_1
-18 Dec 03:32 AM IST] render short_poemadvent_1_short1
-18 Dec 03:34 AM IST] metadata short_poemadvent_1
-18 Dec 03:34 AM IST] short_poemadvent_1_short1: upload waits (10 uploads done today - rest upload after the reset)
-18 Dec 03:34 AM IST] pictures for short_songhymn_12
-18 Dec 03:34 AM IST] pictures for short_devotion_28
-18 Dec 03:38 AM IST] render short_devotion_28_short1
-18 Dec 03:40 AM IST] pictures for short_devotion_14
-18 Dec 03:44 AM IST] render short_devotion_14_short1
-18 Dec 03:46 AM IST] queue worked through
-18 Dec 04:07 AM IST] pictures for short_promopromo_19
-18 Dec 04:12 AM IST] render short_promopromo_19_short1
-18 Dec 04:14 AM IST] metadata short_promopromo_19
-18 Dec 04:14 AM IST] promotion Short made: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल - uploads when an upload is free
+18 Dec 10:58 AM IST] health ok | YouTube quota used today 312 | GitHub minutes this month 5560
+18 Dec 11:23 AM IST] pictures for short_poemadvent_1
+18 Dec 11:23 AM IST] metadata short_poemadvent_1
+18 Dec 11:23 AM IST] short_poemadvent_1_short1: upload waits (10 uploads done today - rest upload after the reset)
+18 Dec 11:23 AM IST] pictures for short_songhymn_12
+18 Dec 11:23 AM IST] pictures for short_devotion_28
+18 Dec 11:23 AM IST] pictures for short_devotion_14
+18 Dec 11:23 AM IST] queue worked through
 ```
