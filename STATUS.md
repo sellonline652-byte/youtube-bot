@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 19 Dec 2026, 11:49 AM IST by the bot._
+_Updated 19 Dec 2026, 12:00 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,17 +114,17 @@ short_poemblindfol_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6062 (public repo: no limit)
-- YouTube quota today (Pacific): 988 / 9,800
+- GitHub minutes this month: 6072 (public repo: no limit)
+- YouTube quota today (Pacific): 1057 / 9,800
 
 ## This run
 ```
-19 Dec 10:48 AM IST] health ok | YouTube quota used today 618 | GitHub minutes this month 6000
-19 Dec 11:45 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-19 Dec 11:45 AM IST] pictures for short_poemblindfol_3
-19 Dec 11:45 AM IST] metadata short_poemblindfol_3
-19 Dec 11:45 AM IST] short_poemblindfol_3_short1: upload waits (10 uploads done today - rest upload after the reset)
-19 Dec 11:45 AM IST] pictures for short_songbhajan_25
-19 Dec 11:45 AM IST] pictures for short_devotion_29
-19 Dec 11:45 AM IST] queue worked through
+19 Dec 11:52 AM IST] health ok | YouTube quota used today 988 | GitHub minutes this month 6062
+19 Dec 12:00 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+19 Dec 12:00 PM IST] pictures for short_poemblindfol_3
+19 Dec 12:00 PM IST] metadata short_poemblindfol_3
+19 Dec 12:00 PM IST] short_poemblindfol_3_short1: upload waits (10 uploads done today - rest upload after the reset)
+19 Dec 12:00 PM IST] pictures for short_songbhajan_25
+19 Dec 12:00 PM IST] pictures for short_devotion_29
+19 Dec 12:00 PM IST] queue worked through
 ```
