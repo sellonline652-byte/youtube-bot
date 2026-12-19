@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 19 Dec 2026, 04:39 AM IST by the bot._
+_Updated 19 Dec 2026, 11:49 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.34 | 10.0 |
+| Watch hours / day (28-day avg) | 1.29 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.2 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.0 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -48,6 +48,7 @@ _Updated 19 Dec 2026, 04:39 AM IST by the bot._
 | रामायण: रावण का अहंकार और स्वर्ण मृग | hi | main | active | 0/30 | ⏳ |
 | श्रीराम कथा: पंचवटी से अशोक वाटिका | hi | main | active | 0/30 | ⏳ |
 | श्री हनुमान गाथा: लंका युद्ध और संजीवनी | hi | main | active | 0/30 | ⏳ |
+| श्रीराम: मर्यादा पुरुषोत्तम महागाथा | hi | main | active | 0/5 | ⏳ |
 | सनातन रामायण: दशानन और मर्यादा पुरुषोत्तम | hi | main | next | 0/30 | ⏳ |
 | मर्यादा पुरुषोत्तम: रावण का उदय और पतन | hi | main | active | 7/30 | ⏳ |
 | रामायण: दशानन और धर्मयुद्ध | hi | main | active | 0/30 | ⏳ |
@@ -90,11 +91,11 @@ short_poemblindfol_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 - short_devotion_28_short1: https://youtu.be/cRqbDX2UaY0
 
 ## Titles the bot improved
-- जब पुष्पक विमान ने रावण को बैठाने से मना कर दिया 😱 #shorts #mythology → **पुष्पक विमान ने रावण को क्यों ठुकराया? विष्णु के 24 अवतार की कथा #shorts 😱**
 - यज्ञकुंड से निकले साक्षात यज्ञपुरुष 😱 #shorts #ramayana → **विष्णु जी के 24 अवतार: यज्ञकुंड से कौन प्रकट हुआ? 😱 #shorts #24avatar**
 - This week's 15 printable PDFs | kids worksheets, planners, journals → **Want 24 Avatars of Lord Vishnu Printables? 15 Kids Worksheets & Planners 📝**
 - पुष्पक विमान का रावण को मिला भयानक शाप 😱 #shorts #mythology → **रावण को पुष्पक विमान से क्यों मिला भयानक शाप? 😱 #shorts**
 - तीन रानियाँ और दिव्य प्रसाद का रहस्य 😱 #shorts #ramayana → **क्या था 3 रानियों के दिव्य प्रसाद का रहस्य? 😱 vishnu ke 24 avatar #shorts**
+- जब रावण को जानवरों की तरह जंजीरों में बांधा गया! 😱 #shorts #mythology → **किसने बांधा था रावण को जंजीरों में? 😱 Vishnu ke 24 avatar #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - uploads when an upload is free
@@ -113,22 +114,17 @@ short_poemblindfol_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6000 (public repo: no limit)
-- YouTube quota today (Pacific): 618 / 9,800
+- GitHub minutes this month: 6062 (public repo: no limit)
+- YouTube quota today (Pacific): 988 / 9,800
 
 ## This run
 ```
-19 Dec 02:05 AM IST] health ok | YouTube quota used today 569 | GitHub minutes this month 5845
-19 Dec 03:57 AM IST] pictures for short_poemblindfol_3
-19 Dec 04:02 AM IST] render short_poemblindfol_3_short1
-19 Dec 04:05 AM IST] metadata short_poemblindfol_3
-19 Dec 04:05 AM IST] short_poemblindfol_3_short1: upload waits (10 uploads done today - rest upload after the reset)
-19 Dec 04:05 AM IST] pictures for short_songbhajan_25
-19 Dec 04:05 AM IST] pictures for short_devotion_29
-19 Dec 04:09 AM IST] render short_devotion_29_short1
-19 Dec 04:11 AM IST] queue worked through
-19 Dec 04:32 AM IST] pictures for short_promohanuman_1
-19 Dec 04:36 AM IST] render short_promohanuman_1_short1
-19 Dec 04:38 AM IST] metadata short_promohanuman_1
-19 Dec 04:38 AM IST] promotion Short made: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचम - uploads when an upload is free
+19 Dec 10:48 AM IST] health ok | YouTube quota used today 618 | GitHub minutes this month 6000
+19 Dec 11:45 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+19 Dec 11:45 AM IST] pictures for short_poemblindfol_3
+19 Dec 11:45 AM IST] metadata short_poemblindfol_3
+19 Dec 11:45 AM IST] short_poemblindfol_3_short1: upload waits (10 uploads done today - rest upload after the reset)
+19 Dec 11:45 AM IST] pictures for short_songbhajan_25
+19 Dec 11:45 AM IST] pictures for short_devotion_29
+19 Dec 11:45 AM IST] queue worked through
 ```
