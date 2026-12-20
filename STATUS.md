@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 20 Dec 2026, 03:35 AM IST by the bot._
+_Updated 20 Dec 2026, 10:52 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.29 | 10.0 |
+| Watch hours / day (28-day avg) | 1.26 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.2 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.1 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -81,6 +81,7 @@ _Updated 20 Dec 2026, 03:35 AM IST by the bot._
 short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_anticipati_1_short1: https://youtu.be/WXnL4rJBOlk
 - short_promoepic_9_short1: https://youtu.be/X6m0FQ55gHo
 - prodday261220_short1: https://youtu.be/vDqcj-Ouikg
 - short_songshiva_2_short1: https://youtu.be/WrwMuIMxE2o
@@ -88,14 +89,13 @@ short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 - short_promohanuman_1_short1: https://youtu.be/dnEKHBL57pY
 - prodday261219_short1: https://youtu.be/dwN3ugTAsxY
 - short_herald_1_short1: https://youtu.be/ALlXszJDszI
-- short_apocalypse_3_short1: https://youtu.be/CrxCrqCVuBY
 
 ## Titles the bot improved
-- यज्ञकुंड से निकले साक्षात यज्ञपुरुष 😱 #shorts #ramayana → **विष्णु जी के 24 अवतार: यज्ञकुंड से कौन प्रकट हुआ? 😱 #shorts #24avatar**
-- This week's 15 printable PDFs | kids worksheets, planners, journals → **Want 24 Avatars of Lord Vishnu Printables? 15 Kids Worksheets & Planners 📝**
 - पुष्पक विमान का रावण को मिला भयानक शाप 😱 #shorts #mythology → **रावण को पुष्पक विमान से क्यों मिला भयानक शाप? 😱 #shorts**
 - तीन रानियाँ और दिव्य प्रसाद का रहस्य 😱 #shorts #ramayana → **क्या था 3 रानियों के दिव्य प्रसाद का रहस्य? 😱 vishnu ke 24 avatar #shorts**
 - जब रावण को जानवरों की तरह जंजीरों में बांधा गया! 😱 #shorts #mythology → **किसने बांधा था रावण को जंजीरों में? 😱 Vishnu ke 24 avatar #shorts**
+- जब राजा बलि के सामने कांप गया रावण 😱 #shorts #mythology → **विष्णु के 24 अवतार: राजा बलि ने रावण को कैसे हराया? 😱 #shorts**
+- रावण का सिंहासन क्यों हिला? 😱 #shorts #ramayana → **क्यों हिला रावण का सिंहासन? भगवान विष्णु के 24 अवतार की महिमा 🚩 #shorts #ramayana**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-20: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - https://youtu.be/X6m0FQ55gHo
@@ -114,12 +114,15 @@ short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6445 (public repo: no limit)
-- YouTube quota today (Pacific): 331 / 9,800
+- GitHub minutes this month: 6464 (public repo: no limit)
+- YouTube quota today (Pacific): 653 / 9,800
 
 ## This run
 ```
-20 Dec 02:37 AM IST] health ok | YouTube quota used today 315 | GitHub minutes this month 6385
-20 Dec 03:35 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-20 Dec 03:35 AM IST] queue worked through
+20 Dec 10:35 AM IST] health ok | YouTube quota used today 331 | GitHub minutes this month 6445
+20 Dec 10:49 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+20 Dec 10:49 AM IST] queue worked through
+20 Dec 10:50 AM IST] empty slot filled with a backup Short: Kalki Avatar: Vaishno Devi Ke Intezar Ka Rahasya - https://youtu.be/WXnL4rJBOlk
+20 Dec 10:50 AM IST] fill empty slots: stopping for now: 10 uploads done today - rest upload after the reset
+20 Dec 10:52 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 9582s) | gemini-3.)
 ```
