@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 20 Dec 2026, 10:52 AM IST by the bot._
+_Updated 20 Dec 2026, 08:25 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,14 +81,14 @@ _Updated 20 Dec 2026, 10:52 AM IST by the bot._
 short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_novel_1_short1: https://youtu.be/VbULwwzeBSQ
+- short_medicine_1_short1: https://youtu.be/7BeCbqlAJPA
 - short_anticipati_1_short1: https://youtu.be/WXnL4rJBOlk
 - short_promoepic_9_short1: https://youtu.be/X6m0FQ55gHo
 - prodday261220_short1: https://youtu.be/vDqcj-Ouikg
 - short_songshiva_2_short1: https://youtu.be/WrwMuIMxE2o
 - short_shashidhwa_1_short1: https://youtu.be/rbmTWaK5LoE
 - short_promohanuman_1_short1: https://youtu.be/dnEKHBL57pY
-- prodday261219_short1: https://youtu.be/dwN3ugTAsxY
-- short_herald_1_short1: https://youtu.be/ALlXszJDszI
 
 ## Titles the bot improved
 - पुष्पक विमान का रावण को मिला भयानक शाप 😱 #shorts #mythology → **रावण को पुष्पक विमान से क्यों मिला भयानक शाप? 😱 #shorts**
@@ -114,15 +114,25 @@ short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6464 (public repo: no limit)
-- YouTube quota today (Pacific): 653 / 9,800
+- GitHub minutes this month: 6572 (public repo: no limit)
+- YouTube quota today (Pacific): 273 / 9,800
 
 ## This run
 ```
-20 Dec 10:35 AM IST] health ok | YouTube quota used today 331 | GitHub minutes this month 6445
-20 Dec 10:49 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-20 Dec 10:49 AM IST] queue worked through
-20 Dec 10:50 AM IST] empty slot filled with a backup Short: Kalki Avatar: Vaishno Devi Ke Intezar Ka Rahasya - https://youtu.be/WXnL4rJBOlk
-20 Dec 10:50 AM IST] fill empty slots: stopping for now: 10 uploads done today - rest upload after the reset
-20 Dec 10:52 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 9582s) | gemini-3.)
+20 Dec 06:38 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 6464
+20 Dec 07:03 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+20 Dec 07:03 PM IST] queue worked through
+20 Dec 07:04 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Dhanvantari Avatar Ka Rahasya - https://youtu.be/7BeCbqlAJPA
+20 Dec 07:44 PM IST] pictures for short_novel_1
+20 Dec 07:49 PM IST] render short_novel_1_short1
+20 Dec 07:52 PM IST] metadata short_novel_1
+20 Dec 07:53 PM IST] empty slot filled with a trending Short: Abhishek Singhal Kalki Avatar: Gyanganj Aur Chiranjeevi Rahasya - https://youtu.be/VbULwwzeBSQ
+20 Dec 08:00 PM IST] pictures for short_avatar_3
+20 Dec 08:03 PM IST] render short_avatar_3_short1
+20 Dec 08:06 PM IST] metadata short_avatar_3
+20 Dec 08:06 PM IST] backup Short ready: Kalki Avatar: Secret of Two Immortal Kings (1/2)
+20 Dec 08:17 PM IST] pictures for short_prophecy_3
+20 Dec 08:22 PM IST] render short_prophecy_3_short1
+20 Dec 08:25 PM IST] metadata short_prophecy_3
+20 Dec 08:25 PM IST] backup Short ready: Kalki Avatar: Ganga Nadi Ke Vilupt Hone Ka Rahasya (2/2)
 ```
