@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 20 Dec 2026, 08:49 PM IST by the bot._
+_Updated 21 Dec 2026, 03:01 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.26 | 10.0 |
+| Watch hours / day (28-day avg) | 1.27 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.1 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.4 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,17 +78,17 @@ _Updated 20 Dec 2026, 08:49 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promoravana_3_short1: https://youtu.be/FPhGZTNUhyQ
+- prodday261221_short1: https://youtu.be/dFDniHHEEp4
+- short_poemimmortal_3_short1: https://youtu.be/lj8AXNZ8MPA
 - short_novel_1_short1: https://youtu.be/VbULwwzeBSQ
 - short_medicine_1_short1: https://youtu.be/7BeCbqlAJPA
 - short_anticipati_1_short1: https://youtu.be/WXnL4rJBOlk
 - short_promoepic_9_short1: https://youtu.be/X6m0FQ55gHo
 - prodday261220_short1: https://youtu.be/vDqcj-Ouikg
-- short_songshiva_2_short1: https://youtu.be/WrwMuIMxE2o
-- short_shashidhwa_1_short1: https://youtu.be/rbmTWaK5LoE
-- short_promohanuman_1_short1: https://youtu.be/dnEKHBL57pY
 
 ## Titles the bot improved
 - पुष्पक विमान का रावण को मिला भयानक शाप 😱 #shorts #mythology → **रावण को पुष्पक विमान से क्यों मिला भयानक शाप? 😱 #shorts**
@@ -98,13 +98,13 @@ short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 - रावण का सिंहासन क्यों हिला? 😱 #shorts #ramayana → **क्यों हिला रावण का सिंहासन? भगवान विष्णु के 24 अवतार की महिमा 🚩 #shorts #ramayana**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
 - 2026-12-20: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - https://youtu.be/X6m0FQ55gHo
 - 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - https://youtu.be/dnEKHBL57pY
 - 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - https://youtu.be/S69y1KK6DMM
 - 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - https://youtu.be/jfaE_um8seA
 - 2026-12-16: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' (Valmiki Ra - https://youtu.be/s3MIvsngy7g
 - 2026-12-15: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का उदय' (Val - https://youtu.be/_QYm_sHSn1Y
-- 2026-12-14: promotion for the series 'श्री हनुमान: महागाथा' (वाल्मीकि रामायण, रामच - https://youtu.be/0tBwVuh7Ibg
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,12 +114,24 @@ short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6594 (public repo: no limit)
-- YouTube quota today (Pacific): 290 / 9,800
+- GitHub minutes this month: 6680 (public repo: no limit)
+- YouTube quota today (Pacific): 594 / 9,800
 
 ## This run
 ```
-20 Dec 08:29 PM IST] health ok | YouTube quota used today 273 | GitHub minutes this month 6572
-20 Dec 08:48 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-20 Dec 08:48 PM IST] queue worked through
+21 Dec 01:37 AM IST] health ok | YouTube quota used today 290 | GitHub minutes this month 6594
+21 Dec 02:40 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+21 Dec 02:40 AM IST] pictures for short_poemimmortal_3
+21 Dec 02:47 AM IST] render short_poemimmortal_3_short1
+21 Dec 02:51 AM IST] metadata short_poemimmortal_3
+21 Dec 02:51 AM IST] standalone Short short_poemimmortal_3 uploaded: https://youtu.be/lj8AXNZ8MPA
+21 Dec 02:51 AM IST] short_poemimmortal_3 complete
+21 Dec 02:51 AM IST] queue worked through
+21 Dec 02:51 AM IST] render prodday261221_short1
+21 Dec 02:53 AM IST] metadata prodday261221
+21 Dec 02:53 AM IST] product Short with 2 products: https://youtu.be/dFDniHHEEp4
+21 Dec 02:54 AM IST] pictures for short_promoravana_3
+21 Dec 02:58 AM IST] render short_promoravana_3_short1
+21 Dec 03:00 AM IST] metadata short_promoravana_3
+21 Dec 03:01 AM IST] promotion Short made: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmi - https://youtu.be/FPhGZTNUhyQ (unlisted)
 ```
