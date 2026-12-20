@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 20 Dec 2026, 08:25 PM IST by the bot._
+_Updated 20 Dec 2026, 08:49 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,25 +114,12 @@ short_poemimmortal_3, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6572 (public repo: no limit)
-- YouTube quota today (Pacific): 273 / 9,800
+- GitHub minutes this month: 6594 (public repo: no limit)
+- YouTube quota today (Pacific): 290 / 9,800
 
 ## This run
 ```
-20 Dec 06:38 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 6464
-20 Dec 07:03 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-20 Dec 07:03 PM IST] queue worked through
-20 Dec 07:04 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Dhanvantari Avatar Ka Rahasya - https://youtu.be/7BeCbqlAJPA
-20 Dec 07:44 PM IST] pictures for short_novel_1
-20 Dec 07:49 PM IST] render short_novel_1_short1
-20 Dec 07:52 PM IST] metadata short_novel_1
-20 Dec 07:53 PM IST] empty slot filled with a trending Short: Abhishek Singhal Kalki Avatar: Gyanganj Aur Chiranjeevi Rahasya - https://youtu.be/VbULwwzeBSQ
-20 Dec 08:00 PM IST] pictures for short_avatar_3
-20 Dec 08:03 PM IST] render short_avatar_3_short1
-20 Dec 08:06 PM IST] metadata short_avatar_3
-20 Dec 08:06 PM IST] backup Short ready: Kalki Avatar: Secret of Two Immortal Kings (1/2)
-20 Dec 08:17 PM IST] pictures for short_prophecy_3
-20 Dec 08:22 PM IST] render short_prophecy_3_short1
-20 Dec 08:25 PM IST] metadata short_prophecy_3
-20 Dec 08:25 PM IST] backup Short ready: Kalki Avatar: Ganga Nadi Ke Vilupt Hone Ka Rahasya (2/2)
+20 Dec 08:29 PM IST] health ok | YouTube quota used today 273 | GitHub minutes this month 6572
+20 Dec 08:48 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+20 Dec 08:48 PM IST] queue worked through
 ```
