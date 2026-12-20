@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 21 Dec 2026, 03:01 AM IST by the bot._
+_Updated 21 Dec 2026, 03:47 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -78,7 +78,7 @@ _Updated 21 Dec 2026, 03:01 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promoravana_3_short1: https://youtu.be/FPhGZTNUhyQ
@@ -114,24 +114,12 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6680 (public repo: no limit)
-- YouTube quota today (Pacific): 594 / 9,800
+- GitHub minutes this month: 6724 (public repo: no limit)
+- YouTube quota today (Pacific): 611 / 9,800
 
 ## This run
 ```
-21 Dec 01:37 AM IST] health ok | YouTube quota used today 290 | GitHub minutes this month 6594
-21 Dec 02:40 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-21 Dec 02:40 AM IST] pictures for short_poemimmortal_3
-21 Dec 02:47 AM IST] render short_poemimmortal_3_short1
-21 Dec 02:51 AM IST] metadata short_poemimmortal_3
-21 Dec 02:51 AM IST] standalone Short short_poemimmortal_3 uploaded: https://youtu.be/lj8AXNZ8MPA
-21 Dec 02:51 AM IST] short_poemimmortal_3 complete
-21 Dec 02:51 AM IST] queue worked through
-21 Dec 02:51 AM IST] render prodday261221_short1
-21 Dec 02:53 AM IST] metadata prodday261221
-21 Dec 02:53 AM IST] product Short with 2 products: https://youtu.be/dFDniHHEEp4
-21 Dec 02:54 AM IST] pictures for short_promoravana_3
-21 Dec 02:58 AM IST] render short_promoravana_3_short1
-21 Dec 03:00 AM IST] metadata short_promoravana_3
-21 Dec 03:01 AM IST] promotion Short made: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmi - https://youtu.be/FPhGZTNUhyQ (unlisted)
+21 Dec 03:05 AM IST] health ok | YouTube quota used today 594 | GitHub minutes this month 6680
+21 Dec 03:47 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+21 Dec 03:47 AM IST] queue worked through
 ```
