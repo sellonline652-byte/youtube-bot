@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 21 Dec 2026, 03:39 PM IST by the bot._
+_Updated 21 Dec 2026, 05:23 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,23 +114,12 @@ short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6988 (public repo: no limit)
-- YouTube quota today (Pacific): 1 / 9,800
+- GitHub minutes this month: 7090 (public repo: no limit)
+- YouTube quota today (Pacific): 18 / 9,800
 
 ## This run
 ```
-21 Dec 12:21 PM IST] health ok | YouTube quota used today 884 | GitHub minutes this month 6788
-21 Dec 12:59 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-21 Dec 12:59 PM IST] queue worked through
-21 Dec 01:00 PM IST] empty slot filled with a backup Short: Kalki Avatar: Vighnaharta Ganesh Aur Dhumraketu Ka Rahasya - https://youtu.be/HNnrLWHbP7Y
-21 Dec 01:01 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Mystery of the 12 Cosmic Suns - https://youtu.be/OVs3ERAtmiE
-21 Dec 02:16 PM IST] pictures for short_avatar_4
-21 Dec 02:23 PM IST] render short_avatar_4_short1
-21 Dec 02:26 PM IST] metadata short_avatar_4
-21 Dec 02:26 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Narasimha Avatar Ka Rahasya (1/2)
-21 Dec 03:25 PM IST] pictures for short_matsya_1
-21 Dec 03:32 PM IST] render short_matsya_1_short1
-21 Dec 03:35 PM IST] metadata short_matsya_1
-21 Dec 03:35 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Matsya Avatar Aur Mahapralay (2/2)
-21 Dec 03:39 PM IST] store campaign: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
+21 Dec 03:43 PM IST] health ok | YouTube quota used today 1 | GitHub minutes this month 6988
+21 Dec 04:40 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+21 Dec 04:40 PM IST] queue worked through
 ```
