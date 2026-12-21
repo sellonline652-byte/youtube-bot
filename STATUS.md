@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 21 Dec 2026, 03:47 AM IST by the bot._
+_Updated 21 Dec 2026, 12:17 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.27 | 10.0 |
+| Watch hours / day (28-day avg) | 1.22 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.4 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.2 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -81,21 +81,21 @@ _Updated 21 Dec 2026, 03:47 AM IST by the bot._
 short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_prophecy_3_short1: https://youtu.be/ONcArBslmQo
+- short_avatar_3_short1: https://youtu.be/evn2EhuHsdg
 - short_promoravana_3_short1: https://youtu.be/FPhGZTNUhyQ
 - prodday261221_short1: https://youtu.be/dFDniHHEEp4
 - short_poemimmortal_3_short1: https://youtu.be/lj8AXNZ8MPA
 - short_novel_1_short1: https://youtu.be/VbULwwzeBSQ
 - short_medicine_1_short1: https://youtu.be/7BeCbqlAJPA
 - short_anticipati_1_short1: https://youtu.be/WXnL4rJBOlk
-- short_promoepic_9_short1: https://youtu.be/X6m0FQ55gHo
-- prodday261220_short1: https://youtu.be/vDqcj-Ouikg
 
 ## Titles the bot improved
-- पुष्पक विमान का रावण को मिला भयानक शाप 😱 #shorts #mythology → **रावण को पुष्पक विमान से क्यों मिला भयानक शाप? 😱 #shorts**
-- तीन रानियाँ और दिव्य प्रसाद का रहस्य 😱 #shorts #ramayana → **क्या था 3 रानियों के दिव्य प्रसाद का रहस्य? 😱 vishnu ke 24 avatar #shorts**
 - जब रावण को जानवरों की तरह जंजीरों में बांधा गया! 😱 #shorts #mythology → **किसने बांधा था रावण को जंजीरों में? 😱 Vishnu ke 24 avatar #shorts**
 - जब राजा बलि के सामने कांप गया रावण 😱 #shorts #mythology → **विष्णु के 24 अवतार: राजा बलि ने रावण को कैसे हराया? 😱 #shorts**
 - रावण का सिंहासन क्यों हिला? 😱 #shorts #ramayana → **क्यों हिला रावण का सिंहासन? भगवान विष्णु के 24 अवतार की महिमा 🚩 #shorts #ramayana**
+- पाताल के इन गुप्त हथियारों से रावण बना अजेय 💥 #shorts #mythology → **रावण को अजेय बनाने वाले पाताल के गुप्त अस्त्र क्या थे? 💥 #shorts**
+- ऋषि विश्वामित्र ने दशरथ से क्या मांग लिया? 😱 #shorts #ramayana → **विश्वामित्र ने दशरथ से राम को क्यों मांगा? 🙏 #shorts #ramayana**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
@@ -114,12 +114,22 @@ short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6724 (public repo: no limit)
-- YouTube quota today (Pacific): 611 / 9,800
+- GitHub minutes this month: 6788 (public repo: no limit)
+- YouTube quota today (Pacific): 884 / 9,800
 
 ## This run
 ```
-21 Dec 03:05 AM IST] health ok | YouTube quota used today 594 | GitHub minutes this month 6680
-21 Dec 03:47 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-21 Dec 03:47 AM IST] queue worked through
+21 Dec 11:15 AM IST] health ok | YouTube quota used today 611 | GitHub minutes this month 6724
+21 Dec 11:25 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+21 Dec 11:25 AM IST] queue worked through
+21 Dec 11:26 AM IST] empty slot filled with a backup Short: Kalki Avatar: Secret of Two Immortal Kings - https://youtu.be/evn2EhuHsdg
+21 Dec 11:26 AM IST] empty slot filled with a backup Short: Kalki Avatar: Ganga Nadi Ke Vilupt Hone Ka Rahasya - https://youtu.be/ONcArBslmQo
+21 Dec 11:57 AM IST] pictures for short_mythology_1
+21 Dec 12:03 PM IST] render short_mythology_1_short1
+21 Dec 12:06 PM IST] metadata short_mythology_1
+21 Dec 12:06 PM IST] backup Short ready: Kalki Avatar: Vighnaharta Ganesh Aur Dhumraketu Ka Rahasya (1/2)
+21 Dec 12:07 PM IST] pictures for short_prophecy_4
+21 Dec 12:15 PM IST] render short_prophecy_4_short1
+21 Dec 12:17 PM IST] metadata short_prophecy_4
+21 Dec 12:17 PM IST] backup Short ready: Kalki Avatar: The Mystery of the 12 Cosmic Suns (2/2)
 ```
