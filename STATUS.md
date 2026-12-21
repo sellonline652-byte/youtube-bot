@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 21 Dec 2026, 12:17 PM IST by the bot._
+_Updated 21 Dec 2026, 03:39 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,14 +81,14 @@ _Updated 21 Dec 2026, 12:17 PM IST by the bot._
 short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_prophecy_4_short1: https://youtu.be/OVs3ERAtmiE
+- short_mythology_1_short1: https://youtu.be/HNnrLWHbP7Y
 - short_prophecy_3_short1: https://youtu.be/ONcArBslmQo
 - short_avatar_3_short1: https://youtu.be/evn2EhuHsdg
 - short_promoravana_3_short1: https://youtu.be/FPhGZTNUhyQ
 - prodday261221_short1: https://youtu.be/dFDniHHEEp4
 - short_poemimmortal_3_short1: https://youtu.be/lj8AXNZ8MPA
 - short_novel_1_short1: https://youtu.be/VbULwwzeBSQ
-- short_medicine_1_short1: https://youtu.be/7BeCbqlAJPA
-- short_anticipati_1_short1: https://youtu.be/WXnL4rJBOlk
 
 ## Titles the bot improved
 - जब रावण को जानवरों की तरह जंजीरों में बांधा गया! 😱 #shorts #mythology → **किसने बांधा था रावण को जंजीरों में? 😱 Vishnu ke 24 avatar #shorts**
@@ -114,22 +114,23 @@ short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 6788 (public repo: no limit)
-- YouTube quota today (Pacific): 884 / 9,800
+- GitHub minutes this month: 6988 (public repo: no limit)
+- YouTube quota today (Pacific): 1 / 9,800
 
 ## This run
 ```
-21 Dec 11:15 AM IST] health ok | YouTube quota used today 611 | GitHub minutes this month 6724
-21 Dec 11:25 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-21 Dec 11:25 AM IST] queue worked through
-21 Dec 11:26 AM IST] empty slot filled with a backup Short: Kalki Avatar: Secret of Two Immortal Kings - https://youtu.be/evn2EhuHsdg
-21 Dec 11:26 AM IST] empty slot filled with a backup Short: Kalki Avatar: Ganga Nadi Ke Vilupt Hone Ka Rahasya - https://youtu.be/ONcArBslmQo
-21 Dec 11:57 AM IST] pictures for short_mythology_1
-21 Dec 12:03 PM IST] render short_mythology_1_short1
-21 Dec 12:06 PM IST] metadata short_mythology_1
-21 Dec 12:06 PM IST] backup Short ready: Kalki Avatar: Vighnaharta Ganesh Aur Dhumraketu Ka Rahasya (1/2)
-21 Dec 12:07 PM IST] pictures for short_prophecy_4
-21 Dec 12:15 PM IST] render short_prophecy_4_short1
-21 Dec 12:17 PM IST] metadata short_prophecy_4
-21 Dec 12:17 PM IST] backup Short ready: Kalki Avatar: The Mystery of the 12 Cosmic Suns (2/2)
+21 Dec 12:21 PM IST] health ok | YouTube quota used today 884 | GitHub minutes this month 6788
+21 Dec 12:59 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+21 Dec 12:59 PM IST] queue worked through
+21 Dec 01:00 PM IST] empty slot filled with a backup Short: Kalki Avatar: Vighnaharta Ganesh Aur Dhumraketu Ka Rahasya - https://youtu.be/HNnrLWHbP7Y
+21 Dec 01:01 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Mystery of the 12 Cosmic Suns - https://youtu.be/OVs3ERAtmiE
+21 Dec 02:16 PM IST] pictures for short_avatar_4
+21 Dec 02:23 PM IST] render short_avatar_4_short1
+21 Dec 02:26 PM IST] metadata short_avatar_4
+21 Dec 02:26 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Narasimha Avatar Ka Rahasya (1/2)
+21 Dec 03:25 PM IST] pictures for short_matsya_1
+21 Dec 03:32 PM IST] render short_matsya_1_short1
+21 Dec 03:35 PM IST] metadata short_matsya_1
+21 Dec 03:35 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Matsya Avatar Aur Mahapralay (2/2)
+21 Dec 03:39 PM IST] store campaign: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
 ```
