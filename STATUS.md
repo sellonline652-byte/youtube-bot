@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 21 Dec 2026, 10:34 PM IST by the bot._
+_Updated 21 Dec 2026, 11:49 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,13 +114,13 @@ short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7110 (public repo: no limit)
-- YouTube quota today (Pacific): 135 / 9,800
+- GitHub minutes this month: 7130 (public repo: no limit)
+- YouTube quota today (Pacific): 152 / 9,800
 
 ## This run
 ```
-21 Dec 10:15 PM IST] health ok | YouTube quota used today 18 | GitHub minutes this month 7090
-21 Dec 10:33 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 53888s) | gemini-3)
-21 Dec 10:33 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-21 Dec 10:33 PM IST] queue worked through
+21 Dec 11:30 PM IST] health ok | YouTube quota used today 135 | GitHub minutes this month 7110
+21 Dec 11:49 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 49354s) | gemini-3)
+21 Dec 11:49 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+21 Dec 11:49 PM IST] queue worked through
 ```
