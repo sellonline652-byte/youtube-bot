@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 23 Dec 2026, 03:56 AM IST by the bot._
+_Updated 23 Dec 2026, 04:36 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,22 +114,14 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7735 (public repo: no limit)
-- YouTube quota today (Pacific): 486 / 9,800
+- GitHub minutes this month: 7772 (public repo: no limit)
+- YouTube quota today (Pacific): 553 / 9,800
 
 ## This run
 ```
-23 Dec 03:01 AM IST] health ok | YouTube quota used today 389 | GitHub minutes this month 7679
-23 Dec 03:08 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 37386s) | gemini-3)
-23 Dec 03:40 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-23 Dec 03:40 AM IST] pictures for short_poemquest_3
-23 Dec 03:46 AM IST] render short_poemquest_3_short1
-23 Dec 03:50 AM IST] metadata short_poemquest_3
-23 Dec 03:50 AM IST] standalone Short short_poemquest_3 uploaded: https://youtu.be/soyPyjZfnjQ
-23 Dec 03:50 AM IST] short_poemquest_3 complete
-23 Dec 03:50 AM IST] queue worked through
-23 Dec 03:50 AM IST] render prodday261223_short1
-23 Dec 03:55 AM IST] metadata prodday261223
-23 Dec 03:55 AM IST] product Short with 9 products: https://youtu.be/zPSriA2bVTo
-23 Dec 03:55 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 34460s) | gemini-3)
+23 Dec 04:00 AM IST] health ok | YouTube quota used today 486 | GitHub minutes this month 7735
+23 Dec 04:35 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 32042s) | gemini-3)
+23 Dec 04:35 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+23 Dec 04:35 AM IST] queue worked through
+23 Dec 04:36 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 32035s) | gemini-3)
 ```
