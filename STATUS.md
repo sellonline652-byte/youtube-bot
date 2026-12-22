@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 22 Dec 2026, 06:59 AM IST by the bot._
+_Updated 22 Dec 2026, 02:58 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -78,9 +78,10 @@ _Updated 22 Dec 2026, 06:59 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_poemquest_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_matsya_1_short1: https://youtu.be/zuYiXE6_Wxk
 - short_avatar_4_short1: https://youtu.be/WLBD1YDx_7k
 - prodday261222_short1: https://youtu.be/tSHDPai8PTU
 - short_songhymn_13_short1: https://youtu.be/YyIy6-lhJf4
@@ -88,7 +89,6 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_mythology_1_short1: https://youtu.be/HNnrLWHbP7Y
 - short_prophecy_3_short1: https://youtu.be/ONcArBslmQo
 - short_avatar_3_short1: https://youtu.be/evn2EhuHsdg
-- short_promoravana_3_short1: https://youtu.be/FPhGZTNUhyQ
 
 ## Titles the bot improved
 - रावण का सिंहासन क्यों हिला? 😱 #shorts #ramayana → **क्यों हिला रावण का सिंहासन? भगवान विष्णु के 24 अवतार की महिमा 🚩 #shorts #ramayana**
@@ -114,16 +114,23 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7273 (public repo: no limit)
-- YouTube quota today (Pacific): 419 / 9,800
+- GitHub minutes this month: 7435 (public repo: no limit)
+- YouTube quota today (Pacific): 1 / 9,800
 
 ## This run
 ```
-22 Dec 05:38 AM IST] health ok | YouTube quota used today 249 | GitHub minutes this month 7190
-22 Dec 06:09 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 26441s) | gemini-3)
-22 Dec 06:09 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-22 Dec 06:09 AM IST] queue worked through
-22 Dec 06:55 AM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Narasimha Avatar Ka Rahasya - https://youtu.be/WLBD1YDx_7k
-22 Dec 06:59 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23424s) | gemini-3)
-22 Dec 06:59 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23423s) | gemini-3)
+22 Dec 12:18 PM IST] health ok | YouTube quota used today 419 | GitHub minutes this month 7273
+22 Dec 01:02 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 1750s) | gemini-3.)
+22 Dec 01:04 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+22 Dec 01:04 PM IST] queue worked through
+22 Dec 01:04 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Matsya Avatar Aur Mahapralay - https://youtu.be/zuYiXE6_Wxk
+22 Dec 01:49 PM IST] pictures for short_avatar_5
+22 Dec 01:54 PM IST] render short_avatar_5_short1
+22 Dec 01:57 PM IST] metadata short_avatar_5
+22 Dec 01:58 PM IST] backup Short ready: Kalki Avatar: Bhagwan Vishnu Ke 24 Avatar (Bhag 1) (1/2)
+22 Dec 02:50 PM IST] pictures for short_tortoise_1
+22 Dec 02:56 PM IST] render short_tortoise_1_short1
+22 Dec 02:58 PM IST] metadata short_tortoise_1
+22 Dec 02:58 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Kurma Avatar (भाग 1) (2/2)
+22 Dec 02:58 PM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
 ```
