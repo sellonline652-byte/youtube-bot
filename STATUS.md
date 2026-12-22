@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 21 Dec 2026, 11:49 PM IST by the bot._
+_Updated 22 Dec 2026, 05:33 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.22 | 10.0 |
+| Watch hours / day (28-day avg) | 1.24 | 10.0 |
 | New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.2 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.6 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,17 +78,17 @@ _Updated 21 Dec 2026, 11:49 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- prodday261222_short1: https://youtu.be/tSHDPai8PTU
+- short_songhymn_13_short1: https://youtu.be/YyIy6-lhJf4
 - short_prophecy_4_short1: https://youtu.be/OVs3ERAtmiE
 - short_mythology_1_short1: https://youtu.be/HNnrLWHbP7Y
 - short_prophecy_3_short1: https://youtu.be/ONcArBslmQo
 - short_avatar_3_short1: https://youtu.be/evn2EhuHsdg
 - short_promoravana_3_short1: https://youtu.be/FPhGZTNUhyQ
 - prodday261221_short1: https://youtu.be/dFDniHHEEp4
-- short_poemimmortal_3_short1: https://youtu.be/lj8AXNZ8MPA
-- short_novel_1_short1: https://youtu.be/VbULwwzeBSQ
 
 ## Titles the bot improved
 - जब रावण को जानवरों की तरह जंजीरों में बांधा गया! 😱 #shorts #mythology → **किसने बांधा था रावण को जंजीरों में? 😱 Vishnu ke 24 avatar #shorts**
@@ -114,13 +114,22 @@ short_songhymn_13, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7130 (public repo: no limit)
-- YouTube quota today (Pacific): 152 / 9,800
+- GitHub minutes this month: 7190 (public repo: no limit)
+- YouTube quota today (Pacific): 249 / 9,800
 
 ## This run
 ```
-21 Dec 11:30 PM IST] health ok | YouTube quota used today 135 | GitHub minutes this month 7110
-21 Dec 11:49 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 49354s) | gemini-3)
-21 Dec 11:49 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-21 Dec 11:49 PM IST] queue worked through
+22 Dec 04:34 AM IST] health ok | YouTube quota used today 152 | GitHub minutes this month 7130
+22 Dec 04:44 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 31642s) | gemini-3)
+22 Dec 05:14 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+22 Dec 05:14 AM IST] pictures for short_songhymn_13
+22 Dec 05:18 AM IST] render short_songhymn_13_short1
+22 Dec 05:21 AM IST] metadata short_songhymn_13
+22 Dec 05:25 AM IST] standalone Short short_songhymn_13 uploaded: https://youtu.be/YyIy6-lhJf4
+22 Dec 05:25 AM IST] short_songhymn_13 complete
+22 Dec 05:25 AM IST] queue worked through
+22 Dec 05:25 AM IST] render prodday261222_short1
+22 Dec 05:29 AM IST] metadata prodday261222
+22 Dec 05:29 AM IST] product Short with 9 products: https://youtu.be/tSHDPai8PTU
+22 Dec 05:29 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 28823s) | gemini-3)
 ```
