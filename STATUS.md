@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 22 Dec 2026, 10:11 PM IST by the bot._
+_Updated 23 Dec 2026, 03:56 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.06 | 10.0 |
+| Watch hours / day (28-day avg) | 1.07 | 10.0 |
 | New subscribers / day | -0.07 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.5 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.7 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,17 +78,17 @@ _Updated 22 Dec 2026, 10:11 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemquest_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- prodday261223_short1: https://youtu.be/zPSriA2bVTo
+- short_poemquest_3_short1: https://youtu.be/soyPyjZfnjQ
 - short_promoepic_10_short1: https://youtu.be/KAEho4-x6tY
 - short_matsya_1_short1: https://youtu.be/zuYiXE6_Wxk
 - short_avatar_4_short1: https://youtu.be/WLBD1YDx_7k
 - prodday261222_short1: https://youtu.be/tSHDPai8PTU
 - short_songhymn_13_short1: https://youtu.be/YyIy6-lhJf4
 - short_prophecy_4_short1: https://youtu.be/OVs3ERAtmiE
-- short_mythology_1_short1: https://youtu.be/HNnrLWHbP7Y
-- short_prophecy_3_short1: https://youtu.be/ONcArBslmQo
 
 ## Titles the bot improved
 - रावण का सिंहासन क्यों हिला? 😱 #shorts #ramayana → **क्यों हिला रावण का सिंहासन? भगवान विष्णु के 24 अवतार की महिमा 🚩 #shorts #ramayana**
@@ -114,13 +114,22 @@ short_poemquest_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7679 (public repo: no limit)
-- YouTube quota today (Pacific): 389 / 9,800
+- GitHub minutes this month: 7735 (public repo: no limit)
+- YouTube quota today (Pacific): 486 / 9,800
 
 ## This run
 ```
-22 Dec 09:29 PM IST] health ok | YouTube quota used today 222 | GitHub minutes this month 7635
-22 Dec 10:11 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 55212s) | gemini-3)
-22 Dec 10:11 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-22 Dec 10:11 PM IST] queue worked through
+23 Dec 03:01 AM IST] health ok | YouTube quota used today 389 | GitHub minutes this month 7679
+23 Dec 03:08 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 37386s) | gemini-3)
+23 Dec 03:40 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+23 Dec 03:40 AM IST] pictures for short_poemquest_3
+23 Dec 03:46 AM IST] render short_poemquest_3_short1
+23 Dec 03:50 AM IST] metadata short_poemquest_3
+23 Dec 03:50 AM IST] standalone Short short_poemquest_3 uploaded: https://youtu.be/soyPyjZfnjQ
+23 Dec 03:50 AM IST] short_poemquest_3 complete
+23 Dec 03:50 AM IST] queue worked through
+23 Dec 03:50 AM IST] render prodday261223_short1
+23 Dec 03:55 AM IST] metadata prodday261223
+23 Dec 03:55 AM IST] product Short with 9 products: https://youtu.be/zPSriA2bVTo
+23 Dec 03:55 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 34460s) | gemini-3)
 ```
