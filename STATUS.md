@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 22 Dec 2026, 02:58 PM IST by the bot._
+_Updated 22 Dec 2026, 04:57 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,6 +81,7 @@ _Updated 22 Dec 2026, 02:58 PM IST by the bot._
 short_poemquest_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promoepic_10_short1: https://youtu.be/KAEho4-x6tY
 - short_matsya_1_short1: https://youtu.be/zuYiXE6_Wxk
 - short_avatar_4_short1: https://youtu.be/WLBD1YDx_7k
 - prodday261222_short1: https://youtu.be/tSHDPai8PTU
@@ -88,7 +89,6 @@ short_poemquest_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 - short_prophecy_4_short1: https://youtu.be/OVs3ERAtmiE
 - short_mythology_1_short1: https://youtu.be/HNnrLWHbP7Y
 - short_prophecy_3_short1: https://youtu.be/ONcArBslmQo
-- short_avatar_3_short1: https://youtu.be/evn2EhuHsdg
 
 ## Titles the bot improved
 - रावण का सिंहासन क्यों हिला? 😱 #shorts #ramayana → **क्यों हिला रावण का सिंहासन? भगवान विष्णु के 24 अवतार की महिमा 🚩 #shorts #ramayana**
@@ -98,13 +98,13 @@ short_poemquest_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 - 1 मिनट में महाभारत खत्म? 🏹 #shorts #mythology #mahabharat → **भगवान विष्णु के 24 अवतार और महाभारत? 🏹 #shorts #mahabharat #24avatar**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-22: promotion for the series 'बजरंगबली: रामदूत की महागाथा' (Valmiki Ramaya - https://youtu.be/KAEho4-x6tY
 - 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
 - 2026-12-20: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - https://youtu.be/X6m0FQ55gHo
 - 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - https://youtu.be/dnEKHBL57pY
 - 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - https://youtu.be/S69y1KK6DMM
 - 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - https://youtu.be/jfaE_um8seA
 - 2026-12-16: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' (Valmiki Ra - https://youtu.be/s3MIvsngy7g
-- 2026-12-15: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का उदय' (Val - https://youtu.be/_QYm_sHSn1Y
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,23 +114,16 @@ short_poemquest_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7435 (public repo: no limit)
-- YouTube quota today (Pacific): 1 / 9,800
+- GitHub minutes this month: 7550 (public repo: no limit)
+- YouTube quota today (Pacific): 71 / 9,800
 
 ## This run
 ```
-22 Dec 12:18 PM IST] health ok | YouTube quota used today 419 | GitHub minutes this month 7273
-22 Dec 01:02 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 1750s) | gemini-3.)
-22 Dec 01:04 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-22 Dec 01:04 PM IST] queue worked through
-22 Dec 01:04 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Matsya Avatar Aur Mahapralay - https://youtu.be/zuYiXE6_Wxk
-22 Dec 01:49 PM IST] pictures for short_avatar_5
-22 Dec 01:54 PM IST] render short_avatar_5_short1
-22 Dec 01:57 PM IST] metadata short_avatar_5
-22 Dec 01:58 PM IST] backup Short ready: Kalki Avatar: Bhagwan Vishnu Ke 24 Avatar (Bhag 1) (1/2)
-22 Dec 02:50 PM IST] pictures for short_tortoise_1
-22 Dec 02:56 PM IST] render short_tortoise_1_short1
-22 Dec 02:58 PM IST] metadata short_tortoise_1
-22 Dec 02:58 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Kurma Avatar (भाग 1) (2/2)
-22 Dec 02:58 PM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
+22 Dec 03:03 PM IST] health ok | YouTube quota used today 1 | GitHub minutes this month 7435
+22 Dec 04:20 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+22 Dec 04:20 PM IST] queue worked through
+22 Dec 04:50 PM IST] pictures for short_promoepic_10
+22 Dec 04:54 PM IST] render short_promoepic_10_short1
+22 Dec 04:56 PM IST] metadata short_promoepic_10
+22 Dec 04:56 PM IST] promotion Short made: promotion for the series 'बजरंगबली: रामदूत की महागाथा' (Valm - https://youtu.be/KAEho4-x6tY (unlisted)
 ```
