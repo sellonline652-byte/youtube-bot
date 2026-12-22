@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 22 Dec 2026, 05:33 AM IST by the bot._
+_Updated 22 Dec 2026, 06:59 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 1.24 | 10.0 |
-| New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.6 | 4000 |
+| Watch hours / day (28-day avg) | 1.06 | 10.0 |
+| New subscribers / day | -0.07 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.5 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -81,6 +81,7 @@ _Updated 22 Dec 2026, 05:33 AM IST by the bot._
 short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_avatar_4_short1: https://youtu.be/WLBD1YDx_7k
 - prodday261222_short1: https://youtu.be/tSHDPai8PTU
 - short_songhymn_13_short1: https://youtu.be/YyIy6-lhJf4
 - short_prophecy_4_short1: https://youtu.be/OVs3ERAtmiE
@@ -88,14 +89,13 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_prophecy_3_short1: https://youtu.be/ONcArBslmQo
 - short_avatar_3_short1: https://youtu.be/evn2EhuHsdg
 - short_promoravana_3_short1: https://youtu.be/FPhGZTNUhyQ
-- prodday261221_short1: https://youtu.be/dFDniHHEEp4
 
 ## Titles the bot improved
-- जब रावण को जानवरों की तरह जंजीरों में बांधा गया! 😱 #shorts #mythology → **किसने बांधा था रावण को जंजीरों में? 😱 Vishnu ke 24 avatar #shorts**
-- जब राजा बलि के सामने कांप गया रावण 😱 #shorts #mythology → **विष्णु के 24 अवतार: राजा बलि ने रावण को कैसे हराया? 😱 #shorts**
 - रावण का सिंहासन क्यों हिला? 😱 #shorts #ramayana → **क्यों हिला रावण का सिंहासन? भगवान विष्णु के 24 अवतार की महिमा 🚩 #shorts #ramayana**
 - पाताल के इन गुप्त हथियारों से रावण बना अजेय 💥 #shorts #mythology → **रावण को अजेय बनाने वाले पाताल के गुप्त अस्त्र क्या थे? 💥 #shorts**
 - ऋषि विश्वामित्र ने दशरथ से क्या मांग लिया? 😱 #shorts #ramayana → **विश्वामित्र ने दशरथ से राम को क्यों मांगा? 🙏 #shorts #ramayana**
+- हनुमान जी की 8 गुप्त शक्तियां! 😱 #shorts #ramayana #hanuman → **हनुमान जी की 8 गुप्त शक्तियां क्या हैं? 🚩 #shorts #ramayana #hanuman**
+- 1 मिनट में महाभारत खत्म? 🏹 #shorts #mythology #mahabharat → **भगवान विष्णु के 24 अवतार और महाभारत? 🏹 #shorts #mahabharat #24avatar**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
@@ -114,22 +114,16 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7190 (public repo: no limit)
-- YouTube quota today (Pacific): 249 / 9,800
+- GitHub minutes this month: 7273 (public repo: no limit)
+- YouTube quota today (Pacific): 419 / 9,800
 
 ## This run
 ```
-22 Dec 04:34 AM IST] health ok | YouTube quota used today 152 | GitHub minutes this month 7130
-22 Dec 04:44 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 31642s) | gemini-3)
-22 Dec 05:14 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-22 Dec 05:14 AM IST] pictures for short_songhymn_13
-22 Dec 05:18 AM IST] render short_songhymn_13_short1
-22 Dec 05:21 AM IST] metadata short_songhymn_13
-22 Dec 05:25 AM IST] standalone Short short_songhymn_13 uploaded: https://youtu.be/YyIy6-lhJf4
-22 Dec 05:25 AM IST] short_songhymn_13 complete
-22 Dec 05:25 AM IST] queue worked through
-22 Dec 05:25 AM IST] render prodday261222_short1
-22 Dec 05:29 AM IST] metadata prodday261222
-22 Dec 05:29 AM IST] product Short with 9 products: https://youtu.be/tSHDPai8PTU
-22 Dec 05:29 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 28823s) | gemini-3)
+22 Dec 05:38 AM IST] health ok | YouTube quota used today 249 | GitHub minutes this month 7190
+22 Dec 06:09 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 26441s) | gemini-3)
+22 Dec 06:09 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+22 Dec 06:09 AM IST] queue worked through
+22 Dec 06:55 AM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Narasimha Avatar Ka Rahasya - https://youtu.be/WLBD1YDx_7k
+22 Dec 06:59 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23424s) | gemini-3)
+22 Dec 06:59 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 23423s) | gemini-3)
 ```
