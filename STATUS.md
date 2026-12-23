@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 23 Dec 2026, 09:26 PM IST by the bot._
+_Updated 24 Dec 2026, 03:41 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.95 | 10.0 |
-| New subscribers / day | -0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.4 | 4000 |
+| Watch hours / day (28-day avg) | 0.96 | 10.0 |
+| New subscribers / day | 0.0 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.6 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,17 +78,17 @@ _Updated 23 Dec 2026, 09:26 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_26, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- prodday261224_short1: https://youtu.be/JGOZ4DKc28s
+- short_songbhajan_26_short1: https://youtu.be/cdFoquDyJSY
 - short_apocalypse_4_short1: https://youtu.be/a4nTAKOgs1Q
 - short_promocatacly_2_short1: https://youtu.be/MvDBi4GQlcs
 - short_dattatreya_1_short1: https://youtu.be/mHFRVmJDfoc
 - short_sacred_1_short1: https://youtu.be/3YwsM018XbU
 - short_tortoise_1_short1: https://youtu.be/dcrAocXlBAA
 - short_avatar_5_short1: https://youtu.be/OJfXtzRruV0
-- prodday261223_short1: https://youtu.be/zPSriA2bVTo
-- short_poemquest_3_short1: https://youtu.be/soyPyjZfnjQ
 
 ## Titles the bot improved
 - ऋषि विश्वामित्र ने दशरथ से क्या मांग लिया? 😱 #shorts #ramayana → **विश्वामित्र ने दशरथ से राम को क्यों मांगा? 🙏 #shorts #ramayana**
@@ -114,14 +114,23 @@ short_songbhajan_26, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8167 (public repo: no limit)
-- YouTube quota today (Pacific): 131 / 9,800
+- GitHub minutes this month: 8218 (public repo: no limit)
+- YouTube quota today (Pacific): 227 / 9,800
 
 ## This run
 ```
-23 Dec 09:24 PM IST] health ok | YouTube quota used today 114 | GitHub minutes this month 8163
-23 Dec 09:26 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 57916s) | gemini-3)
-23 Dec 09:26 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-23 Dec 09:26 PM IST] queue worked through
-23 Dec 09:26 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 57787s) | gemini-3)
+24 Dec 02:52 AM IST] health ok | YouTube quota used today 131 | GitHub minutes this month 8167
+24 Dec 02:52 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 38272s) | gemini-3)
+24 Dec 03:30 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+24 Dec 03:30 AM IST] pictures for short_songbhajan_26
+24 Dec 03:35 AM IST] render short_songbhajan_26_short1
+24 Dec 03:38 AM IST] metadata short_songbhajan_26
+24 Dec 03:39 AM IST] standalone Short short_songbhajan_26 uploaded: https://youtu.be/cdFoquDyJSY
+24 Dec 03:39 AM IST] short_songbhajan_26 complete
+24 Dec 03:39 AM IST] queue worked through
+24 Dec 03:39 AM IST] render prodday261224_short1
+24 Dec 03:40 AM IST] metadata prodday261224
+24 Dec 03:40 AM IST] product Short with 2 products: https://youtu.be/JGOZ4DKc28s
+24 Dec 03:40 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 35347s) | gemini-3)
+24 Dec 03:40 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 35343s) | gemini-3)
 ```
