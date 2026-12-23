@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 23 Dec 2026, 03:32 PM IST by the bot._
+_Updated 23 Dec 2026, 05:18 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,14 +81,14 @@ _Updated 23 Dec 2026, 03:32 PM IST by the bot._
 short_songbhajan_26, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promocatacly_2_short1: https://youtu.be/MvDBi4GQlcs
+- short_dattatreya_1_short1: https://youtu.be/mHFRVmJDfoc
+- short_sacred_1_short1: https://youtu.be/3YwsM018XbU
 - short_tortoise_1_short1: https://youtu.be/dcrAocXlBAA
 - short_avatar_5_short1: https://youtu.be/OJfXtzRruV0
 - prodday261223_short1: https://youtu.be/zPSriA2bVTo
 - short_poemquest_3_short1: https://youtu.be/soyPyjZfnjQ
 - short_promoepic_10_short1: https://youtu.be/KAEho4-x6tY
-- short_matsya_1_short1: https://youtu.be/zuYiXE6_Wxk
-- short_avatar_4_short1: https://youtu.be/WLBD1YDx_7k
-- prodday261222_short1: https://youtu.be/tSHDPai8PTU
 
 ## Titles the bot improved
 - ऋषि विश्वामित्र ने दशरथ से क्या मांग लिया? 😱 #shorts #ramayana → **विश्वामित्र ने दशरथ से राम को क्यों मांगा? 🙏 #shorts #ramayana**
@@ -98,13 +98,13 @@ short_songbhajan_26, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - विष्णु पुराण का खौफनाक सच: धन ही धर्म बन जाएगा 😱 #kalkiavatar | Kalki Avatar #shorts → **Kalki Avatar: क्या धन ही धर्म बनेगा? विष्णु पुराण का सच 😱 #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-23: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - https://youtu.be/MvDBi4GQlcs
 - 2026-12-22: promotion for the series 'बजरंगबली: रामदूत की महागाथा' (Valmiki Ramaya - https://youtu.be/KAEho4-x6tY
 - 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
 - 2026-12-20: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - https://youtu.be/X6m0FQ55gHo
 - 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - https://youtu.be/dnEKHBL57pY
 - 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - https://youtu.be/S69y1KK6DMM
 - 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - https://youtu.be/jfaE_um8seA
-- 2026-12-16: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति' (Valmiki Ra - https://youtu.be/s3MIvsngy7g
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,23 +114,26 @@ short_songbhajan_26, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8008 (public repo: no limit)
-- YouTube quota today (Pacific): 1 / 9,800
+- GitHub minutes this month: 8111 (public repo: no limit)
+- YouTube quota today (Pacific): 27 / 9,800
 
 ## This run
 ```
-23 Dec 12:21 PM IST] health ok | YouTube quota used today 876 | GitHub minutes this month 7816
-23 Dec 12:21 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4096s) | gemini-3.)
-23 Dec 12:21 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-23 Dec 12:21 PM IST] queue worked through
-23 Dec 01:21 PM IST] fill empty slots: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 515s) | gemini-3.7)
-23 Dec 01:25 PM IST] pictures for short_sacred_1
-23 Dec 01:30 PM IST] render short_sacred_1_short1
-23 Dec 01:31 PM IST] metadata short_sacred_1
-23 Dec 01:31 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Vamana Avatar Ka Rahasya (भाग 1) (1/2)
-23 Dec 03:20 PM IST] pictures for short_dattatreya_1
-23 Dec 03:29 PM IST] render short_dattatreya_1_short1
-23 Dec 03:32 PM IST] metadata short_dattatreya_1
-23 Dec 03:32 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Dattatreya Avatar (भाग 1) (2/2)
-23 Dec 03:32 PM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
+23 Dec 03:37 PM IST] health ok | YouTube quota used today 1 | GitHub minutes this month 8008
+23 Dec 04:23 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+23 Dec 04:23 PM IST] queue worked through
+23 Dec 04:23 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Vamana Avatar Ka Rahasya (भाग 1) - https://youtu.be/3YwsM018XbU
+23 Dec 04:23 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Dattatreya Avatar (भाग 1) - https://youtu.be/mHFRVmJDfoc
+23 Dec 04:55 PM IST] pictures for short_apocalypse_4
+23 Dec 04:59 PM IST] render short_apocalypse_4_short1
+23 Dec 05:00 PM IST] metadata short_apocalypse_4
+23 Dec 05:00 PM IST] backup Short ready: Kalki Avatar: Why Earth Will Stop Rotating (Part 1) (1/2)
+23 Dec 05:02 PM IST] pictures for short_kalki_1
+23 Dec 05:08 PM IST] render short_kalki_1_short1
+23 Dec 05:10 PM IST] metadata short_kalki_1
+23 Dec 05:10 PM IST] backup Short ready: Kalki Avatar: The Mystery of Giant Warriors (Part 1) (2/2)
+23 Dec 05:12 PM IST] pictures for short_promocatacly_2
+23 Dec 05:16 PM IST] render short_promocatacly_2_short1
+23 Dec 05:18 PM IST] metadata short_promocatacly_2
+23 Dec 05:18 PM IST] promotion Short made: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil - https://youtu.be/MvDBi4GQlcs (unlisted)
 ```
