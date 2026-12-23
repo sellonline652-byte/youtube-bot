@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 23 Dec 2026, 12:17 PM IST by the bot._
+_Updated 23 Dec 2026, 03:32 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,18 +114,23 @@ short_songbhajan_26, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 7816 (public repo: no limit)
-- YouTube quota today (Pacific): 876 / 9,800
+- GitHub minutes this month: 8008 (public repo: no limit)
+- YouTube quota today (Pacific): 1 / 9,800
 
 ## This run
 ```
-23 Dec 11:35 AM IST] health ok | YouTube quota used today 553 | GitHub minutes this month 7772
-23 Dec 12:12 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4757s) | gemini-3.)
-23 Dec 12:12 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-23 Dec 12:12 PM IST] queue worked through
-23 Dec 12:17 PM IST] no upload booked yet for 24 Dec - the next video goes there
-23 Dec 12:17 PM IST] empty slot filled with a backup Short: Kalki Avatar: Bhagwan Vishnu Ke 24 Avatar (Bhag 1) - https://youtu.be/OJfXtzRruV0
-23 Dec 12:17 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Kurma Avatar (भाग 1) - https://youtu.be/dcrAocXlBAA
-23 Dec 12:17 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4358s) | gemini-3.)
-23 Dec 12:17 PM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4357s) | gemini-3.)
+23 Dec 12:21 PM IST] health ok | YouTube quota used today 876 | GitHub minutes this month 7816
+23 Dec 12:21 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4096s) | gemini-3.)
+23 Dec 12:21 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+23 Dec 12:21 PM IST] queue worked through
+23 Dec 01:21 PM IST] fill empty slots: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 515s) | gemini-3.7)
+23 Dec 01:25 PM IST] pictures for short_sacred_1
+23 Dec 01:30 PM IST] render short_sacred_1_short1
+23 Dec 01:31 PM IST] metadata short_sacred_1
+23 Dec 01:31 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Vamana Avatar Ka Rahasya (भाग 1) (1/2)
+23 Dec 03:20 PM IST] pictures for short_dattatreya_1
+23 Dec 03:29 PM IST] render short_dattatreya_1_short1
+23 Dec 03:32 PM IST] metadata short_dattatreya_1
+23 Dec 03:32 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Dattatreya Avatar (भाग 1) (2/2)
+23 Dec 03:32 PM IST] promotion Short: waiting for Gemini's free limit (free Gemini kept for today's scripts first (they are not written yet))
 ```
