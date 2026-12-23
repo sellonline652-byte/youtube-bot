@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 24 Dec 2026, 03:41 AM IST by the bot._
+_Updated 24 Dec 2026, 05:18 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -78,9 +78,10 @@ _Updated 24 Dec 2026, 03:41 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promoapocaly_3_short1: https://youtu.be/0Pcl8mlE73Q
 - prodday261224_short1: https://youtu.be/JGOZ4DKc28s
 - short_songbhajan_26_short1: https://youtu.be/cdFoquDyJSY
 - short_apocalypse_4_short1: https://youtu.be/a4nTAKOgs1Q
@@ -88,7 +89,6 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_dattatreya_1_short1: https://youtu.be/mHFRVmJDfoc
 - short_sacred_1_short1: https://youtu.be/3YwsM018XbU
 - short_tortoise_1_short1: https://youtu.be/dcrAocXlBAA
-- short_avatar_5_short1: https://youtu.be/OJfXtzRruV0
 
 ## Titles the bot improved
 - ऋषि विश्वामित्र ने दशरथ से क्या मांग लिया? 😱 #shorts #ramayana → **विश्वामित्र ने दशरथ से राम को क्यों मांगा? 🙏 #shorts #ramayana**
@@ -98,13 +98,13 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - विष्णु पुराण का खौफनाक सच: धन ही धर्म बन जाएगा 😱 #kalkiavatar | Kalki Avatar #shorts → **Kalki Avatar: क्या धन ही धर्म बनेगा? विष्णु पुराण का सच 😱 #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-24: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - https://youtu.be/0Pcl8mlE73Q
 - 2026-12-23: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - https://youtu.be/MvDBi4GQlcs
 - 2026-12-22: promotion for the series 'बजरंगबली: रामदूत की महागाथा' (Valmiki Ramaya - https://youtu.be/KAEho4-x6tY
 - 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
 - 2026-12-20: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - https://youtu.be/X6m0FQ55gHo
 - 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - https://youtu.be/dnEKHBL57pY
 - 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - https://youtu.be/S69y1KK6DMM
-- 2026-12-17: promotion for the series 'श्री हनुमान महागाथा: अनंत शक्ति का जागरण' (V - https://youtu.be/jfaE_um8seA
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,23 +114,20 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8218 (public repo: no limit)
-- YouTube quota today (Pacific): 227 / 9,800
+- GitHub minutes this month: 8313 (public repo: no limit)
+- YouTube quota today (Pacific): 247 / 9,800
 
 ## This run
 ```
-24 Dec 02:52 AM IST] health ok | YouTube quota used today 131 | GitHub minutes this month 8167
-24 Dec 02:52 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 38272s) | gemini-3)
-24 Dec 03:30 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-24 Dec 03:30 AM IST] pictures for short_songbhajan_26
-24 Dec 03:35 AM IST] render short_songbhajan_26_short1
-24 Dec 03:38 AM IST] metadata short_songbhajan_26
-24 Dec 03:39 AM IST] standalone Short short_songbhajan_26 uploaded: https://youtu.be/cdFoquDyJSY
-24 Dec 03:39 AM IST] short_songbhajan_26 complete
-24 Dec 03:39 AM IST] queue worked through
-24 Dec 03:39 AM IST] render prodday261224_short1
-24 Dec 03:40 AM IST] metadata prodday261224
-24 Dec 03:40 AM IST] product Short with 2 products: https://youtu.be/JGOZ4DKc28s
-24 Dec 03:40 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 35347s) | gemini-3)
-24 Dec 03:40 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 35343s) | gemini-3)
+24 Dec 03:44 AM IST] health ok | YouTube quota used today 227 | GitHub minutes this month 8218
+24 Dec 04:55 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+24 Dec 04:55 AM IST] queue worked through
+24 Dec 05:00 AM IST] pictures for short_kailashpat_1
+24 Dec 05:04 AM IST] render short_kailashpat_1_short1
+24 Dec 05:06 AM IST] metadata short_kailashpat_1
+24 Dec 05:06 AM IST] backup Short ready: कैलाश पर भगवान शिव के अवतार 🙏 (2/2)
+24 Dec 05:09 AM IST] pictures for short_promoapocaly_3
+24 Dec 05:13 AM IST] render short_promoapocaly_3_short1
+24 Dec 05:15 AM IST] metadata short_promoapocaly_3
+24 Dec 05:17 AM IST] promotion Short made: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (वि - https://youtu.be/0Pcl8mlE73Q (unlisted)
 ```
