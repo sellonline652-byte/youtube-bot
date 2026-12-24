@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 24 Dec 2026, 12:17 PM IST by the bot._
+_Updated 24 Dec 2026, 09:37 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,6 +81,7 @@ _Updated 24 Dec 2026, 12:17 PM IST by the bot._
 short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_kailashpat_1_short1: https://youtu.be/lrf7900wCv8
 - short_kalki_1_short1: https://youtu.be/e0i2mbEBJiI
 - short_promoapocaly_3_short1: https://youtu.be/0Pcl8mlE73Q
 - prodday261224_short1: https://youtu.be/JGOZ4DKc28s
@@ -88,7 +89,6 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - short_apocalypse_4_short1: https://youtu.be/a4nTAKOgs1Q
 - short_promocatacly_2_short1: https://youtu.be/MvDBi4GQlcs
 - short_dattatreya_1_short1: https://youtu.be/mHFRVmJDfoc
-- short_sacred_1_short1: https://youtu.be/3YwsM018XbU
 
 ## Titles the bot improved
 - 1 मिनट में महाभारत खत्म? 🏹 #shorts #mythology #mahabharat → **भगवान विष्णु के 24 अवतार और महाभारत? 🏹 #shorts #mahabharat #24avatar**
@@ -114,14 +114,21 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8449 (public repo: no limit)
-- YouTube quota today (Pacific): 551 / 9,800
+- GitHub minutes this month: 8532 (public repo: no limit)
+- YouTube quota today (Pacific): 220 / 9,800
 
 ## This run
 ```
-24 Dec 11:41 AM IST] health ok | YouTube quota used today 384 | GitHub minutes this month 8411
-24 Dec 11:44 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 6478s) | gemini-3.)
-24 Dec 11:48 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-24 Dec 11:48 AM IST] queue worked through
-24 Dec 12:17 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4346s) | gemini-3.)
+24 Dec 08:15 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 8449
+24 Dec 08:37 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+24 Dec 08:37 PM IST] queue worked through
+24 Dec 08:38 PM IST] empty slot filled with a backup Short: कैलाश पर भगवान शिव के अवतार 🙏 - https://youtu.be/lrf7900wCv8
+24 Dec 09:14 PM IST] pictures for short_hayagriva_1
+24 Dec 09:19 PM IST] render short_hayagriva_1_short1
+24 Dec 09:22 PM IST] metadata short_hayagriva_1
+24 Dec 09:22 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Hayagriva Avatar (भाग 1) (1/2)
+24 Dec 09:27 PM IST] pictures for short_kalki_2
+24 Dec 09:32 PM IST] render short_kalki_2_short1
+24 Dec 09:35 PM IST] metadata short_kalki_2
+24 Dec 09:35 PM IST] backup Short ready: Kalki Avatar: Vishnuyasha Aur Divya Janm (भाग 1) (2/2)
 ```
