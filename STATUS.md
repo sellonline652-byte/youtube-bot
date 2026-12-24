@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 24 Dec 2026, 05:18 AM IST by the bot._
+_Updated 24 Dec 2026, 05:58 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,20 +114,13 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8313 (public repo: no limit)
-- YouTube quota today (Pacific): 247 / 9,800
+- GitHub minutes this month: 8351 (public repo: no limit)
+- YouTube quota today (Pacific): 264 / 9,800
 
 ## This run
 ```
-24 Dec 03:44 AM IST] health ok | YouTube quota used today 227 | GitHub minutes this month 8218
-24 Dec 04:55 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-24 Dec 04:55 AM IST] queue worked through
-24 Dec 05:00 AM IST] pictures for short_kailashpat_1
-24 Dec 05:04 AM IST] render short_kailashpat_1_short1
-24 Dec 05:06 AM IST] metadata short_kailashpat_1
-24 Dec 05:06 AM IST] backup Short ready: कैलाश पर भगवान शिव के अवतार 🙏 (2/2)
-24 Dec 05:09 AM IST] pictures for short_promoapocaly_3
-24 Dec 05:13 AM IST] render short_promoapocaly_3_short1
-24 Dec 05:15 AM IST] metadata short_promoapocaly_3
-24 Dec 05:17 AM IST] promotion Short made: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (वि - https://youtu.be/0Pcl8mlE73Q (unlisted)
+24 Dec 05:22 AM IST] health ok | YouTube quota used today 247 | GitHub minutes this month 8313
+24 Dec 05:29 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 28973s) | gemini-3)
+24 Dec 05:29 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+24 Dec 05:29 AM IST] queue worked through
 ```
