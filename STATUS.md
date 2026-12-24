@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 24 Dec 2026, 10:29 PM IST by the bot._
+_Updated 25 Dec 2026, 04:39 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.9 | 10.0 |
+| Watch hours / day (28-day avg) | 0.91 | 10.0 |
 | New subscribers / day | 0.0 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.4 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.7 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,17 +78,17 @@ _Updated 24 Dec 2026, 10:29 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promoshowcas_2_short1: https://youtu.be/TPGCQD-3kQA
+- prodday261225_short1: https://youtu.be/SFjuKIukY3I
+- short_poemreunion_3_short1: https://youtu.be/LR2da9SyQvg
 - short_kailashpat_1_short1: https://youtu.be/lrf7900wCv8
 - short_kalki_1_short1: https://youtu.be/e0i2mbEBJiI
 - short_promoapocaly_3_short1: https://youtu.be/0Pcl8mlE73Q
 - prodday261224_short1: https://youtu.be/JGOZ4DKc28s
 - short_songbhajan_26_short1: https://youtu.be/cdFoquDyJSY
-- short_apocalypse_4_short1: https://youtu.be/a4nTAKOgs1Q
-- short_promocatacly_2_short1: https://youtu.be/MvDBi4GQlcs
-- short_dattatreya_1_short1: https://youtu.be/mHFRVmJDfoc
 
 ## Titles the bot improved
 - 1 मिनट में महाभारत खत्म? 🏹 #shorts #mythology #mahabharat → **भगवान विष्णु के 24 अवतार और महाभारत? 🏹 #shorts #mahabharat #24avatar**
@@ -98,13 +98,13 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - बिना शरीर के देखा पूरा महाभारत! 🚩 #shorts #khatushyam #mythology → **सिर्फ कटे सिर से देखा पूरा महाभारत? 🚩 #shorts #khatushyam #mythology**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-25: promotion for the whole channel: the best of Sujay Ganguly Creations - - https://youtu.be/TPGCQD-3kQA
 - 2026-12-24: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - https://youtu.be/0Pcl8mlE73Q
 - 2026-12-23: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - https://youtu.be/MvDBi4GQlcs
 - 2026-12-22: promotion for the series 'बजरंगबली: रामदूत की महागाथा' (Valmiki Ramaya - https://youtu.be/KAEho4-x6tY
 - 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
 - 2026-12-20: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - https://youtu.be/X6m0FQ55gHo
 - 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - https://youtu.be/dnEKHBL57pY
-- 2026-12-18: promotion for the series 'महाबली हनुमान: चिरंजीवी गाथा' (वाल्मीकि रामा - https://youtu.be/S69y1KK6DMM
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,12 +114,24 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8580 (public repo: no limit)
-- YouTube quota today (Pacific): 354 / 9,800
+- GitHub minutes this month: 8687 (public repo: no limit)
+- YouTube quota today (Pacific): 454 / 9,800
 
 ## This run
 ```
-24 Dec 10:19 PM IST] health ok | YouTube quota used today 337 | GitHub minutes this month 8568
-24 Dec 10:29 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-24 Dec 10:29 PM IST] queue worked through
+25 Dec 02:54 AM IST] health ok | YouTube quota used today 354 | GitHub minutes this month 8580
+25 Dec 04:00 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+25 Dec 04:00 AM IST] pictures for short_poemreunion_3
+25 Dec 04:04 AM IST] render short_poemreunion_3_short1
+25 Dec 04:07 AM IST] metadata short_poemreunion_3
+25 Dec 04:11 AM IST] standalone Short short_poemreunion_3 uploaded: https://youtu.be/LR2da9SyQvg
+25 Dec 04:11 AM IST] short_poemreunion_3 complete
+25 Dec 04:11 AM IST] queue worked through
+25 Dec 04:14 AM IST] render prodday261225_short1
+25 Dec 04:19 AM IST] metadata prodday261225
+25 Dec 04:19 AM IST] product Short with 9 products: https://youtu.be/SFjuKIukY3I
+25 Dec 04:25 AM IST] pictures for short_promoshowcas_2
+25 Dec 04:32 AM IST] render short_promoshowcas_2_short1
+25 Dec 04:34 AM IST] metadata short_promoshowcas_2
+25 Dec 04:38 AM IST] promotion Short made: promotion for the whole channel: the best of Sujay Ganguly C - https://youtu.be/TPGCQD-3kQA (unlisted)
 ```
