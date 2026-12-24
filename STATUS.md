@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 24 Dec 2026, 05:58 AM IST by the bot._
+_Updated 24 Dec 2026, 07:01 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.96 | 10.0 |
+| Watch hours / day (28-day avg) | 0.9 | 10.0 |
 | New subscribers / day | 0.0 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.6 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.4 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -81,6 +81,7 @@ _Updated 24 Dec 2026, 05:58 AM IST by the bot._
 short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_kalki_1_short1: https://youtu.be/e0i2mbEBJiI
 - short_promoapocaly_3_short1: https://youtu.be/0Pcl8mlE73Q
 - prodday261224_short1: https://youtu.be/JGOZ4DKc28s
 - short_songbhajan_26_short1: https://youtu.be/cdFoquDyJSY
@@ -88,14 +89,13 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - short_promocatacly_2_short1: https://youtu.be/MvDBi4GQlcs
 - short_dattatreya_1_short1: https://youtu.be/mHFRVmJDfoc
 - short_sacred_1_short1: https://youtu.be/3YwsM018XbU
-- short_tortoise_1_short1: https://youtu.be/dcrAocXlBAA
 
 ## Titles the bot improved
-- ऋषि विश्वामित्र ने दशरथ से क्या मांग लिया? 😱 #shorts #ramayana → **विश्वामित्र ने दशरथ से राम को क्यों मांगा? 🙏 #shorts #ramayana**
-- हनुमान जी की 8 गुप्त शक्तियां! 😱 #shorts #ramayana #hanuman → **हनुमान जी की 8 गुप्त शक्तियां क्या हैं? 🚩 #shorts #ramayana #hanuman**
 - 1 मिनट में महाभारत खत्म? 🏹 #shorts #mythology #mahabharat → **भगवान विष्णु के 24 अवतार और महाभारत? 🏹 #shorts #mahabharat #24avatar**
 - महाभारत का परमाणु रहस्य! ☢️ #shorts #IndianMythology #vishnu24 → **क्या महाभारत में परमाणु युद्ध हुआ था? ☢️ Vishnu 24 Avatar #shorts #vishnu24**
 - विष्णु पुराण का खौफनाक सच: धन ही धर्म बन जाएगा 😱 #kalkiavatar | Kalki Avatar #shorts → **Kalki Avatar: क्या धन ही धर्म बनेगा? विष्णु पुराण का सच 😱 #shorts**
+- दशानन का लंका पर राज्याभिषेक 👑 #shorts #ramayana → **दशानन का राज्याभिषेक कैसे हुआ? 👑 #shorts #ramayana #24avatar**
+- बिना शरीर के देखा पूरा महाभारत! 🚩 #shorts #khatushyam #mythology → **सिर्फ कटे सिर से देखा पूरा महाभारत? 🚩 #shorts #khatushyam #mythology**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-24: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - https://youtu.be/0Pcl8mlE73Q
@@ -114,13 +114,15 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8351 (public repo: no limit)
-- YouTube quota today (Pacific): 264 / 9,800
+- GitHub minutes this month: 8411 (public repo: no limit)
+- YouTube quota today (Pacific): 384 / 9,800
 
 ## This run
 ```
-24 Dec 05:22 AM IST] health ok | YouTube quota used today 247 | GitHub minutes this month 8313
-24 Dec 05:29 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 28973s) | gemini-3)
-24 Dec 05:29 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-24 Dec 05:29 AM IST] queue worked through
+24 Dec 06:03 AM IST] health ok | YouTube quota used today 264 | GitHub minutes this month 8351
+24 Dec 06:03 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 26812s) | gemini-3)
+24 Dec 06:05 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+24 Dec 06:05 AM IST] queue worked through
+24 Dec 06:28 AM IST] empty slot filled with a backup Short: Kalki Avatar: The Mystery of Giant Warriors (Part 1) - https://youtu.be/e0i2mbEBJiI
+24 Dec 06:32 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 25068s) | gemini-3)
 ```
