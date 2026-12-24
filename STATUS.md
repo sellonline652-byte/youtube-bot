@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 24 Dec 2026, 07:01 AM IST by the bot._
+_Updated 24 Dec 2026, 12:17 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,15 +114,14 @@ short_poemreunion_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8411 (public repo: no limit)
-- YouTube quota today (Pacific): 384 / 9,800
+- GitHub minutes this month: 8449 (public repo: no limit)
+- YouTube quota today (Pacific): 551 / 9,800
 
 ## This run
 ```
-24 Dec 06:03 AM IST] health ok | YouTube quota used today 264 | GitHub minutes this month 8351
-24 Dec 06:03 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 26812s) | gemini-3)
-24 Dec 06:05 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-24 Dec 06:05 AM IST] queue worked through
-24 Dec 06:28 AM IST] empty slot filled with a backup Short: Kalki Avatar: The Mystery of Giant Warriors (Part 1) - https://youtu.be/e0i2mbEBJiI
-24 Dec 06:32 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 25068s) | gemini-3)
+24 Dec 11:41 AM IST] health ok | YouTube quota used today 384 | GitHub minutes this month 8411
+24 Dec 11:44 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 6478s) | gemini-3.)
+24 Dec 11:48 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+24 Dec 11:48 AM IST] queue worked through
+24 Dec 12:17 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4346s) | gemini-3.)
 ```
