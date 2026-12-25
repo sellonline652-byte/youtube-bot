@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 25 Dec 2026, 04:39 AM IST by the bot._
+_Updated 25 Dec 2026, 06:38 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.91 | 10.0 |
+| Watch hours / day (28-day avg) | 0.85 | 10.0 |
 | New subscribers / day | 0.0 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.7 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.5 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,9 +78,10 @@ _Updated 25 Dec 2026, 04:39 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_hayagriva_1_short1: https://youtu.be/iiTjngvbzPE
 - short_promoshowcas_2_short1: https://youtu.be/TPGCQD-3kQA
 - prodday261225_short1: https://youtu.be/SFjuKIukY3I
 - short_poemreunion_3_short1: https://youtu.be/LR2da9SyQvg
@@ -88,14 +89,13 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_kalki_1_short1: https://youtu.be/e0i2mbEBJiI
 - short_promoapocaly_3_short1: https://youtu.be/0Pcl8mlE73Q
 - prodday261224_short1: https://youtu.be/JGOZ4DKc28s
-- short_songbhajan_26_short1: https://youtu.be/cdFoquDyJSY
 
 ## Titles the bot improved
-- 1 मिनट में महाभारत खत्म? 🏹 #shorts #mythology #mahabharat → **भगवान विष्णु के 24 अवतार और महाभारत? 🏹 #shorts #mahabharat #24avatar**
 - महाभारत का परमाणु रहस्य! ☢️ #shorts #IndianMythology #vishnu24 → **क्या महाभारत में परमाणु युद्ध हुआ था? ☢️ Vishnu 24 Avatar #shorts #vishnu24**
 - विष्णु पुराण का खौफनाक सच: धन ही धर्म बन जाएगा 😱 #kalkiavatar | Kalki Avatar #shorts → **Kalki Avatar: क्या धन ही धर्म बनेगा? विष्णु पुराण का सच 😱 #shorts**
 - दशानन का लंका पर राज्याभिषेक 👑 #shorts #ramayana → **दशानन का राज्याभिषेक कैसे हुआ? 👑 #shorts #ramayana #24avatar**
 - बिना शरीर के देखा पूरा महाभारत! 🚩 #shorts #khatushyam #mythology → **सिर्फ कटे सिर से देखा पूरा महाभारत? 🚩 #shorts #khatushyam #mythology**
+- Printable Planners, Activity Books & ChatGPT Prompts Collection → **Want Kalki Avatar & 24 Avatars Planners? 📚 Get Printable Activity Books & Prompts!**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-25: promotion for the whole channel: the best of Sujay Ganguly Creations - - https://youtu.be/TPGCQD-3kQA
@@ -114,24 +114,17 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8687 (public repo: no limit)
-- YouTube quota today (Pacific): 454 / 9,800
+- GitHub minutes this month: 8813 (public repo: no limit)
+- YouTube quota today (Pacific): 574 / 9,800
 
 ## This run
 ```
-25 Dec 02:54 AM IST] health ok | YouTube quota used today 354 | GitHub minutes this month 8580
-25 Dec 04:00 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-25 Dec 04:00 AM IST] pictures for short_poemreunion_3
-25 Dec 04:04 AM IST] render short_poemreunion_3_short1
-25 Dec 04:07 AM IST] metadata short_poemreunion_3
-25 Dec 04:11 AM IST] standalone Short short_poemreunion_3 uploaded: https://youtu.be/LR2da9SyQvg
-25 Dec 04:11 AM IST] short_poemreunion_3 complete
-25 Dec 04:11 AM IST] queue worked through
-25 Dec 04:14 AM IST] render prodday261225_short1
-25 Dec 04:19 AM IST] metadata prodday261225
-25 Dec 04:19 AM IST] product Short with 9 products: https://youtu.be/SFjuKIukY3I
-25 Dec 04:25 AM IST] pictures for short_promoshowcas_2
-25 Dec 04:32 AM IST] render short_promoshowcas_2_short1
-25 Dec 04:34 AM IST] metadata short_promoshowcas_2
-25 Dec 04:38 AM IST] promotion Short made: promotion for the whole channel: the best of Sujay Ganguly C - https://youtu.be/TPGCQD-3kQA (unlisted)
+25 Dec 04:43 AM IST] health ok | YouTube quota used today 454 | GitHub minutes this month 8687
+25 Dec 05:58 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+25 Dec 05:58 AM IST] queue worked through
+25 Dec 06:01 AM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Hayagriva Avatar (भाग 1) - https://youtu.be/iiTjngvbzPE
+25 Dec 06:05 AM IST] pictures for short_hamsa_1
+25 Dec 06:09 AM IST] render short_hamsa_1_short1
+25 Dec 06:13 AM IST] metadata short_hamsa_1
+25 Dec 06:13 AM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Lord Hamsa Ka Rahasya (2/2)
 ```
