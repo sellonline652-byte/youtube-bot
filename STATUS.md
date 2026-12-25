@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 25 Dec 2026, 06:38 AM IST by the bot._
+_Updated 25 Dec 2026, 06:56 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,17 +114,12 @@ short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8813 (public repo: no limit)
-- YouTube quota today (Pacific): 574 / 9,800
+- GitHub minutes this month: 8829 (public repo: no limit)
+- YouTube quota today (Pacific): 591 / 9,800
 
 ## This run
 ```
-25 Dec 04:43 AM IST] health ok | YouTube quota used today 454 | GitHub minutes this month 8687
-25 Dec 05:58 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-25 Dec 05:58 AM IST] queue worked through
-25 Dec 06:01 AM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Hayagriva Avatar (भाग 1) - https://youtu.be/iiTjngvbzPE
-25 Dec 06:05 AM IST] pictures for short_hamsa_1
-25 Dec 06:09 AM IST] render short_hamsa_1_short1
-25 Dec 06:13 AM IST] metadata short_hamsa_1
-25 Dec 06:13 AM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Lord Hamsa Ka Rahasya (2/2)
+25 Dec 06:42 AM IST] health ok | YouTube quota used today 574 | GitHub minutes this month 8813
+25 Dec 06:56 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+25 Dec 06:56 AM IST] queue worked through
 ```
