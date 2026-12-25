@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 25 Dec 2026, 06:56 AM IST by the bot._
+_Updated 25 Dec 2026, 12:47 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,6 +81,7 @@ _Updated 25 Dec 2026, 06:56 AM IST by the bot._
 short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_kalki_2_short1: https://youtu.be/jYR0v98frpo
 - short_hayagriva_1_short1: https://youtu.be/iiTjngvbzPE
 - short_promoshowcas_2_short1: https://youtu.be/TPGCQD-3kQA
 - prodday261225_short1: https://youtu.be/SFjuKIukY3I
@@ -88,7 +89,6 @@ short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - short_kailashpat_1_short1: https://youtu.be/lrf7900wCv8
 - short_kalki_1_short1: https://youtu.be/e0i2mbEBJiI
 - short_promoapocaly_3_short1: https://youtu.be/0Pcl8mlE73Q
-- prodday261224_short1: https://youtu.be/JGOZ4DKc28s
 
 ## Titles the bot improved
 - महाभारत का परमाणु रहस्य! ☢️ #shorts #IndianMythology #vishnu24 → **क्या महाभारत में परमाणु युद्ध हुआ था? ☢️ Vishnu 24 Avatar #shorts #vishnu24**
@@ -114,12 +114,17 @@ short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8829 (public repo: no limit)
-- YouTube quota today (Pacific): 591 / 9,800
+- GitHub minutes this month: 8901 (public repo: no limit)
+- YouTube quota today (Pacific): 811 / 9,800
 
 ## This run
 ```
-25 Dec 06:42 AM IST] health ok | YouTube quota used today 574 | GitHub minutes this month 8813
-25 Dec 06:56 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-25 Dec 06:56 AM IST] queue worked through
+25 Dec 11:36 AM IST] health ok | YouTube quota used today 591 | GitHub minutes this month 8829
+25 Dec 12:08 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+25 Dec 12:08 PM IST] queue worked through
+25 Dec 12:08 PM IST] empty slot filled with a backup Short: Kalki Avatar: Vishnuyasha Aur Divya Janm (भाग 1) - https://youtu.be/jYR0v98frpo
+25 Dec 12:40 PM IST] pictures for short_omen_1
+25 Dec 12:43 PM IST] render short_omen_1_short1
+25 Dec 12:46 PM IST] metadata short_omen_1
+25 Dec 12:46 PM IST] backup Short ready: Kalki Avatar: The Mystery of the Blood-Red Rain (2/2)
 ```
