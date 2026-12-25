@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 25 Dec 2026, 09:32 PM IST by the bot._
+_Updated 26 Dec 2026, 05:00 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.85 | 10.0 |
+| Watch hours / day (28-day avg) | 0.87 | 10.0 |
 | New subscribers / day | 0.0 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.5 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.1 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,17 +78,17 @@ _Updated 25 Dec 2026, 09:32 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promoinfinit_1_short1: https://youtu.be/01-Gty1Uc4w
+- prodweek261226: https://youtu.be/BbSO7NAgSlY
+- prodday261226_short1: https://youtu.be/vrCwa2bVHmg
+- short_songbhajan_27_short1: https://youtu.be/Ptengc--fEw
 - short_hamsa_1_short1: https://youtu.be/lFZcmnIlOe4
 - short_kalki_2_short1: https://youtu.be/jYR0v98frpo
 - short_hayagriva_1_short1: https://youtu.be/iiTjngvbzPE
 - short_promoshowcas_2_short1: https://youtu.be/TPGCQD-3kQA
-- prodday261225_short1: https://youtu.be/SFjuKIukY3I
-- short_poemreunion_3_short1: https://youtu.be/LR2da9SyQvg
-- short_kailashpat_1_short1: https://youtu.be/lrf7900wCv8
-- short_kalki_1_short1: https://youtu.be/e0i2mbEBJiI
 
 ## Titles the bot improved
 - महाभारत का परमाणु रहस्य! ☢️ #shorts #IndianMythology #vishnu24 → **क्या महाभारत में परमाणु युद्ध हुआ था? ☢️ Vishnu 24 Avatar #shorts #vishnu24**
@@ -98,13 +98,13 @@ short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - Printable Planners, Activity Books & ChatGPT Prompts Collection → **Want Kalki Avatar & 24 Avatars Planners? 📚 Get Printable Activity Books & Prompts!**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-26: promotion for the series 'अनंत शक्ति: हनुमान और अष्ट सिद्धि' (Valmiki  - https://youtu.be/01-Gty1Uc4w
 - 2026-12-25: promotion for the whole channel: the best of Sujay Ganguly Creations - - https://youtu.be/TPGCQD-3kQA
 - 2026-12-24: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - https://youtu.be/0Pcl8mlE73Q
 - 2026-12-23: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - https://youtu.be/MvDBi4GQlcs
 - 2026-12-22: promotion for the series 'बजरंगबली: रामदूत की महागाथा' (Valmiki Ramaya - https://youtu.be/KAEho4-x6tY
 - 2026-12-21: promotion for the series 'लकापति: रावण का उदय और पतन' (Valmiki Ramayan - https://youtu.be/FPhGZTNUhyQ
 - 2026-12-20: promotion for the series 'मर्यादा पुरुषोत्तम: राम और रावण की गाथा' (Va - https://youtu.be/X6m0FQ55gHo
-- 2026-12-19: promotion for the series 'दिव्य शक्ति: हनुमान चालीसा और पंचमुखी अवतार' - https://youtu.be/dnEKHBL57pY
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,12 +114,28 @@ short_songbhajan_27, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 8998 (public repo: no limit)
-- YouTube quota today (Pacific): 134 / 9,800
+- GitHub minutes this month: 9128 (public repo: no limit)
+- YouTube quota today (Pacific): 335 / 9,800
 
 ## This run
 ```
-25 Dec 09:20 PM IST] health ok | YouTube quota used today 117 | GitHub minutes this month 8984
-25 Dec 09:32 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-25 Dec 09:32 PM IST] queue worked through
+26 Dec 02:52 AM IST] health ok | YouTube quota used today 134 | GitHub minutes this month 8998
+26 Dec 04:33 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+26 Dec 04:33 AM IST] pictures for short_songbhajan_27
+26 Dec 04:38 AM IST] render short_songbhajan_27_short1
+26 Dec 04:40 AM IST] metadata short_songbhajan_27
+26 Dec 04:41 AM IST] standalone Short short_songbhajan_27 uploaded: https://youtu.be/Ptengc--fEw
+26 Dec 04:41 AM IST] short_songbhajan_27 complete
+26 Dec 04:41 AM IST] queue worked through
+26 Dec 04:41 AM IST] no upload booked yet for 28 Dec - the next video goes there
+26 Dec 04:42 AM IST] render prodday261226_short1
+26 Dec 04:43 AM IST] metadata prodday261226
+26 Dec 04:43 AM IST] product Short with 3 products: https://youtu.be/vrCwa2bVHmg
+26 Dec 04:44 AM IST] render prodweek261226
+26 Dec 04:50 AM IST] metadata prodweek261226
+26 Dec 04:50 AM IST] weekly product video with 15 products: https://youtu.be/BbSO7NAgSlY
+26 Dec 04:53 AM IST] pictures for short_promoinfinit_1
+26 Dec 04:58 AM IST] render short_promoinfinit_1_short1
+26 Dec 05:00 AM IST] metadata short_promoinfinit_1
+26 Dec 05:00 AM IST] promotion Short made: promotion for the series 'अनंत शक्ति: हनुमान और अष्ट सिद्धि' - https://youtu.be/01-Gty1Uc4w (unlisted)
 ```
