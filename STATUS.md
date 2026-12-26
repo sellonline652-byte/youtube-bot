@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 26 Dec 2026, 08:33 PM IST by the bot._
+_Updated 26 Dec 2026, 08:58 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,13 +114,13 @@ short_poempaduka_3, short_songbhajan_25, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 9493 (public repo: no limit)
-- YouTube quota today (Pacific): 235 / 9,800
+- GitHub minutes this month: 9516 (public repo: no limit)
+- YouTube quota today (Pacific): 252 / 9,800
 
 ## This run
 ```
-26 Dec 07:34 PM IST] health ok | YouTube quota used today 118 | GitHub minutes this month 9432
-26 Dec 08:33 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-26 Dec 08:33 PM IST] queue worked through
-26 Dec 08:33 PM IST] no upload booked yet for 28 Dec - the next video goes there
+26 Dec 08:37 PM IST] health ok | YouTube quota used today 235 | GitHub minutes this month 9493
+26 Dec 08:58 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+26 Dec 08:58 PM IST] queue worked through
+26 Dec 08:58 PM IST] no upload booked yet for 28 Dec - the next video goes there
 ```
