@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 26 Dec 2026, 12:49 PM IST by the bot._
+_Updated 26 Dec 2026, 02:25 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,6 +81,7 @@ _Updated 26 Dec 2026, 12:49 PM IST by the bot._
 short_poempaduka_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_avatar_6_short1: https://youtu.be/iHDbrkqKhSs
 - short_omen_1_short1: https://youtu.be/oH004TYZi0A
 - short_promoinfinit_1_short1: https://youtu.be/01-Gty1Uc4w
 - prodweek261226: https://youtu.be/BbSO7NAgSlY
@@ -88,7 +89,6 @@ short_poempaduka_3, short_songbhajan_25, short_devotion_38, short_devotion_37, s
 - short_songbhajan_27_short1: https://youtu.be/Ptengc--fEw
 - short_hamsa_1_short1: https://youtu.be/lFZcmnIlOe4
 - short_kalki_2_short1: https://youtu.be/jYR0v98frpo
-- short_hayagriva_1_short1: https://youtu.be/iiTjngvbzPE
 
 ## Titles the bot improved
 - महाभारत का परमाणु रहस्य! ☢️ #shorts #IndianMythology #vishnu24 → **क्या महाभारत में परमाणु युद्ध हुआ था? ☢️ Vishnu 24 Avatar #shorts #vishnu24**
@@ -114,18 +114,18 @@ short_poempaduka_3, short_songbhajan_25, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 9250 (public repo: no limit)
-- YouTube quota today (Pacific): 622 / 9,800
+- GitHub minutes this month: 9344 (public repo: no limit)
+- YouTube quota today (Pacific): 17 / 9,800
 
 ## This run
 ```
-26 Dec 11:28 AM IST] health ok | YouTube quota used today 452 | GitHub minutes this month 9168
-26 Dec 12:02 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-26 Dec 12:02 PM IST] queue worked through
-26 Dec 12:02 PM IST] no upload booked yet for 28 Dec - the next video goes there
-26 Dec 12:03 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Mystery of the Blood-Red Rain - https://youtu.be/oH004TYZi0A
-26 Dec 12:39 PM IST] pictures for short_degenerati_1
-26 Dec 12:44 PM IST] render short_degenerati_1_short1
-26 Dec 12:49 PM IST] metadata short_degenerati_1
-26 Dec 12:49 PM IST] backup Short ready: Kalki Avatar: Why Humans Will Shrink To Three Feet (2/2)
+26 Dec 12:53 PM IST] health ok | YouTube quota used today 622 | GitHub minutes this month 9250
+26 Dec 01:38 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+26 Dec 01:38 PM IST] queue worked through
+26 Dec 01:38 PM IST] no upload booked yet for 28 Dec - the next video goes there
+26 Dec 01:39 PM IST] empty slot filled with a backup Short: Kalki Avatar: Bhagwan Parashuram Aur Divya Astra Rahasya - https://youtu.be/iHDbrkqKhSs
+26 Dec 02:17 PM IST] pictures for short_kalki_3
+26 Dec 02:23 PM IST] render short_kalki_3_short1
+26 Dec 02:25 PM IST] metadata short_kalki_3
+26 Dec 02:25 PM IST] backup Short ready: Kalki Avatar: Divya Ghode Devadatta Ka Rahasya (2/2)
 ```
