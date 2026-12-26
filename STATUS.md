@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 26 Dec 2026, 02:25 PM IST by the bot._
+_Updated 26 Dec 2026, 02:53 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,18 +114,13 @@ short_poempaduka_3, short_songbhajan_25, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 9344 (public repo: no limit)
-- YouTube quota today (Pacific): 17 / 9,800
+- GitHub minutes this month: 9368 (public repo: no limit)
+- YouTube quota today (Pacific): 34 / 9,800
 
 ## This run
 ```
-26 Dec 12:53 PM IST] health ok | YouTube quota used today 622 | GitHub minutes this month 9250
-26 Dec 01:38 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-26 Dec 01:38 PM IST] queue worked through
-26 Dec 01:38 PM IST] no upload booked yet for 28 Dec - the next video goes there
-26 Dec 01:39 PM IST] empty slot filled with a backup Short: Kalki Avatar: Bhagwan Parashuram Aur Divya Astra Rahasya - https://youtu.be/iHDbrkqKhSs
-26 Dec 02:17 PM IST] pictures for short_kalki_3
-26 Dec 02:23 PM IST] render short_kalki_3_short1
-26 Dec 02:25 PM IST] metadata short_kalki_3
-26 Dec 02:25 PM IST] backup Short ready: Kalki Avatar: Divya Ghode Devadatta Ka Rahasya (2/2)
+26 Dec 02:30 PM IST] health ok | YouTube quota used today 17 | GitHub minutes this month 9344
+26 Dec 02:53 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+26 Dec 02:53 PM IST] queue worked through
+26 Dec 02:53 PM IST] no upload booked yet for 28 Dec - the next video goes there
 ```
