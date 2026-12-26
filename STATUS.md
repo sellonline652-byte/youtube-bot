@@ -1,10 +1,10 @@
 # 🤖 Video bot status
-_Updated 26 Dec 2026, 05:00 AM IST by the bot._
+_Updated 26 Dec 2026, 05:43 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.87 | 10.0 |
+| Watch hours / day (28-day avg) | 0.86 | 10.0 |
 | New subscribers / day | 0.0 | 3.0 |
 | Watch hours, last 12 months (4,000 for monetization) | 339.1 | 4000 |
 
@@ -78,7 +78,7 @@ _Updated 26 Dec 2026, 05:00 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_poempaduka_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promoinfinit_1_short1: https://youtu.be/01-Gty1Uc4w
@@ -114,28 +114,13 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 9128 (public repo: no limit)
-- YouTube quota today (Pacific): 335 / 9,800
+- GitHub minutes this month: 9168 (public repo: no limit)
+- YouTube quota today (Pacific): 452 / 9,800
 
 ## This run
 ```
-26 Dec 02:52 AM IST] health ok | YouTube quota used today 134 | GitHub minutes this month 8998
-26 Dec 04:33 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-26 Dec 04:33 AM IST] pictures for short_songbhajan_27
-26 Dec 04:38 AM IST] render short_songbhajan_27_short1
-26 Dec 04:40 AM IST] metadata short_songbhajan_27
-26 Dec 04:41 AM IST] standalone Short short_songbhajan_27 uploaded: https://youtu.be/Ptengc--fEw
-26 Dec 04:41 AM IST] short_songbhajan_27 complete
-26 Dec 04:41 AM IST] queue worked through
-26 Dec 04:41 AM IST] no upload booked yet for 28 Dec - the next video goes there
-26 Dec 04:42 AM IST] render prodday261226_short1
-26 Dec 04:43 AM IST] metadata prodday261226
-26 Dec 04:43 AM IST] product Short with 3 products: https://youtu.be/vrCwa2bVHmg
-26 Dec 04:44 AM IST] render prodweek261226
-26 Dec 04:50 AM IST] metadata prodweek261226
-26 Dec 04:50 AM IST] weekly product video with 15 products: https://youtu.be/BbSO7NAgSlY
-26 Dec 04:53 AM IST] pictures for short_promoinfinit_1
-26 Dec 04:58 AM IST] render short_promoinfinit_1_short1
-26 Dec 05:00 AM IST] metadata short_promoinfinit_1
-26 Dec 05:00 AM IST] promotion Short made: promotion for the series 'अनंत शक्ति: हनुमान और अष्ट सिद्धि' - https://youtu.be/01-Gty1Uc4w (unlisted)
+26 Dec 05:04 AM IST] health ok | YouTube quota used today 335 | GitHub minutes this month 9128
+26 Dec 05:42 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+26 Dec 05:42 AM IST] queue worked through
+26 Dec 05:43 AM IST] no upload booked yet for 28 Dec - the next video goes there
 ```
