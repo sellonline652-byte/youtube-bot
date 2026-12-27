@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 27 Dec 2026, 12:33 PM IST by the bot._
+_Updated 27 Dec 2026, 03:13 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,6 +81,7 @@ _Updated 27 Dec 2026, 12:33 PM IST by the bot._
 short_songhymn_14, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_kalki_4_short1: https://youtu.be/fSNpSosAU_E
 - short_kalki_3_short1: https://youtu.be/B2W-HoP1O0Q
 - short_degenerati_1_short1: https://youtu.be/9cYZ5wn6WvQ
 - short_promoavatar_3_short1: https://youtu.be/PV6nFNpJD0w
@@ -88,7 +89,6 @@ short_songhymn_14, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 - short_poempaduka_3_short1: https://youtu.be/NfT4mjNUT7k
 - short_avatar_6_short1: https://youtu.be/iHDbrkqKhSs
 - short_omen_1_short1: https://youtu.be/oH004TYZi0A
-- short_promoinfinit_1_short1: https://youtu.be/01-Gty1Uc4w
 
 ## Titles the bot improved
 - विष्णु पुराण का खौफनाक सच: धन ही धर्म बन जाएगा 😱 #kalkiavatar | Kalki Avatar #shorts → **Kalki Avatar: क्या धन ही धर्म बनेगा? विष्णु पुराण का सच 😱 #shorts**
@@ -114,20 +114,22 @@ short_songhymn_14, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 9715 (public repo: no limit)
-- YouTube quota today (Pacific): 692 / 9,800
+- GitHub minutes this month: 9871 (public repo: no limit)
+- YouTube quota today (Pacific): 1 / 9,800
 
 ## This run
 ```
-27 Dec 11:22 AM IST] health ok | YouTube quota used today 469 | GitHub minutes this month 9639
-27 Dec 11:43 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-27 Dec 11:43 AM IST] queue worked through
-27 Dec 11:46 AM IST] no upload booked yet for 29 Dec - the next video goes there
-27 Dec 11:46 AM IST] empty slot filled with a backup Short: Kalki Avatar: Why Humans Will Shrink To Three Feet - https://youtu.be/9cYZ5wn6WvQ
-27 Dec 11:47 AM IST] empty slot filled with a backup Short: Kalki Avatar: Divya Ghode Devadatta Ka Rahasya - https://youtu.be/B2W-HoP1O0Q
-27 Dec 12:18 PM IST] pictures for short_kalki_4
-27 Dec 12:20 PM IST] render short_kalki_4_short1
-27 Dec 12:25 PM IST] metadata short_kalki_4
-27 Dec 12:25 PM IST] backup Short ready: जब विष्णु ने लिया घातक कल्कि रूप (1/2)
-27 Dec 12:29 PM IST] backup Shorts problem (the run continues): RuntimeError: short still invalid: ["bad line ['kalki_eyes', 'क्या आप जानते हैं कि कलयुग के अंत ", 'bad line [\'shambhala_birth\', "कल्कि पुराण के अनुसार, उनका ज', "bad line ['satya_yuga_paradise', 'उनका आगमन कलयुग का अंत और", "bad line ['kalki_victory', 'अपनी राय कमेंट्स में बताएं और ऐ"]
+27 Dec 12:38 PM IST] health ok | YouTube quota used today 692 | GitHub minutes this month 9715
+27 Dec 01:05 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+27 Dec 01:05 PM IST] queue worked through
+27 Dec 01:06 PM IST] no upload booked yet for 29 Dec - the next video goes there
+27 Dec 01:06 PM IST] empty slot filled with a backup Short: जब विष्णु ने लिया घातक कल्कि रूप - https://youtu.be/fSNpSosAU_E
+27 Dec 02:00 PM IST] pictures for short_prophecy_5
+27 Dec 02:09 PM IST] render short_prophecy_5_short1
+27 Dec 02:17 PM IST] metadata short_prophecy_5
+27 Dec 02:19 PM IST] backup Short ready: भविष्यवाणी: 10 निशानियाँ कल्कि अवतार की (1/2)
+27 Dec 03:04 PM IST] pictures for short_avatar_7
+27 Dec 03:09 PM IST] render short_avatar_7_short1
+27 Dec 03:13 PM IST] metadata short_avatar_7
+27 Dec 03:13 PM IST] backup Short ready: Kalki Avatar: Shambhala Nagari Ka Rahasya (भाग 1) (2/2)
 ```
