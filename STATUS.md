@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 28 Dec 2026, 03:29 AM IST by the bot._
+_Updated 28 Dec 2026, 04:11 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -78,7 +78,7 @@ _Updated 28 Dec 2026, 03:29 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_poemdevotion_6, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - prodday261228_short1: https://youtu.be/BlcpgEm7Hdo
@@ -114,22 +114,15 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 10194 (public repo: no limit)
-- YouTube quota today (Pacific): 334 / 9,800
+- GitHub minutes this month: 10233 (public repo: no limit)
+- YouTube quota today (Pacific): 351 / 9,800
 
 ## This run
 ```
-28 Dec 02:15 AM IST] health ok | YouTube quota used today 239 | GitHub minutes this month 10118
-28 Dec 03:19 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-28 Dec 03:19 AM IST] pictures for short_songhymn_14
-28 Dec 03:24 AM IST] render short_songhymn_14_short1
-28 Dec 03:26 AM IST] metadata short_songhymn_14
-28 Dec 03:27 AM IST] standalone Short short_songhymn_14 uploaded: https://youtu.be/ZxXLY619pjs
-28 Dec 03:27 AM IST] short_songhymn_14 complete
-28 Dec 03:27 AM IST] queue worked through
-28 Dec 03:27 AM IST] no upload booked yet for 30 Dec - the next video goes there
-28 Dec 03:27 AM IST] render prodday261228_short1
-28 Dec 03:29 AM IST] metadata prodday261228
-28 Dec 03:29 AM IST] product Short with 2 products: https://youtu.be/BlcpgEm7Hdo
-28 Dec 03:29 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 36037s) | gemini-3)
+28 Dec 03:34 AM IST] health ok | YouTube quota used today 334 | GitHub minutes this month 10194
+28 Dec 04:11 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 33628s) | gemini-3)
+28 Dec 04:11 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+28 Dec 04:11 AM IST] queue worked through
+28 Dec 04:11 AM IST] no upload booked yet for 30 Dec - the next video goes there
+28 Dec 04:11 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 33501s) | gemini-3)
 ```
