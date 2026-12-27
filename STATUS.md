@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 27 Dec 2026, 04:53 PM IST by the bot._
+_Updated 27 Dec 2026, 05:47 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,18 +114,13 @@ short_songhymn_14, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 9968 (public repo: no limit)
-- YouTube quota today (Pacific): 71 / 9,800
+- GitHub minutes this month: 10017 (public repo: no limit)
+- YouTube quota today (Pacific): 88 / 9,800
 
 ## This run
 ```
-27 Dec 03:18 PM IST] health ok | YouTube quota used today 1 | GitHub minutes this month 9871
-27 Dec 03:54 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-27 Dec 03:54 PM IST] queue worked through
-27 Dec 03:54 PM IST] no upload booked yet for 29 Dec - the next video goes there
-27 Dec 03:57 PM IST] empty slot filled with a backup Short: भविष्यवाणी: 10 निशानियाँ कल्कि अवतार की - https://youtu.be/kuyP7TnStEQ
-27 Dec 04:47 PM IST] pictures for short_avatar_8
-27 Dec 04:51 PM IST] render short_avatar_8_short1
-27 Dec 04:53 PM IST] metadata short_avatar_8
-27 Dec 04:53 PM IST] backup Short ready: Kalki Avatar: Simhala Dweep Aur Divya Mahayudh (भाग 1) (2/2)
+27 Dec 04:59 PM IST] health ok | YouTube quota used today 71 | GitHub minutes this month 9968
+27 Dec 05:47 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+27 Dec 05:47 PM IST] queue worked through
+27 Dec 05:47 PM IST] no upload booked yet for 29 Dec - the next video goes there
 ```
