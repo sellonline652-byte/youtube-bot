@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 28 Dec 2026, 11:42 PM IST by the bot._
+_Updated 29 Dec 2026, 01:10 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -78,17 +78,17 @@ _Updated 28 Dec 2026, 11:42 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemdevotion_6, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promodashana_1_short1: https://youtu.be/8104Jbajj34
+- prodday261229_short1: https://youtu.be/6pRMLSW_WCg
+- short_poemdevotion_6_short1: https://youtu.be/Lm_iW7zqSEA
 - short_promopromo_20_short1: https://youtu.be/rQtRzEUWFV4
 - short_avatar_8_short1: https://youtu.be/xY2VksQFEoY
 - short_avatar_7_short1: https://youtu.be/qGKHeme6OYQ
 - prodday261228_short1: https://youtu.be/BlcpgEm7Hdo
 - short_songhymn_14_short1: https://youtu.be/ZxXLY619pjs
-- short_prophecy_5_short1: https://youtu.be/kuyP7TnStEQ
-- short_kalki_4_short1: https://youtu.be/fSNpSosAU_E
-- short_kalki_3_short1: https://youtu.be/B2W-HoP1O0Q
 
 ## Titles the bot improved
 - दशानन का लंका पर राज्याभिषेक 👑 #shorts #ramayana → **दशानन का राज्याभिषेक कैसे हुआ? 👑 #shorts #ramayana #24avatar**
@@ -98,13 +98,13 @@ short_poemdevotion_6, short_songbhajan_25, short_devotion_38, short_devotion_37,
 - महादेव के एक पैर के अंगूठे ने हिला दिया रावण का घमंड 😱 #shorts #mythology → **कैसे महादेव के अंगूठे ने तोड़ा रावण का अहंकार? 🚩 #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2026-12-29: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - https://youtu.be/8104Jbajj34
 - 2026-12-28: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - https://youtu.be/rQtRzEUWFV4
 - 2026-12-27: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - https://youtu.be/PV6nFNpJD0w
 - 2026-12-26: promotion for the series 'अनंत शक्ति: हनुमान और अष्ट सिद्धि' (Valmiki  - https://youtu.be/01-Gty1Uc4w
 - 2026-12-25: promotion for the whole channel: the best of Sujay Ganguly Creations - - https://youtu.be/TPGCQD-3kQA
 - 2026-12-24: promotion for the series 'विष्णु पुराण: कलियुग महाप्रलय' (विष्णु पुराण - https://youtu.be/0Pcl8mlE73Q
 - 2026-12-23: promotion for the series 'द वेल क्रैक्स: महाप्रलय' (The Veil Cracks (E - https://youtu.be/MvDBi4GQlcs
-- 2026-12-22: promotion for the series 'बजरंगबली: रामदूत की महागाथा' (Valmiki Ramaya - https://youtu.be/KAEho4-x6tY
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,13 +114,25 @@ short_poemdevotion_6, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 10568 (public repo: no limit)
-- YouTube quota today (Pacific): 258 / 9,800
+- GitHub minutes this month: 10653 (public repo: no limit)
+- YouTube quota today (Pacific): 407 / 9,800
 
 ## This run
 ```
-28 Dec 11:07 PM IST] health ok | YouTube quota used today 90 | GitHub minutes this month 10532
-28 Dec 11:39 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-28 Dec 11:39 PM IST] queue worked through
-28 Dec 11:39 PM IST] no upload booked yet for 30 Dec - the next video goes there
+28 Dec 11:47 PM IST] health ok | YouTube quota used today 258 | GitHub minutes this month 10568
+29 Dec 12:40 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+29 Dec 12:40 AM IST] pictures for short_poemdevotion_6
+29 Dec 12:44 AM IST] render short_poemdevotion_6_short1
+29 Dec 12:48 AM IST] metadata short_poemdevotion_6
+29 Dec 12:52 AM IST] standalone Short short_poemdevotion_6 uploaded: https://youtu.be/Lm_iW7zqSEA
+29 Dec 12:52 AM IST] short_poemdevotion_6 complete
+29 Dec 12:52 AM IST] queue worked through
+29 Dec 12:52 AM IST] no upload booked yet for 31 Dec - the next video goes there
+29 Dec 12:53 AM IST] render prodday261229_short1
+29 Dec 12:59 AM IST] metadata prodday261229
+29 Dec 12:59 AM IST] product Short with 8 products: https://youtu.be/6pRMLSW_WCg
+29 Dec 01:02 AM IST] pictures for short_promodashana_1
+29 Dec 01:06 AM IST] render short_promodashana_1_short1
+29 Dec 01:10 AM IST] metadata short_promodashana_1
+29 Dec 01:10 AM IST] promotion Short made: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद - https://youtu.be/8104Jbajj34 (unlisted)
 ```
