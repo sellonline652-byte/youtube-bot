@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 28 Dec 2026, 04:11 AM IST by the bot._
+_Updated 28 Dec 2026, 12:46 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.85 | 10.0 |
-| New subscribers / day | 0.0 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.3 | 4000 |
+| Watch hours / day (28-day avg) | 0.84 | 10.0 |
+| New subscribers / day | 0.04 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.8 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -81,6 +81,7 @@ _Updated 28 Dec 2026, 04:11 AM IST by the bot._
 short_poemdevotion_6, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_avatar_7_short1: https://youtu.be/qGKHeme6OYQ
 - prodday261228_short1: https://youtu.be/BlcpgEm7Hdo
 - short_songhymn_14_short1: https://youtu.be/ZxXLY619pjs
 - short_prophecy_5_short1: https://youtu.be/kuyP7TnStEQ
@@ -88,14 +89,13 @@ short_poemdevotion_6, short_songbhajan_25, short_devotion_38, short_devotion_37,
 - short_kalki_3_short1: https://youtu.be/B2W-HoP1O0Q
 - short_degenerati_1_short1: https://youtu.be/9cYZ5wn6WvQ
 - short_promoavatar_3_short1: https://youtu.be/PV6nFNpJD0w
-- prodday261227_short1: https://youtu.be/e52yhlfLvNo
 
 ## Titles the bot improved
-- विष्णु पुराण का खौफनाक सच: धन ही धर्म बन जाएगा 😱 #kalkiavatar | Kalki Avatar #shorts → **Kalki Avatar: क्या धन ही धर्म बनेगा? विष्णु पुराण का सच 😱 #shorts**
 - दशानन का लंका पर राज्याभिषेक 👑 #shorts #ramayana → **दशानन का राज्याभिषेक कैसे हुआ? 👑 #shorts #ramayana #24avatar**
 - बिना शरीर के देखा पूरा महाभारत! 🚩 #shorts #khatushyam #mythology → **सिर्फ कटे सिर से देखा पूरा महाभारत? 🚩 #shorts #khatushyam #mythology**
 - Printable Planners, Activity Books & ChatGPT Prompts Collection → **Want Kalki Avatar & 24 Avatars Planners? 📚 Get Printable Activity Books & Prompts!**
 - नंदी का वो श्राप जिससे लंका जलकर राख हुई 😱 #shorts #mythology → **रावण की लंका क्यों जली? नंदी का भयानक श्राप 😱 #shorts**
+- महादेव के एक पैर के अंगूठे ने हिला दिया रावण का घमंड 😱 #shorts #mythology → **कैसे महादेव के अंगूठे ने तोड़ा रावण का अहंकार? 🚩 #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-27: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - https://youtu.be/PV6nFNpJD0w
@@ -114,15 +114,17 @@ short_poemdevotion_6, short_songbhajan_25, short_devotion_38, short_devotion_37,
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 10233 (public repo: no limit)
-- YouTube quota today (Pacific): 351 / 9,800
+- GitHub minutes this month: 10270 (public repo: no limit)
+- YouTube quota today (Pacific): 571 / 9,800
 
 ## This run
 ```
-28 Dec 03:34 AM IST] health ok | YouTube quota used today 334 | GitHub minutes this month 10194
-28 Dec 04:11 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 33628s) | gemini-3)
-28 Dec 04:11 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-28 Dec 04:11 AM IST] queue worked through
-28 Dec 04:11 AM IST] no upload booked yet for 30 Dec - the next video goes there
-28 Dec 04:11 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 33501s) | gemini-3)
+28 Dec 12:10 PM IST] health ok | YouTube quota used today 351 | GitHub minutes this month 10233
+28 Dec 12:16 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4522s) | gemini-3.)
+28 Dec 12:16 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+28 Dec 12:16 PM IST] queue worked through
+28 Dec 12:16 PM IST] no upload booked yet for 30 Dec - the next video goes there
+28 Dec 12:17 PM IST] empty slot filled with a backup Short: Kalki Avatar: Shambhala Nagari Ka Rahasya (भाग 1) - https://youtu.be/qGKHeme6OYQ
+28 Dec 12:17 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 4370s) | gemini-3.)
+28 Dec 12:46 PM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 2621s) | gemini-3.)
 ```
