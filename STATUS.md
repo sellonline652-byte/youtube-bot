@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 29 Dec 2026, 02:01 AM IST by the bot._
+_Updated 29 Dec 2026, 07:10 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.84 | 10.0 |
-| New subscribers / day | 0.04 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.9 | 4000 |
+| Watch hours / day (28-day avg) | 0.82 | 10.0 |
+| New subscribers / day | 0.07 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.5 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -81,6 +81,7 @@ _Updated 29 Dec 2026, 02:01 AM IST by the bot._
 short_songbhajan_28, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_avatar_9_short1: https://youtu.be/LtVYIU4v4Zo
 - short_promodashana_1_short1: https://youtu.be/8104Jbajj34
 - prodday261229_short1: https://youtu.be/6pRMLSW_WCg
 - short_poemdevotion_6_short1: https://youtu.be/Lm_iW7zqSEA
@@ -88,7 +89,6 @@ short_songbhajan_28, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - short_avatar_8_short1: https://youtu.be/xY2VksQFEoY
 - short_avatar_7_short1: https://youtu.be/qGKHeme6OYQ
 - prodday261228_short1: https://youtu.be/BlcpgEm7Hdo
-- short_songhymn_14_short1: https://youtu.be/ZxXLY619pjs
 
 ## Titles the bot improved
 - दशानन का लंका पर राज्याभिषेक 👑 #shorts #ramayana → **दशानन का राज्याभिषेक कैसे हुआ? 👑 #shorts #ramayana #24avatar**
@@ -114,13 +114,18 @@ short_songbhajan_28, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 10701 (public repo: no limit)
-- YouTube quota today (Pacific): 425 / 9,800
+- GitHub minutes this month: 10762 (public repo: no limit)
+- YouTube quota today (Pacific): 546 / 9,800
 
 ## This run
 ```
-29 Dec 01:14 AM IST] health ok | YouTube quota used today 407 | GitHub minutes this month 10653
-29 Dec 02:00 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-29 Dec 02:00 AM IST] queue worked through
-29 Dec 02:00 AM IST] no upload booked yet for 31 Dec - the next video goes there
+29 Dec 06:11 AM IST] health ok | YouTube quota used today 425 | GitHub minutes this month 10701
+29 Dec 06:24 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+29 Dec 06:24 AM IST] queue worked through
+29 Dec 06:28 AM IST] no upload booked yet for 31 Dec - the next video goes there
+29 Dec 06:29 AM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Return of Ravana (Part 1) - https://youtu.be/LtVYIU4v4Zo
+29 Dec 07:02 AM IST] pictures for short_apocalypse_5
+29 Dec 07:07 AM IST] render short_apocalypse_5_short1
+29 Dec 07:09 AM IST] metadata short_apocalypse_5
+29 Dec 07:10 AM IST] backup Short ready: Kalki Avatar: The Secret of the Final Seven Days (2/2)
 ```
