@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 29 Dec 2026, 07:10 AM IST by the bot._
+_Updated 29 Dec 2026, 07:31 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,18 +114,13 @@ short_songbhajan_28, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 10762 (public repo: no limit)
-- YouTube quota today (Pacific): 546 / 9,800
+- GitHub minutes this month: 10780 (public repo: no limit)
+- YouTube quota today (Pacific): 564 / 9,800
 
 ## This run
 ```
-29 Dec 06:11 AM IST] health ok | YouTube quota used today 425 | GitHub minutes this month 10701
-29 Dec 06:24 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-29 Dec 06:24 AM IST] queue worked through
-29 Dec 06:28 AM IST] no upload booked yet for 31 Dec - the next video goes there
-29 Dec 06:29 AM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Return of Ravana (Part 1) - https://youtu.be/LtVYIU4v4Zo
-29 Dec 07:02 AM IST] pictures for short_apocalypse_5
-29 Dec 07:07 AM IST] render short_apocalypse_5_short1
-29 Dec 07:09 AM IST] metadata short_apocalypse_5
-29 Dec 07:10 AM IST] backup Short ready: Kalki Avatar: The Secret of the Final Seven Days (2/2)
+29 Dec 07:14 AM IST] health ok | YouTube quota used today 546 | GitHub minutes this month 10762
+29 Dec 07:31 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+29 Dec 07:31 AM IST] queue worked through
+29 Dec 07:31 AM IST] no upload booked yet for 31 Dec - the next video goes there
 ```
