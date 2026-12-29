@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 29 Dec 2026, 07:31 AM IST by the bot._
+_Updated 29 Dec 2026, 02:34 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,14 +81,14 @@ _Updated 29 Dec 2026, 07:31 AM IST by the bot._
 short_songbhajan_28, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_apocalypse_5_short1: https://youtu.be/7u-eDZZqzuc
+- short_slaying_1_short1: https://youtu.be/iyiqBvUnDIE
 - short_avatar_9_short1: https://youtu.be/LtVYIU4v4Zo
 - short_promodashana_1_short1: https://youtu.be/8104Jbajj34
 - prodday261229_short1: https://youtu.be/6pRMLSW_WCg
 - short_poemdevotion_6_short1: https://youtu.be/Lm_iW7zqSEA
 - short_promopromo_20_short1: https://youtu.be/rQtRzEUWFV4
 - short_avatar_8_short1: https://youtu.be/xY2VksQFEoY
-- short_avatar_7_short1: https://youtu.be/qGKHeme6OYQ
-- prodday261228_short1: https://youtu.be/BlcpgEm7Hdo
 
 ## Titles the bot improved
 - दशानन का लंका पर राज्याभिषेक 👑 #shorts #ramayana → **दशानन का राज्याभिषेक कैसे हुआ? 👑 #shorts #ramayana #24avatar**
@@ -114,13 +114,23 @@ short_songbhajan_28, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 10780 (public repo: no limit)
-- YouTube quota today (Pacific): 564 / 9,800
+- GitHub minutes this month: 10892 (public repo: no limit)
+- YouTube quota today (Pacific): 1 / 9,800
 
 ## This run
 ```
-29 Dec 07:14 AM IST] health ok | YouTube quota used today 546 | GitHub minutes this month 10762
-29 Dec 07:31 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-29 Dec 07:31 AM IST] queue worked through
-29 Dec 07:31 AM IST] no upload booked yet for 31 Dec - the next video goes there
+29 Dec 12:44 PM IST] health ok | YouTube quota used today 564 | GitHub minutes this month 10780
+29 Dec 01:14 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+29 Dec 01:14 PM IST] queue worked through
+29 Dec 01:14 PM IST] no upload booked yet for 31 Dec - the next video goes there
+29 Dec 01:14 PM IST] empty slot filled with a backup Short: Kalki Avatar: Koka Aur Vikoka Vadh (भाग 1) - https://youtu.be/iyiqBvUnDIE
+29 Dec 01:15 PM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret of the Final Seven Days - https://youtu.be/7u-eDZZqzuc
+29 Dec 01:58 PM IST] pictures for short_sword_1
+29 Dec 02:02 PM IST] render short_sword_1_short1
+29 Dec 02:08 PM IST] metadata short_sword_1
+29 Dec 02:08 PM IST] backup Short ready: Kalki Avatar: The Mystery of the Divine Sword Ratnamaru (1/2)
+29 Dec 02:25 PM IST] pictures for short_enchantres_2
+29 Dec 02:28 PM IST] render short_enchantres_2_short1
+29 Dec 02:33 PM IST] metadata short_enchantres_2
+29 Dec 02:34 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Mohini Avatar Ka Rahasya (2/2)
 ```
