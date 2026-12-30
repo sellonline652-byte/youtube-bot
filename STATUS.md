@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 30 Dec 2026, 11:03 PM IST by the bot._
+_Updated 30 Dec 2026, 11:29 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,26 +114,13 @@ short_poemanguish_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11443 (public repo: no limit)
-- YouTube quota today (Pacific): 224 / 9,800
+- GitHub minutes this month: 11466 (public repo: no limit)
+- YouTube quota today (Pacific): 242 / 9,800
 
 ## This run
 ```
-30 Dec 08:27 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 11286
-30 Dec 09:05 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-30 Dec 09:05 PM IST] queue worked through
-30 Dec 09:05 PM IST] no upload booked yet for 01 Jan - the next video goes there
-30 Dec 09:07 PM IST] empty slot filled with a backup Short: Kalki Avatar: Kali Purush Ke Vadh Ka Rahasya - https://youtu.be/04PZ0CEfmCU
-30 Dec 10:08 PM IST] pictures for short_apocalypse_7
-30 Dec 10:13 PM IST] render short_apocalypse_7_short1
-30 Dec 10:15 PM IST] metadata short_apocalypse_7
-30 Dec 10:16 PM IST] backup Short ready: Kalki Avatar: The Secret Prophecy of Lord Shiva (1/2)
-30 Dec 10:23 PM IST] pictures for short_mythology_2
-30 Dec 10:29 PM IST] render short_mythology_2_short1
-30 Dec 10:31 PM IST] metadata short_mythology_2
-30 Dec 10:31 PM IST] backup Short ready: Kalki Avatar: Queen Padmavati Aur Divya Swayamvar Ka Rahasya (2/2)
-30 Dec 10:53 PM IST] pictures for short_promoepic_11
-30 Dec 10:58 PM IST] render short_promoepic_11_short1
-30 Dec 11:00 PM IST] metadata short_promoepic_11
-30 Dec 11:01 PM IST] promotion Short made: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Va - https://youtu.be/uLdyyspviKM (unlisted)
+30 Dec 11:08 PM IST] health ok | YouTube quota used today 224 | GitHub minutes this month 11443
+30 Dec 11:29 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+30 Dec 11:29 PM IST] queue worked through
+30 Dec 11:29 PM IST] no upload booked yet for 01 Jan - the next video goes there
 ```
