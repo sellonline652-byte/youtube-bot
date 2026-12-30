@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 30 Dec 2026, 05:12 AM IST by the bot._
+_Updated 30 Dec 2026, 05:55 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.83 | 10.0 |
+| Watch hours / day (28-day avg) | 0.79 | 10.0 |
 | New subscribers / day | 0.07 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 338.6 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.5 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,7 +78,7 @@ _Updated 30 Dec 2026, 05:12 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_poemanguish_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - prodday261230_short1: https://youtu.be/bqyrdtBp8bk
@@ -91,11 +91,11 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - prodday261229_short1: https://youtu.be/6pRMLSW_WCg
 
 ## Titles the bot improved
-- दशानन का लंका पर राज्याभिषेक 👑 #shorts #ramayana → **दशानन का राज्याभिषेक कैसे हुआ? 👑 #shorts #ramayana #24avatar**
-- बिना शरीर के देखा पूरा महाभारत! 🚩 #shorts #khatushyam #mythology → **सिर्फ कटे सिर से देखा पूरा महाभारत? 🚩 #shorts #khatushyam #mythology**
 - Printable Planners, Activity Books & ChatGPT Prompts Collection → **Want Kalki Avatar & 24 Avatars Planners? 📚 Get Printable Activity Books & Prompts!**
 - नंदी का वो श्राप जिससे लंका जलकर राख हुई 😱 #shorts #mythology → **रावण की लंका क्यों जली? नंदी का भयानक श्राप 😱 #shorts**
 - महादेव के एक पैर के अंगूठे ने हिला दिया रावण का घमंड 😱 #shorts #mythology → **कैसे महादेव के अंगूठे ने तोड़ा रावण का अहंकार? 🚩 #shorts**
+- Digital Planners, AI Prompts & Kids Activity Books Printable PDF Guide #shorts → **Who are the 24 Avatars of Lord Vishnu? Kalki Avatar Explained 🔱 #shorts**
+- Helpful Printable Guides, Planners & Activity Books #shorts → **Who are the 24 Avatars of Lord Vishnu? Kalki is next! 🙏 #shorts**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-29: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - https://youtu.be/8104Jbajj34
@@ -114,22 +114,15 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11186 (public repo: no limit)
-- YouTube quota today (Pacific): 290 / 9,800
+- GitHub minutes this month: 11225 (public repo: no limit)
+- YouTube quota today (Pacific): 408 / 9,800
 
 ## This run
 ```
-30 Dec 03:46 AM IST] health ok | YouTube quota used today 194 | GitHub minutes this month 11099
-30 Dec 05:04 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-30 Dec 05:04 AM IST] pictures for short_songbhajan_28
-30 Dec 05:08 AM IST] render short_songbhajan_28_short1
-30 Dec 05:10 AM IST] metadata short_songbhajan_28
-30 Dec 05:10 AM IST] standalone Short short_songbhajan_28 uploaded: https://youtu.be/QIZKjhOIMWg
-30 Dec 05:10 AM IST] short_songbhajan_28 complete
-30 Dec 05:10 AM IST] queue worked through
-30 Dec 05:10 AM IST] no upload booked yet for 01 Jan - the next video goes there
-30 Dec 05:11 AM IST] render prodday261230_short1
-30 Dec 05:12 AM IST] metadata prodday261230
-30 Dec 05:12 AM IST] product Short with 2 products: https://youtu.be/bqyrdtBp8bk
-30 Dec 05:12 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.7-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 29854s) | gemini-3)
+30 Dec 05:17 AM IST] health ok | YouTube quota used today 290 | GitHub minutes this month 11186
+30 Dec 05:49 AM IST] writer: waiting for Gemini's free limit (gemini-3.7-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 27741s) | gemini-3)
+30 Dec 05:49 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+30 Dec 05:49 AM IST] queue worked through
+30 Dec 05:55 AM IST] no upload booked yet for 01 Jan - the next video goes there
+30 Dec 05:55 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.7-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 27282s) | gemini-3)
 ```
