@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 30 Dec 2026, 05:55 AM IST by the bot._
+_Updated 30 Dec 2026, 01:02 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,6 +81,7 @@ _Updated 30 Dec 2026, 05:55 AM IST by the bot._
 short_poemanguish_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_enchantres_2_short1: https://youtu.be/wlAaNC-h5mo
 - prodday261230_short1: https://youtu.be/bqyrdtBp8bk
 - short_songbhajan_28_short1: https://youtu.be/QIZKjhOIMWg
 - short_sword_1_short1: https://youtu.be/3c34Hw6W2Vo
@@ -88,7 +89,6 @@ short_poemanguish_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 - short_slaying_1_short1: https://youtu.be/iyiqBvUnDIE
 - short_avatar_9_short1: https://youtu.be/LtVYIU4v4Zo
 - short_promodashana_1_short1: https://youtu.be/8104Jbajj34
-- prodday261229_short1: https://youtu.be/6pRMLSW_WCg
 
 ## Titles the bot improved
 - Printable Planners, Activity Books & ChatGPT Prompts Collection → **Want Kalki Avatar & 24 Avatars Planners? 📚 Get Printable Activity Books & Prompts!**
@@ -114,15 +114,17 @@ short_poemanguish_3, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11225 (public repo: no limit)
-- YouTube quota today (Pacific): 408 / 9,800
+- GitHub minutes this month: 11286 (public repo: no limit)
+- YouTube quota today (Pacific): 529 / 9,800
 
 ## This run
 ```
-30 Dec 05:17 AM IST] health ok | YouTube quota used today 290 | GitHub minutes this month 11186
-30 Dec 05:49 AM IST] writer: waiting for Gemini's free limit (gemini-3.7-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 27741s) | gemini-3)
-30 Dec 05:49 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-30 Dec 05:49 AM IST] queue worked through
-30 Dec 05:55 AM IST] no upload booked yet for 01 Jan - the next video goes there
-30 Dec 05:55 AM IST] promotion Short: waiting for Gemini's free limit (gemini-3.7-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 27282s) | gemini-3)
+30 Dec 12:03 PM IST] health ok | YouTube quota used today 408 | GitHub minutes this month 11225
+30 Dec 12:03 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 5171s) | gemini-3.)
+30 Dec 12:03 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+30 Dec 12:03 PM IST] queue worked through
+30 Dec 12:04 PM IST] no upload booked yet for 01 Jan - the next video goes there
+30 Dec 12:04 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Mohini Avatar Ka Rahasya - https://youtu.be/wlAaNC-h5mo
+30 Dec 12:33 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 3386s) | gemini-3.)
+30 Dec 01:02 PM IST] promotion Short: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 1629s) | gemini-3.)
 ```
