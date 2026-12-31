@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 31 Dec 2026, 07:51 AM IST by the bot._
+_Updated 31 Dec 2026, 08:12 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,19 +114,13 @@ short_songsavior_2, short_songbhajan_25, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11713 (public repo: no limit)
-- YouTube quota today (Pacific): 461 / 9,800
+- GitHub minutes this month: 11729 (public repo: no limit)
+- YouTube quota today (Pacific): 479 / 9,800
 
 ## This run
 ```
-31 Dec 06:04 AM IST] health ok | YouTube quota used today 340 | GitHub minutes this month 11604
-31 Dec 07:37 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 21264s))
-31 Dec 07:37 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-31 Dec 07:37 AM IST] queue worked through
-31 Dec 07:38 AM IST] no upload booked yet for 02 Jan - the next video goes there
-31 Dec 07:38 AM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Prophecy of Lord Shiva - https://youtu.be/SEm1lPsaNDk
-31 Dec 07:41 AM IST] pictures for short_mythology_3
-31 Dec 07:45 AM IST] render short_mythology_3_short1
-31 Dec 07:51 AM IST] metadata short_mythology_3
-31 Dec 07:51 AM IST] backup Short ready: Kalki Avatar: Ashwatthama Se Divya Mulaqat Ka Rahasya (2/2)
+31 Dec 07:58 AM IST] health ok | YouTube quota used today 461 | GitHub minutes this month 11713
+31 Dec 08:11 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+31 Dec 08:11 AM IST] queue worked through
+31 Dec 08:12 AM IST] no upload booked yet for 02 Jan - the next video goes there
 ```
