@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 31 Dec 2026, 05:57 AM IST by the bot._
+_Updated 31 Dec 2026, 07:51 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.81 | 10.0 |
-| New subscribers / day | 0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.0 | 4000 |
+| Watch hours / day (28-day avg) | 0.63 | 10.0 |
+| New subscribers / day | 0.14 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 338.6 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,9 +78,10 @@ _Updated 31 Dec 2026, 05:57 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songsavior_2, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_apocalypse_7_short1: https://youtu.be/SEm1lPsaNDk
 - short_promohanuman_2_short1: https://youtu.be/eN_N-tTq8r4
 - prodday261231_short1: https://youtu.be/Oy_MCqploY0
 - short_poemanguish_3_short1: https://youtu.be/IcPFFbBhfpo
@@ -88,14 +89,13 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_apocalypse_6_short1: https://youtu.be/04PZ0CEfmCU
 - short_enchantres_2_short1: https://youtu.be/wlAaNC-h5mo
 - prodday261230_short1: https://youtu.be/bqyrdtBp8bk
-- short_songbhajan_28_short1: https://youtu.be/QIZKjhOIMWg
 
 ## Titles the bot improved
-- Printable Planners, Activity Books & ChatGPT Prompts Collection → **Want Kalki Avatar & 24 Avatars Planners? 📚 Get Printable Activity Books & Prompts!**
 - नंदी का वो श्राप जिससे लंका जलकर राख हुई 😱 #shorts #mythology → **रावण की लंका क्यों जली? नंदी का भयानक श्राप 😱 #shorts**
 - महादेव के एक पैर के अंगूठे ने हिला दिया रावण का घमंड 😱 #shorts #mythology → **कैसे महादेव के अंगूठे ने तोड़ा रावण का अहंकार? 🚩 #shorts**
 - Digital Planners, AI Prompts & Kids Activity Books Printable PDF Guide #shorts → **Who are the 24 Avatars of Lord Vishnu? Kalki Avatar Explained 🔱 #shorts**
 - Helpful Printable Guides, Planners & Activity Books #shorts → **Who are the 24 Avatars of Lord Vishnu? Kalki is next! 🙏 #shorts**
+- This week's 15 printable PDFs | kids worksheets, planners, journals → **Ready to learn the 24 Avatars of Lord Vishnu? 🕉️ 15 Printable PDFs & Worksheets**
 
 ## Promotion Shorts (unlisted, for paid ads)
 - 2026-12-31: promotion for the series 'श्री हनुमान: दिव्य उत्पत्ति और अमर गाथा' (वा - https://youtu.be/eN_N-tTq8r4
@@ -114,25 +114,19 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11604 (public repo: no limit)
-- YouTube quota today (Pacific): 340 / 9,800
+- GitHub minutes this month: 11713 (public repo: no limit)
+- YouTube quota today (Pacific): 461 / 9,800
 
 ## This run
 ```
-31 Dec 03:40 AM IST] health ok | YouTube quota used today 242 | GitHub minutes this month 11466
-31 Dec 05:22 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-31 Dec 05:22 AM IST] pictures for short_poemanguish_3
-31 Dec 05:25 AM IST] render short_poemanguish_3_short1
-31 Dec 05:28 AM IST] metadata short_poemanguish_3
-31 Dec 05:29 AM IST] standalone Short short_poemanguish_3 uploaded: https://youtu.be/IcPFFbBhfpo
-31 Dec 05:29 AM IST] short_poemanguish_3 complete
-31 Dec 05:29 AM IST] queue worked through
-31 Dec 05:29 AM IST] no upload booked yet for 02 Jan - the next video goes there
-31 Dec 05:29 AM IST] render prodday261231_short1
-31 Dec 05:34 AM IST] metadata prodday261231
-31 Dec 05:34 AM IST] product Short with 9 products: https://youtu.be/Oy_MCqploY0
-31 Dec 05:50 AM IST] pictures for short_promohanuman_2
-31 Dec 05:54 AM IST] render short_promohanuman_2_short1
-31 Dec 05:56 AM IST] metadata short_promohanuman_2
-31 Dec 05:57 AM IST] promotion Short made: promotion for the series 'श्री हनुमान: दिव्य उत्पत्ति और अमर - https://youtu.be/eN_N-tTq8r4 (unlisted)
+31 Dec 06:04 AM IST] health ok | YouTube quota used today 340 | GitHub minutes this month 11604
+31 Dec 07:37 AM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 21264s))
+31 Dec 07:37 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+31 Dec 07:37 AM IST] queue worked through
+31 Dec 07:38 AM IST] no upload booked yet for 02 Jan - the next video goes there
+31 Dec 07:38 AM IST] empty slot filled with a backup Short: Kalki Avatar: The Secret Prophecy of Lord Shiva - https://youtu.be/SEm1lPsaNDk
+31 Dec 07:41 AM IST] pictures for short_mythology_3
+31 Dec 07:45 AM IST] render short_mythology_3_short1
+31 Dec 07:51 AM IST] metadata short_mythology_3
+31 Dec 07:51 AM IST] backup Short ready: Kalki Avatar: Ashwatthama Se Divya Mulaqat Ka Rahasya (2/2)
 ```
