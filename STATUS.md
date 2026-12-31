@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 31 Dec 2026, 10:14 PM IST by the bot._
+_Updated 31 Dec 2026, 10:53 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,26 +114,13 @@ short_songsavior_2, short_songbhajan_25, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11863 (public repo: no limit)
-- YouTube quota today (Pacific): 124 / 9,800
+- GitHub minutes this month: 11898 (public repo: no limit)
+- YouTube quota today (Pacific): 142 / 9,800
 
 ## This run
 ```
-31 Dec 08:41 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 11768
-31 Dec 09:04 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-31 Dec 09:04 PM IST] queue worked through
-31 Dec 09:04 PM IST] no upload booked yet for 02 Jan - the next video goes there
-31 Dec 09:05 PM IST] empty slot filled with a backup Short: Kalki Avatar: Ashwatthama Se Divya Mulaqat Ka Rahasya - https://youtu.be/AWOBcPbNYS0
-31 Dec 09:42 PM IST] pictures for short_avatars_2
-31 Dec 09:46 PM IST] render short_avatars_2_short1
-31 Dec 09:50 PM IST] metadata short_avatars_2
-31 Dec 09:52 PM IST] empty slot filled with a trending Short: Bhagwan Ke 24 Avtaron Ke Naam Aur Unka Rahasya - https://youtu.be/WlNIzBHX8sw
-31 Dec 09:55 PM IST] pictures for short_prithu_1
-31 Dec 10:00 PM IST] render short_prithu_1_short1
-31 Dec 10:02 PM IST] metadata short_prithu_1
-31 Dec 10:02 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Prithu Avatar Ka Rahasya (1/2)
-31 Dec 10:08 PM IST] pictures for short_boar_2
-31 Dec 10:13 PM IST] render short_boar_2_short1
-31 Dec 10:14 PM IST] metadata short_boar_2
-31 Dec 10:14 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Varaha Avatar Ka Rahasya (2/2)
+31 Dec 10:20 PM IST] health ok | YouTube quota used today 124 | GitHub minutes this month 11863
+31 Dec 10:52 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+31 Dec 10:52 PM IST] queue worked through
+31 Dec 10:52 PM IST] no upload booked yet for 02 Jan - the next video goes there
 ```
