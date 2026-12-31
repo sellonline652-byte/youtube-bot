@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 31 Dec 2026, 12:35 PM IST by the bot._
+_Updated 31 Dec 2026, 10:14 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,14 +81,14 @@ _Updated 31 Dec 2026, 12:35 PM IST by the bot._
 short_songsavior_2, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_avatars_2_short1: https://youtu.be/WlNIzBHX8sw
+- short_mythology_3_short1: https://youtu.be/AWOBcPbNYS0
 - short_mythology_2_short1: https://youtu.be/e0CJj3fVmHk
 - short_apocalypse_7_short1: https://youtu.be/SEm1lPsaNDk
 - short_promohanuman_2_short1: https://youtu.be/eN_N-tTq8r4
 - prodday261231_short1: https://youtu.be/Oy_MCqploY0
 - short_poemanguish_3_short1: https://youtu.be/IcPFFbBhfpo
 - short_promoepic_11_short1: https://youtu.be/uLdyyspviKM
-- short_apocalypse_6_short1: https://youtu.be/04PZ0CEfmCU
-- short_enchantres_2_short1: https://youtu.be/wlAaNC-h5mo
 
 ## Titles the bot improved
 - नंदी का वो श्राप जिससे लंका जलकर राख हुई 😱 #shorts #mythology → **रावण की लंका क्यों जली? नंदी का भयानक श्राप 😱 #shorts**
@@ -114,16 +114,26 @@ short_songsavior_2, short_songbhajan_25, short_devotion_38, short_devotion_37, s
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11768 (public repo: no limit)
-- YouTube quota today (Pacific): 650 / 9,800
+- GitHub minutes this month: 11863 (public repo: no limit)
+- YouTube quota today (Pacific): 124 / 9,800
 
 ## This run
 ```
-31 Dec 11:58 AM IST] health ok | YouTube quota used today 479 | GitHub minutes this month 11729
-31 Dec 12:05 PM IST] writer: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 5198s) | gemini-3.)
-31 Dec 12:05 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-31 Dec 12:05 PM IST] queue worked through
-31 Dec 12:05 PM IST] no upload booked yet for 02 Jan - the next video goes there
-31 Dec 12:05 PM IST] empty slot filled with a backup Short: Kalki Avatar: Queen Padmavati Aur Divya Swayamvar Ka Rahasya - https://youtu.be/e0CJj3fVmHk
-31 Dec 12:35 PM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.8-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 3289s) | gemini-3.)
+31 Dec 08:41 PM IST] health ok | YouTube quota used today 0 | GitHub minutes this month 11768
+31 Dec 09:04 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+31 Dec 09:04 PM IST] queue worked through
+31 Dec 09:04 PM IST] no upload booked yet for 02 Jan - the next video goes there
+31 Dec 09:05 PM IST] empty slot filled with a backup Short: Kalki Avatar: Ashwatthama Se Divya Mulaqat Ka Rahasya - https://youtu.be/AWOBcPbNYS0
+31 Dec 09:42 PM IST] pictures for short_avatars_2
+31 Dec 09:46 PM IST] render short_avatars_2_short1
+31 Dec 09:50 PM IST] metadata short_avatars_2
+31 Dec 09:52 PM IST] empty slot filled with a trending Short: Bhagwan Ke 24 Avtaron Ke Naam Aur Unka Rahasya - https://youtu.be/WlNIzBHX8sw
+31 Dec 09:55 PM IST] pictures for short_prithu_1
+31 Dec 10:00 PM IST] render short_prithu_1_short1
+31 Dec 10:02 PM IST] metadata short_prithu_1
+31 Dec 10:02 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Prithu Avatar Ka Rahasya (1/2)
+31 Dec 10:08 PM IST] pictures for short_boar_2
+31 Dec 10:13 PM IST] render short_boar_2_short1
+31 Dec 10:14 PM IST] metadata short_boar_2
+31 Dec 10:14 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Varaha Avatar Ka Rahasya (2/2)
 ```
