@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 01 Jan 2027, 03:09 PM IST by the bot._
+_Updated 01 Jan 2027, 03:58 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,18 +114,13 @@ short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 233 (public repo: no limit)
-- YouTube quota today (Pacific): 22 / 9,800
+- GitHub minutes this month: 277 (public repo: no limit)
+- YouTube quota today (Pacific): 40 / 9,800
 
 ## This run
 ```
-01 Jan 02:12 PM IST] health ok | YouTube quota used today 1 | GitHub minutes this month 174
-01 Jan 02:28 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-01 Jan 02:28 PM IST] queue worked through
-01 Jan 02:28 PM IST] no upload booked yet for 03 Jan - the next video goes there
-01 Jan 02:29 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Varaha Avatar Ka Rahasya - https://youtu.be/TsEW15yuJTc
-01 Jan 03:02 PM IST] pictures for short_samkhya_1
-01 Jan 03:06 PM IST] render short_samkhya_1_short1
-01 Jan 03:09 PM IST] metadata short_samkhya_1
-01 Jan 03:09 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Kapila Avatar Ka Rahasya (2/2)
+01 Jan 03:15 PM IST] health ok | YouTube quota used today 22 | GitHub minutes this month 233
+01 Jan 03:58 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+01 Jan 03:58 PM IST] queue worked through
+01 Jan 03:58 PM IST] no upload booked yet for 03 Jan - the next video goes there
 ```
