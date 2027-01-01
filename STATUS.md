@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 01 Jan 2027, 02:07 PM IST by the bot._
+_Updated 01 Jan 2027, 03:09 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -81,6 +81,7 @@ _Updated 01 Jan 2027, 02:07 PM IST by the bot._
 short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_boar_2_short1: https://youtu.be/TsEW15yuJTc
 - short_prithu_1_short1: https://youtu.be/EMy6ATnNlNc
 - short_promoshakti_1_short1: https://youtu.be/aI3gF9DQ7ao
 - prodday270101_short1: https://youtu.be/tbsYOqEfEz4
@@ -88,7 +89,6 @@ short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 - short_avatars_2_short1: https://youtu.be/WlNIzBHX8sw
 - short_mythology_3_short1: https://youtu.be/AWOBcPbNYS0
 - short_mythology_2_short1: https://youtu.be/e0CJj3fVmHk
-- short_apocalypse_7_short1: https://youtu.be/SEm1lPsaNDk
 
 ## Titles the bot improved
 - नंदी का वो श्राप जिससे लंका जलकर राख हुई 😱 #shorts #mythology → **रावण की लंका क्यों जली? नंदी का भयानक श्राप 😱 #shorts**
@@ -114,18 +114,18 @@ short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 174 (public repo: no limit)
-- YouTube quota today (Pacific): 1 / 9,800
+- GitHub minutes this month: 233 (public repo: no limit)
+- YouTube quota today (Pacific): 22 / 9,800
 
 ## This run
 ```
-01 Jan 12:31 PM IST] health ok | YouTube quota used today 359 | GitHub minutes this month 77
-01 Jan 12:56 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-01 Jan 12:56 PM IST] queue worked through
-01 Jan 12:56 PM IST] no upload booked yet for 03 Jan - the next video goes there
-01 Jan 12:57 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Prithu Avatar Ka Rahasya - https://youtu.be/EMy6ATnNlNc
-01 Jan 01:59 PM IST] pictures for short_avatar_10
-01 Jan 02:04 PM IST] render short_avatar_10_short1
-01 Jan 02:06 PM IST] metadata short_avatar_10
-01 Jan 02:07 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Nar Narayana Avatar Ka Rahasya (2/2)
+01 Jan 02:12 PM IST] health ok | YouTube quota used today 1 | GitHub minutes this month 174
+01 Jan 02:28 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+01 Jan 02:28 PM IST] queue worked through
+01 Jan 02:28 PM IST] no upload booked yet for 03 Jan - the next video goes there
+01 Jan 02:29 PM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Varaha Avatar Ka Rahasya - https://youtu.be/TsEW15yuJTc
+01 Jan 03:02 PM IST] pictures for short_samkhya_1
+01 Jan 03:06 PM IST] render short_samkhya_1_short1
+01 Jan 03:09 PM IST] metadata short_samkhya_1
+01 Jan 03:09 PM IST] backup Short ready: Bhagwan Vishnu Ke 24 Avatar: Kapila Avatar Ka Rahasya (2/2)
 ```
