@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 01 Jan 2027, 04:49 AM IST by the bot._
+_Updated 01 Jan 2027, 06:02 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.66 | 10.0 |
-| New subscribers / day | 0.14 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.4 | 4000 |
+| Watch hours / day (28-day avg) | 0.41 | 10.0 |
+| New subscribers / day | 0.11 | 3.0 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.1 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,7 +78,7 @@ _Updated 01 Jan 2027, 04:49 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
 - short_promoshakti_1_short1: https://youtu.be/aI3gF9DQ7ao
@@ -114,25 +114,13 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 11983 (public repo: no limit)
-- YouTube quota today (Pacific): 241 / 9,800
+- GitHub minutes this month: 77 (public repo: no limit)
+- YouTube quota today (Pacific): 359 / 9,800
 
 ## This run
 ```
-01 Jan 03:26 AM IST] health ok | YouTube quota used today 142 | GitHub minutes this month 11898
-01 Jan 04:33 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-01 Jan 04:33 AM IST] pictures for short_songsavior_2
-01 Jan 04:37 AM IST] render short_songsavior_2_short1
-01 Jan 04:38 AM IST] metadata short_songsavior_2
-01 Jan 04:38 AM IST] standalone Short short_songsavior_2 uploaded: https://youtu.be/wq0iLMGO_9w
-01 Jan 04:38 AM IST] short_songsavior_2 complete
-01 Jan 04:38 AM IST] queue worked through
-01 Jan 04:38 AM IST] no upload booked yet for 03 Jan - the next video goes there
-01 Jan 04:39 AM IST] render prodday270101_short1
-01 Jan 04:41 AM IST] metadata prodday270101
-01 Jan 04:41 AM IST] product Short with 9 products: https://youtu.be/tbsYOqEfEz4
-01 Jan 04:43 AM IST] pictures for short_promoshakti_1
-01 Jan 04:47 AM IST] render short_promoshakti_1_short1
-01 Jan 04:48 AM IST] metadata short_promoshakti_1
-01 Jan 04:49 AM IST] promotion Short made: promotion for the series 'श्री हनुमान: सनातन शक्ति और अमर गा - https://youtu.be/aI3gF9DQ7ao (unlisted)
+01 Jan 04:55 AM IST] health ok | YouTube quota used today 241 | GitHub minutes this month 11983
+01 Jan 05:34 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+01 Jan 05:34 AM IST] queue worked through
+01 Jan 05:34 AM IST] no upload booked yet for 03 Jan - the next video goes there
 ```
