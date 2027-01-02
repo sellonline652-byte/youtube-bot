@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 02 Jan 2027, 05:29 AM IST by the bot._
+_Updated 02 Jan 2027, 06:21 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.42 | 10.0 |
+| Watch hours / day (28-day avg) | 0.34 | 10.0 |
 | New subscribers / day | 0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.4 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.1 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,9 +78,10 @@ _Updated 02 Jan 2027, 05:29 AM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_29, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_avatar_10_short1: https://youtu.be/DGA7t2cAcRs
 - short_promoimmorta_1_short1: https://youtu.be/JJvPnfe5Des
 - prodday270102_short1: https://youtu.be/FuAZ0jdeE60
 - short_poemexile_3_short1: https://youtu.be/LykhrToeYDQ
@@ -88,7 +89,6 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 - short_prithu_1_short1: https://youtu.be/EMy6ATnNlNc
 - short_promoshakti_1_short1: https://youtu.be/aI3gF9DQ7ao
 - prodday270101_short1: https://youtu.be/tbsYOqEfEz4
-- short_songsavior_2_short1: https://youtu.be/wq0iLMGO_9w
 
 ## Titles the bot improved
 - नंदी का वो श्राप जिससे लंका जलकर राख हुई 😱 #shorts #mythology → **रावण की लंका क्यों जली? नंदी का भयानक श्राप 😱 #shorts**
@@ -114,25 +114,16 @@ short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 465 (public repo: no limit)
-- YouTube quota today (Pacific): 392 / 9,800
+- GitHub minutes this month: 512 (public repo: no limit)
+- YouTube quota today (Pacific): 513 / 9,800
 
 ## This run
 ```
-02 Jan 03:48 AM IST] health ok | YouTube quota used today 294 | GitHub minutes this month 363
-02 Jan 05:10 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-02 Jan 05:10 AM IST] pictures for short_poemexile_3
-02 Jan 05:15 AM IST] render short_poemexile_3_short1
-02 Jan 05:19 AM IST] metadata short_poemexile_3
-02 Jan 05:19 AM IST] standalone Short short_poemexile_3 uploaded: https://youtu.be/LykhrToeYDQ
-02 Jan 05:19 AM IST] short_poemexile_3 complete
-02 Jan 05:19 AM IST] queue worked through
-02 Jan 05:19 AM IST] no upload booked yet for 04 Jan - the next video goes there
-02 Jan 05:19 AM IST] render prodday270102_short1
-02 Jan 05:21 AM IST] metadata prodday270102
-02 Jan 05:21 AM IST] product Short with 2 products: https://youtu.be/FuAZ0jdeE60
-02 Jan 05:22 AM IST] pictures for short_promoimmorta_1
-02 Jan 05:25 AM IST] render short_promoimmorta_1_short1
-02 Jan 05:28 AM IST] metadata short_promoimmorta_1
-02 Jan 05:28 AM IST] promotion Short made: promotion for the series 'श्री हनुमान: दिव्य अवतार से शाश्वत - https://youtu.be/JJvPnfe5Des (unlisted)
+02 Jan 05:35 AM IST] health ok | YouTube quota used today 392 | GitHub minutes this month 465
+02 Jan 06:17 AM IST] writer: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 26083s) | gemini-3)
+02 Jan 06:17 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+02 Jan 06:17 AM IST] queue worked through
+02 Jan 06:17 AM IST] no upload booked yet for 04 Jan - the next video goes there
+02 Jan 06:21 AM IST] empty slot filled with a backup Short: Bhagwan Vishnu Ke 24 Avatar: Nar Narayana Avatar Ka Rahasya - https://youtu.be/DGA7t2cAcRs
+02 Jan 06:21 AM IST] backup Shorts: waiting for Gemini's free limit (gemini-3.6-flash: 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier (retry in 25725s) | gemini-3)
 ```
