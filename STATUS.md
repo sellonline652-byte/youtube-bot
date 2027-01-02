@@ -1,12 +1,12 @@
 # 🤖 Video bot status
-_Updated 01 Jan 2027, 10:47 PM IST by the bot._
+_Updated 02 Jan 2027, 05:29 AM IST by the bot._
 
 ## Targets
 | | Now | Target |
 |---|---|---|
-| Watch hours / day (28-day avg) | 0.41 | 10.0 |
+| Watch hours / day (28-day avg) | 0.42 | 10.0 |
 | New subscribers / day | 0.11 | 3.0 |
-| Watch hours, last 12 months (4,000 for monetization) | 339.1 | 4000 |
+| Watch hours, last 12 months (4,000 for monetization) | 339.4 | 4000 |
 
 ## Series
 | Series | Language | Channel | Status | Written | Movie |
@@ -78,17 +78,17 @@ _Updated 01 Jan 2027, 10:47 PM IST by the bot._
 | विष्णु पुराण: कलियुग महाप्रलय | hi | main | done | 10/10 | ✅ |
 
 ## Queue (next to make)
-short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
+short_songbhajan_25, short_devotion_38, short_devotion_37, short_devotion_36, short_devotion_35, short_devotion_34, short_devotion_33, short_devotion_32, short_devotion_31, short_devotion_30, short_devotion_29
 
 ## Latest uploads
+- short_promoimmorta_1_short1: https://youtu.be/JJvPnfe5Des
+- prodday270102_short1: https://youtu.be/FuAZ0jdeE60
+- short_poemexile_3_short1: https://youtu.be/LykhrToeYDQ
 - short_boar_2_short1: https://youtu.be/TsEW15yuJTc
 - short_prithu_1_short1: https://youtu.be/EMy6ATnNlNc
 - short_promoshakti_1_short1: https://youtu.be/aI3gF9DQ7ao
 - prodday270101_short1: https://youtu.be/tbsYOqEfEz4
 - short_songsavior_2_short1: https://youtu.be/wq0iLMGO_9w
-- short_avatars_2_short1: https://youtu.be/WlNIzBHX8sw
-- short_mythology_3_short1: https://youtu.be/AWOBcPbNYS0
-- short_mythology_2_short1: https://youtu.be/e0CJj3fVmHk
 
 ## Titles the bot improved
 - नंदी का वो श्राप जिससे लंका जलकर राख हुई 😱 #shorts #mythology → **रावण की लंका क्यों जली? नंदी का भयानक श्राप 😱 #shorts**
@@ -98,13 +98,13 @@ short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 - This week's 15 printable PDFs | kids worksheets, planners, journals → **Ready to learn the 24 Avatars of Lord Vishnu? 🕉️ 15 Printable PDFs & Worksheets**
 
 ## Promotion Shorts (unlisted, for paid ads)
+- 2027-01-02: promotion for the series 'श्री हनुमान: दिव्य अवतार से शाश्वत चिरंजीवी  - https://youtu.be/JJvPnfe5Des
 - 2027-01-01: promotion for the series 'श्री हनुमान: सनातन शक्ति और अमर गाथा' (Valmi - https://youtu.be/aI3gF9DQ7ao
 - 2026-12-31: promotion for the series 'श्री हनुमान: दिव्य उत्पत्ति और अमर गाथा' (वा - https://youtu.be/eN_N-tTq8r4
 - 2026-12-30: promotion for the series 'दशानन और मर्यादा: रावण का अंत' (Valmiki Rama - https://youtu.be/uLdyyspviKM
 - 2026-12-29: promotion for the series 'दशानन: मर्यादा और अहंकार का महायुद्ध' (Valmi - https://youtu.be/8104Jbajj34
 - 2026-12-28: promotion for the series 'दशानन: लंकापति का उदय और पतन' (Valmiki Ramay - https://youtu.be/rQtRzEUWFV4
 - 2026-12-27: promotion for the series 'ब्रह्मांडीय महायुद्ध: 24 अवतारों की गाथा' (श - https://youtu.be/PV6nFNpJD0w
-- 2026-12-26: promotion for the series 'अनंत शक्ति: हनुमान और अष्ट सिद्धि' (Valmiki  - https://youtu.be/01-Gty1Uc4w
 
 ## Sponsorship outreach (weekly)
 - 2026-10-26: 1 new companies stored (not emailed - growing first), 1 stored in total
@@ -114,13 +114,25 @@ short_poemexile_3, short_songbhajan_25, short_devotion_38, short_devotion_37, sh
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 363 (public repo: no limit)
-- YouTube quota today (Pacific): 294 / 9,800
+- GitHub minutes this month: 465 (public repo: no limit)
+- YouTube quota today (Pacific): 392 / 9,800
 
 ## This run
 ```
-01 Jan 10:17 PM IST] health ok | YouTube quota used today 276 | GitHub minutes this month 332
-01 Jan 10:46 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-01 Jan 10:46 PM IST] queue worked through
-01 Jan 10:47 PM IST] no upload booked yet for 03 Jan - the next video goes there
+02 Jan 03:48 AM IST] health ok | YouTube quota used today 294 | GitHub minutes this month 363
+02 Jan 05:10 AM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+02 Jan 05:10 AM IST] pictures for short_poemexile_3
+02 Jan 05:15 AM IST] render short_poemexile_3_short1
+02 Jan 05:19 AM IST] metadata short_poemexile_3
+02 Jan 05:19 AM IST] standalone Short short_poemexile_3 uploaded: https://youtu.be/LykhrToeYDQ
+02 Jan 05:19 AM IST] short_poemexile_3 complete
+02 Jan 05:19 AM IST] queue worked through
+02 Jan 05:19 AM IST] no upload booked yet for 04 Jan - the next video goes there
+02 Jan 05:19 AM IST] render prodday270102_short1
+02 Jan 05:21 AM IST] metadata prodday270102
+02 Jan 05:21 AM IST] product Short with 2 products: https://youtu.be/FuAZ0jdeE60
+02 Jan 05:22 AM IST] pictures for short_promoimmorta_1
+02 Jan 05:25 AM IST] render short_promoimmorta_1_short1
+02 Jan 05:28 AM IST] metadata short_promoimmorta_1
+02 Jan 05:28 AM IST] promotion Short made: promotion for the series 'श्री हनुमान: दिव्य अवतार से शाश्वत - https://youtu.be/JJvPnfe5Des (unlisted)
 ```
