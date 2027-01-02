@@ -1,5 +1,5 @@
 # 🤖 Video bot status
-_Updated 02 Jan 2027, 04:58 PM IST by the bot._
+_Updated 02 Jan 2027, 05:27 PM IST by the bot._
 
 ## Targets
 | | Now | Target |
@@ -114,18 +114,13 @@ short_songbhajan_29, short_songbhajan_25, short_devotion_38, short_devotion_37, 
 main: Sujay Ganguly Creations
 
 ## Free limits
-- GitHub minutes this month: 809 (public repo: no limit)
-- YouTube quota today (Pacific): 43 / 9,800
+- GitHub minutes this month: 835 (public repo: no limit)
+- YouTube quota today (Pacific): 61 / 9,800
 
 ## This run
 ```
-02 Jan 03:29 PM IST] health ok | YouTube quota used today 22 | GitHub minutes this month 719
-02 Jan 04:02 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
-02 Jan 04:02 PM IST] queue worked through
-02 Jan 04:02 PM IST] no upload booked yet for 04 Jan - the next video goes there
-02 Jan 04:03 PM IST] empty slot filled with a backup Short: Kalki Avatar: Kalki Ka Parth Ka Rahasya (भाग 1) - https://youtu.be/8C1xT8c0XO4
-02 Jan 04:52 PM IST] pictures for short_avatar_13
-02 Jan 04:56 PM IST] render short_avatar_13_short1
-02 Jan 04:57 PM IST] metadata short_avatar_13
-02 Jan 04:58 PM IST] backup Short ready: Kalki Avatar: Chiranjeevi Hanuman Se Mulaqat (भाग 1) (2/2)
+02 Jan 05:03 PM IST] health ok | YouTube quota used today 43 | GitHub minutes this month 809
+02 Jan 05:27 PM IST] focus: 'श्रीराम: मर्यादा पुरुषोत्तम महागाथा' comes first - the other videos go on at 1 long + 1 Short a day until it is done
+02 Jan 05:27 PM IST] queue worked through
+02 Jan 05:27 PM IST] no upload booked yet for 04 Jan - the next video goes there
 ```
